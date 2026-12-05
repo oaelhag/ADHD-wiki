@@ -1,0 +1,148 @@
+{
+ "note": "تصنيف المستفيدين والأدوات اجتهاد من معدّ الموقع وليس رأي المؤلف.",
+ "sensitiveChapters": [],
+ "chapterAudiences": {
+  "default": [
+   "adults",
+   "teachers",
+   "parents"
+  ]
+ },
+ "tools": {
+  "1": {
+   "kind": "دعم الذاكرة",
+   "audiences": [
+    "adults",
+    "teachers",
+    "parents"
+   ],
+   "tag": "book"
+  },
+  "2": {
+   "kind": "دعم الذاكرة",
+   "audiences": [
+    "adults",
+    "teachers",
+    "parents"
+   ],
+   "tag": "book"
+  },
+  "3": {
+   "kind": "تنظيم",
+   "audiences": [
+    "adults",
+    "teachers",
+    "parents"
+   ],
+   "tag": "book"
+  },
+  "4": {
+   "kind": "وقاية",
+   "audiences": [
+    "adults",
+    "teachers",
+    "parents"
+   ],
+   "tag": "book"
+  },
+  "5": {
+   "kind": "وقاية",
+   "audiences": [
+    "adults",
+    "teachers",
+    "parents"
+   ],
+   "tag": "book"
+  },
+  "6": {
+   "kind": "حركة",
+   "audiences": [
+    "adults",
+    "teachers",
+    "parents"
+   ],
+   "tag": "book"
+  },
+  "7": {
+   "kind": "دعم الذاكرة",
+   "audiences": [
+    "adults",
+    "teachers",
+    "parents"
+   ],
+   "tag": "book"
+  },
+  "8": {
+   "kind": "مهارة تفكير",
+   "audiences": [
+    "adults",
+    "teachers",
+    "parents"
+   ],
+   "tag": "book"
+  },
+  "9": {
+   "kind": "تنظيم",
+   "audiences": [
+    "adults",
+    "teachers",
+    "parents"
+   ],
+   "tag": "book"
+  },
+  "10": {
+   "kind": "تنظيم",
+   "audiences": [
+    "adults",
+    "teachers",
+    "parents"
+   ],
+   "tag": "book"
+  },
+  "11": {
+   "kind": "دعم الذاكرة",
+   "audiences": [
+    "adults",
+    "teachers",
+    "parents"
+   ],
+   "tag": "book"
+  },
+  "12": {
+   "kind": "مهارة تفكير",
+   "audiences": [
+    "adults",
+    "teachers",
+    "parents"
+   ],
+   "tag": "book"
+  },
+  "13": {
+   "kind": "تنظيم",
+   "audiences": [
+    "adults",
+    "teachers",
+    "parents"
+   ],
+   "tag": "book"
+  },
+  "14": {
+   "kind": "ضبط النفس",
+   "audiences": [
+    "adults",
+    "teachers",
+    "parents"
+   ],
+   "tag": "book"
+  },
+  "15": {
+   "kind": "مهارة تفكير",
+   "audiences": [
+    "adults",
+    "teachers",
+    "parents"
+   ],
+   "tag": "book"
+  }
+ }
+}

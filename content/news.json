@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-05",
+    "title": "أُضيف حديثًا",
+    "note": "خمسة كتب: إعادة التفكير في ADHD عند البالغين (رامزي، للمعالجين)، العقول السريعة (سورمان وبيلكي)، العناية بالنفس لمن لديه ADHD (حمداني)، النظام من الفوضى (بول)، وتعلّم كالمحترفين (أوكلي وشيفه، ليس عن ADHD). ودُمجت في صفحات المفاهيم، وتغيّرت فيها خصوصًا «المكافآت» و«النوم» و«الشاشات» و«التحفيز وبدء المهام» و«تنظيم الانفعال عند البالغين».",
+    "books": [
+      "ramsay-rethinking-adult-adhd",
+      "surman-bilkey-fast-minds",
+      "hamdani-self-care-for-adhd",
+      "paul-order-from-chaos",
+      "oakley-schewe-learn-like-a-pro"
+    ],
+    "links": [
+      [
+        "#/book/ramsay-rethinking-adult-adhd",
+        "رامزي"
+      ],
+      [
+        "#/book/surman-bilkey-fast-minds",
+        "العقول السريعة"
+      ],
+      [
+        "#/book/hamdani-self-care-for-adhd",
+        "العناية بالنفس"
+      ],
+      [
+        "#/book/paul-order-from-chaos",
+        "النظام من الفوضى"
+      ],
+      [
+        "#/book/oakley-schewe-learn-like-a-pro",
+        "تعلّم كالمحترفين"
+      ]
+    ]
+  },
+  {
     "date": "2026-11-23",
     "title": "أُضيف حديثًا",
     "note": "«قلق الوقت» (Time Anxiety) لكريس غيليبو: كتاب عن الخوف من نفاد الوقت وبدائل لإدارة الوقت التقليدية (ليس علاجًا).",

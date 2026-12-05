@@ -213,7 +213,8 @@
     "id": "ramsay",
     "ar": "رامزي",
     "books": [
-      "ramsay-once-i-get-started"
+      "ramsay-once-i-get-started",
+      "ramsay-rethinking-adult-adhd"
     ]
   },
   {
@@ -235,7 +236,8 @@
     "id": "oakley",
     "ar": "أوكلي",
     "books": [
-      "oakley-mindshift"
+      "oakley-mindshift",
+      "oakley-schewe-learn-like-a-pro"
     ]
   },
   {
@@ -657,6 +659,27 @@
     "ar": "كريس غيليبو",
     "books": [
       "guillebeau-time-anxiety"
+    ]
+  },
+  {
+    "id": "surman-bilkey",
+    "ar": "سورمان وبيلكي",
+    "books": [
+      "surman-bilkey-fast-minds"
+    ]
+  },
+  {
+    "id": "hamdani",
+    "ar": "حمداني",
+    "books": [
+      "hamdani-self-care-for-adhd"
+    ]
+  },
+  {
+    "id": "paul",
+    "ar": "جاكلين بول",
+    "books": [
+      "paul-order-from-chaos"
     ]
   }
 ]
