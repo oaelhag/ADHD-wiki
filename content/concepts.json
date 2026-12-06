@@ -4430,13 +4430,28 @@
  },
  {
   "id": "self-determination-theory",
-  "ar": "نظرية تقرير المصير",
-  "en": "Self-Determination Theory",
+  "ar": "الحاجات النفسية الأساسية (نظرية تقرير المصير)",
+  "en": "Basic Psychological Needs (Self-Determination Theory)",
   "tag": "book",
-  "def": "ثلاث حاجات نفسية: الكفاءة والاستقلالية والانتماء؛ إشباعها يرفع الدافعية.",
+  "def": "ثلاث حاجات تغذي الدافع الذاتي: الاستقلالية والكفاءة والارتباط. وفي الدراسة: ماذا يقول عنها المؤلفون والأبحاث، وكيف تتوافق مع بنية ADHD ومكافآته، وما لا نعرفه.",
   "patterns": [
    "نظرية تقرير المصير",
-   "Self-Determination"
+   "Self-Determination",
+   "self-determination",
+   "Self Determination",
+   "الاستقلالية والكفاءة",
+   "الكفاءة والاستقلالية",
+   "والكفاءة والارتباط",
+   "الكفاءة والانتماء",
+   "الحاجات النفسية الأساسية",
+   "حاجات نفسية",
+   "الحاجة إلى الاستقلالية",
+   "autonomy support",
+   "Autonomy support",
+   "دعم الاستقلالية",
+   "relatedness",
+   "Relatedness",
+   "basic psychological need"
   ]
  },
  {

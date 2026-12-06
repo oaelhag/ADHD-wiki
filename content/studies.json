@@ -3204,6 +3204,210 @@
    ],
    "scopeNote": "للحاجات الأساسية (استقلالية، كفاءة، ارتباط) لا لتمرين «الشعور ← الحاجة ← الطلب».",
    "checked": "2026-12-06"
+  },
+  {
+   "id": "ryan-2022",
+   "type": "مراجعة مراجعات تلوية",
+   "level": "L2",
+   "short": "Ryan وآخرون 2022: مراجعة 60 تحليلًا تلويًا في نظرية تقرير المصير",
+   "cite": "Ryan RM, Duineveld JJ, Di Domenico SI, Ryan WS, Steward BA, Bradshaw EL. We know this much is (meta-analytically) true: a meta-review of meta-analytic findings evaluating Self-Determination Theory. Psychol Bull. 2022;148(11-12):813-842.",
+   "url": "https://selfdeterminationtheory.org/wp-content/uploads/2023/01/2023_RyanDuineveldDiDomenicoEtAl_Meta.pdf",
+   "doi": "10.1037/bul0000385",
+   "design": "تركيب سردي لـ60 تحليلًا تلويًا تختبر مقولات النظرية. غير مسجل مسبقًا.",
+   "finding": "ارتبط إشباع الحاجات الثلاث بالانفعال الإيجابي (r≈.39 إلى .45) وإشباع الاستقلالية بالرفاه الذاتي (r=.46). المكافآت المادية المتوقعة أضعفت الدافع الداخلي (r=−.17 في Deci 1999)، مع نزاع قديم مع باحثين وجدوا أثرًا لا يُذكر. وأقر المؤلفون بأن إحباط الحاجات والمرض النفسي «لم يُختبر تلويًا بعد» وقت الكتابة، وأن بعض التحليلات مقطعية.",
+   "readScope": "النص (أول 100 ألف حرف من 204 آلاف)",
+   "limits": [
+    "مؤلفوه من مؤسسي النظرية (تضارب مصلحة غير مصرّح به في النص المقروء)",
+    "غير مسجل مسبقًا",
+    "أغلب الأدلة ارتباطات مقطعية",
+    "لا ذكر لـADHD في الجزء المقروء"
+   ],
+   "scopeNote": "يعرض النظرية من داخلها؛ يُقرأ مع نقد خارجي.",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "vansteenkiste-2020",
+   "type": "افتتاحية نظرية",
+   "level": "L4",
+   "short": "Vansteenkiste وRyan وSoenens 2020: نظرية الحاجات الأساسية، التقدم والقضايا",
+   "cite": "Vansteenkiste M, Ryan RM, Soenens B. Basic psychological need theory: advancements, critical themes, and future directions. Motiv Emot. 2020;44:1-31.",
+   "url": "https://selfdeterminationtheory.org/wp-content/uploads/2020/03/2020_VansteenkisteRyanSoenens_BPNSIntro_MOEM.pdf",
+   "doi": "10.1007/s11031-019-09818-1",
+   "design": "افتتاحية لعدد خاص تعرّف «الحاجة» بمعيار صارم وتناقش قضايا خلافية.",
+   "finding": "«الحاجة» في النظرية غذاء نفسي لا مجرد رغبة، ولها خمسة معايير. الحاجات الثلاث: الاستقلالية والكفاءة والارتباط، وإحباطها أشد من غيابها. وتناقش المقالة إضافة حاجات أخرى (مثل التنوع والأخلاق) وتدعو إلى التمهل. وتقر بأن أدبيات الإحباط «ما زالت صغيرة» وأن الادعاءات العابرة للتشخيصات تحتاج اختبارًا طوليًا وسريريًا.",
+   "readScope": "النص (أول 100 ألف حرف من 184 ألفًا)",
+   "limits": [
+    "المؤلفون من أصحاب النظرية",
+    "رأي نظري لا دراسة",
+    "الجزء المقروء ينقطع قبل نهاية الموضوع الخامس"
+   ],
+   "scopeNote": "لتعريف «الحاجة» وفتح باب الخلاف؛ ليس دليلًا على أثر.",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "bureau-2022",
+   "type": "تحليل تلوي",
+   "level": "L2",
+   "short": "Bureau وآخرون 2022: مسارات دافعية الطلاب (144 عينة)",
+   "cite": "Bureau JS, Howard JL, Chong JXY, Guay F. Pathways to student motivation: a meta-analysis of antecedents of autonomous and controlled motivations. Rev Educ Res. 2022;92(1):46-72.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8935530",
+   "doi": "10.3102/00346543211042426",
+   "n": 79079,
+   "design": "تحليل تلوي لارتباطات: 144 عينة و1718 ارتباطًا و79,079 طالبًا، مع نموذج مسارات.",
+   "finding": "إشباع الكفاءة كان أقوى المنبئات بالدافع الذاتي (ρ≈.58 مع الدافع الداخلي)، ثم الاستقلالية (.57)، ثم الارتباط (.44). دعم المعلم للاستقلالية (.48) أقوى من دعم الأهل (.23)، وتقديرات الأهل من عينات قليلة (6 إلى 15).",
+   "readScope": "النص (أول 100 ألف حرف من 133 ألفًا)",
+   "limits": [
+    "ارتباطات لا تثبت السبب",
+    "تباين مرتفع (I² نحو 79–98%)",
+    "احتمال تحيز نشر",
+    "لم تُحلَّل الحاجات المحبَطة لقلة العينات",
+    "طلاب عموم، لا ADHD"
+   ],
+   "scopeNote": "أعمار مدرسية؛ لا يخص ADHD.",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "wang-2024",
+   "type": "تحليل تلوي",
+   "level": "L2",
+   "short": "Wang وآخرون 2024: تدخلات تقرير المصير في التعليم",
+   "cite": "Wang Y, Wang H, Wang S, Wind SA, Gill C. A systematic review and meta-analysis of self-determination-theory-based interventions in the education context. Learn Motiv. 2024;87:102015.",
+   "url": "https://selfdeterminationtheory.org/wp-content/uploads/2024/06/2024_WangWangEtAl_MetaEdu.pdf",
+   "doi": "10.1016/j.lmot.2024.102015",
+   "n": 9433,
+   "design": "مراجعة منهجية (36 دراسة تدخل) وتحليل تلوي لـ31 دراسة و137 حجم أثر، عشوائية وشبه تجريبية.",
+   "finding": "ارتفع الدافع الداخلي بين المجموعات (g=0.91 قبل تصحيح التحيز و0.58 بعده)، لكن التغير قبل/بعد لم يكن دالًا. الكفاءة g≈0.48 بعد التصحيح، والارتباط غير دال. استبعدت الدراسة الطلاب ذوي الإعاقة والتعليم الخاص.",
+   "readScope": "النص (أول 100 ألف حرف من 125 ألفًا)",
+   "limits": [
+    "تباين شديد (I² نحو 95–99.6%)",
+    "مخاطر تحيز: تعمية وإخفاء التوزيع",
+    "أرقام تتناقض أحيانًا بين الملخص والنتائج",
+    "لا متابعة طويلة",
+    "استبعاد ذوي الاحتياجات الخاصة: لا يصح تعميمه على ADHD"
+   ],
+   "scopeNote": "يقيس تدخلات داعمة للحاجات في المدارس؛ لا ADHD.",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "patzak-zhang-2025",
+   "type": "تحليل تلوي",
+   "level": "L2",
+   "short": "Patzak وZhang 2025: دعم الاستقلالية والبنية في الصف",
+   "cite": "Patzak A, Zhang X. Blending teacher autonomy support and provision of structure in the classroom for optimal motivation: a systematic review and meta-analysis. Educ Psychol Rev. 2025;37:17.",
+   "url": "https://link.springer.com/article/10.1007/s10648-025-09994-2",
+   "doi": "10.1007/s10648-025-09994-2",
+   "n": 592553,
+   "design": "تحليل تلوي لارتباطات: 94 دراسة و280 حجم أثر، معظمها مقطعي.",
+   "finding": "دعم الاستقلالية والبنية يتلازمان (r=0.53) لا يتعارضان. كلاهما ارتبط بإحساس الطالب بالاستقلالية (r≈.47 و.43) والكفاءة (.36 و.41) ولم يرتبطا بالدافع المتحكَّم به.",
+   "readScope": "النص (أول 100 ألف حرف من 128 ألفًا)",
+   "limits": [
+    "ارتباطات",
+    "تباين شديد (I² نحو 99%)",
+    "احتمال دراسات مفقودة (trim-and-fill)",
+    "دراسة PISA واحدة تشكل 513 ألف من 575 ألف طالب",
+    "لا ADHD"
+   ],
+   "scopeNote": "صفوف عادية؛ تدعم الجمع بين الحرية والبنية لا بديلًا عن البنية.",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "bradshaw-2025",
+   "type": "تحليل تلوي",
+   "level": "L2",
+   "short": "Bradshaw وآخرون 2025: دعم الأهل للاستقلالية والتحكم النفسي (تحليل تلوي)",
+   "cite": "Bradshaw EL, et al. Disentangling autonomy-supportive and psychologically controlling parenting: a meta-analysis of self-determination theory's dual process model across cultures. Am Psychol. 2025;80(6):879-895.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39052356/",
+   "doi": "10.1037/amp0001389",
+   "n": 126423,
+   "design": "تحليل تلوي: 238 دراسة، من رياض الأطفال إلى المراهقة بحسب الملخص.",
+   "finding": "دعم الأهل للاستقلالية ارتبط برفاه الطفل (r=0.30 منفردًا، و0.26 مع ضبط التحكم النفسي)، والتحكم النفسي ارتبط بسوء حال الطفل (0.26، ثم 0.20 مع ضبط الدعم). لم تتغير النتيجة بالمنطقة أو الثقافة أو عمر الطفل أو جنسه.",
+   "readScope": "ملخص PubMed فقط",
+   "limits": [
+    "الصفحة لا تذكر التصميم ولا القيود (مقطعي غالبًا)",
+    "قراءة الملخص فقط: لا أحكام على التباين أو التحيز",
+    "لا ADHD"
+   ],
+   "scopeNote": "أساس فكرة «الاستقلالية بدعم لا بتحكم»؛ ملخص فقط.",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "vasquez-2016",
+   "type": "تحليل تلوي",
+   "level": "L2",
+   "short": "Vasquez وآخرون 2016: دعم الأهل للاستقلالية ونتائج الأبناء",
+   "cite": "Vasquez AC, Patall EA, Fong CJ, et al. Parent autonomy support, academic achievement, and psychosocial functioning: a meta-analysis of research. Educ Psychol Rev. 2016;28:605-644.",
+   "url": "https://link.springer.com/doi/10.1007/s10648-015-9329-z",
+   "doi": "10.1007/s10648-015-9329-z",
+   "design": "تحليل تلوي لـ36 دراسة.",
+   "finding": "ارتبط دعم الأهل للاستقلالية بتحصيل أعلى وبمؤشرات تكيف نفسي واجتماعي، وأقوى علاقة مع الصحة النفسية. الصفحة المقروءة لا تعرض الأرقام.",
+   "readScope": "الملخص فقط",
+   "limits": [
+    "لا أرقام ولا تصميم في الصفحة المقروءة",
+    "ارتباطات غالبًا",
+    "لا ADHD"
+   ],
+   "scopeNote": "ملخص فقط؛ يُستأنس به ولا تُنقل أرقامه.",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "de-clercq-2019",
+   "type": "دراسة مقطعية",
+   "level": "L3",
+   "short": "De Clercq وآخرون 2019: أساليب التربية عند أطفال ذوي إعاقات نمائية",
+   "cite": "De Clercq L, Van der Kaap-Deeder J, Dieleman LM, Soenens B, Prinzie P, De Pauw SSW. Parenting dimensions and psychosocial outcomes in children with ASD, CP, Down syndrome and typical development. Adv Neurodev Disord. 2019;3:220-234.",
+   "url": "https://selfdeterminationtheory.org/wp-content/uploads/2021/02/2019_DeClercqEtAl_Parenting.pdf",
+   "n": 409,
+   "design": "مقطعية: 409 آباء لأطفال 7–15 سنة (توحد، شلل دماغي، متلازمة داون، ونمو عادي).",
+   "finding": "ارتبط التحكم النفسي بمشكلات سلوكية خارجية (externalizing) في كل المجموعات. لم تختلف مجموعة التوحد والشلل الدماغي عن العادية في دعم الاستقلالية، وانخفض عند متلازمة داون (d=0.60).",
+   "readScope": "النص (الصفحة المقروءة)",
+   "limits": [
+    "لا يتضمن ADHD",
+    "مقطعية؛ الاتجاه محتمل في الاتجاهين",
+    "تقارير الأهل فقط (94% أمهات)",
+    "عينة بلجيكية متعلمة",
+    "لم تُقَس الحاجات مباشرة"
+   ],
+   "scopeNote": "يُذكر لتوضيح أن البحث في إعاقات نمائية لا يشمل ADHD هنا.",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "thomassin-suveg-2012",
+   "type": "دراسة ملاحظة",
+   "level": "L3",
+   "short": "Thomassin وSuveg 2012: دعم الأهل للاستقلالية يخفف أثر ADHD على المثابرة",
+   "cite": "Thomassin K, Suveg C. Parental autonomy support moderates the link between ADHD symptomatology and task perseverance. Child Psychiatry Hum Dev. 2012. doi:10.1007/s10578-012-0306-1.",
+   "url": "https://ifp.nyu.edu/2012/journal-article-abstracts/parental-autonomy-support-moderates-the-link-between-adhd-symptomatology-and-task-perseverance/",
+   "doi": "10.1007/s10578-012-0306-1",
+   "design": "ملاحظة سلوكية في مهمة أحجية صعبة، مع تقدير أعراض ADHD من الأم والأب والمعلم.",
+   "finding": "الأعلى أعراضًا ثابروا أقل، وعند ارتفاع دعم الأهل للاستقلالية صارت العلاقة غير دالة.",
+   "readScope": "الملخص فقط (حجم العينة والأعمار غير ظاهرين)",
+   "limits": [
+    "لم أقرأ حجم العينة ولا الأعمار",
+    "ارتباط وتعديل إحصائي لا تدخل",
+    "الملخص فقط"
+   ],
+   "scopeNote": "أقرب دراسة للأهل في ADHD؛ لا تجيب عن السبب.",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "adhd-autonomy-support-thesis",
+   "type": "أطروحة",
+   "level": "L3",
+   "short": "أطروحة: دعم الأهل للاستقلالية والدافع عند أطفال ADHD (9–14 سنة)",
+   "cite": "أطروحة دكتوراه (المؤلف غير ظاهر في الملخص المقروء)، ProQuest 2840861217. ملخص منشور.",
+   "url": "https://www.proquest.com/docview/2840861217/abstract/20C603BACD05403CPQ/1",
+   "n": 184,
+   "design": "مقطعية: 184 طفلًا (96 ADHD و88 ضابطًا) بأعمار 9–14 وأهلهم.",
+   "finding": "دافع الأطفال ذوي ADHD الداخلي والمتمثَّل أقل ويعتقدون أكثر بثبات القدرة. ارتبط دعم الأهل للاستقلالية بالدافع الذاتي في المجموعتين. الاعتماد على الملخص.",
+   "readScope": "الملخص فقط",
+   "limits": [
+    "أطروحة لا مراجعة أقران بحسب الصفحة",
+    "لا اسم مؤلف ولا سنة واضحة",
+    "مقطعية",
+    "الملخص فقط"
+   ],
+   "scopeNote": "ADHD وعمر 9–14؛ قريبة من الحالة لكن ضعيفة التوثيق.",
+   "checked": "2026-12-06"
   }
  ]
 }
