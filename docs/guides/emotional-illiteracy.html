@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>حين لا يجد طفلي كلمات</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;800&family=Readex+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* فكرة التصميم: أحجار ملونة (مشاعر) تبدأ رمادية بلا اسم ثم تأخذ لونًا واسمًا. صفحات هادئة بأسطح مدوّرة وألوان بحرية دافئة. */
+:root{--ink:#17324d;--soft:#4c6479;--sea:#0e8a8a;--coral:#ee6a58;--sun:#f4b53a;--lilac:#8574d6;--bg:#f2f9fa;--card:#ffffff;--mint:#dff4ee;--line:#d6e6ea;--stone:#c9d5db;--disp:'Baloo Bhaijaan 2','Readex Pro',system-ui,sans-serif;--body:'Readex Pro','Segoe UI',Tahoma,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#e6f2f4;--soft:#a4bcc6;--sea:#4cc6c0;--coral:#ff8d7c;--sun:#f7c862;--lilac:#a99bf0;--bg:#0e1b23;--card:#15272f;--mint:#17332f;--line:#27404a;--stone:#3b525d;color-scheme:dark}}
+:root[data-theme="dark"]{--ink:#e6f2f4;--soft:#a4bcc6;--sea:#4cc6c0;--coral:#ff8d7c;--sun:#f7c862;--lilac:#a99bf0;--bg:#0e1b23;--card:#15272f;--mint:#17332f;--line:#27404a;--stone:#3b525d;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.95;font-weight:400}
+h1,h2,h3{font-family:var(--disp);text-wrap:balance;line-height:1.35;margin:0}
+a{color:var(--sea)}a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-in{max-width:980px;margin:0 auto;padding:10px 16px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.nav-in::-webkit-scrollbar{display:none}
+.nav a{white-space:nowrap;text-decoration:none;color:var(--ink);font-size:15px;padding:4px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card)}
+.nav a:hover{border-color:var(--sea);color:var(--sea)}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+</style>
+<nav class="nav" aria-label="أقسام الدليل"><div class="nav-in">
+<a href="#s-what" data-go>ما الذي يحدث؟</a><a href="#s-faces" data-go>ثلاثة وجوه</a><a href="#s-why" data-go>لماذا؟</a><a href="#s-do" data-go>ماذا أفعل؟</a><a href="#s-words" data-go>جمل جاهزة</a><a href="#s-board" data-go>لوحة المشاعر</a><a href="#s-help" data-go>متى أستشير مختصًا</a><a href="#s-refs" data-go>المصادر</a>
+</div></nav>
+
+<style>
+.hero{background:linear-gradient(160deg,var(--mint),var(--bg) 70%);padding:44px 0 36px;border-bottom-left-radius:48px;border-bottom-right-radius:48px}
+.eyebrow{display:inline-block;font-size:14px;color:var(--sea);background:var(--card);border:1px solid var(--line);padding:2px 14px;border-radius:999px;margin-bottom:14px}
+.hero h1{font-size:clamp(34px,7vw,58px);font-weight:800;color:var(--ink)}
+.hero h1 em{font-style:normal;color:var(--coral)}
+.lead{font-size:20px;color:var(--soft);max-width:44ch;margin:14px 0 26px}
+.pebbles{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:8px 0 6px}
+.pebble{--c:var(--stone);border:0;cursor:pointer;font-family:var(--disp);font-size:20px;color:var(--soft);background:var(--stone);width:104px;height:84px;border-radius:58% 42% 54% 46% / 52% 56% 44% 48%;transition:background .4s,color .4s,transform .3s}
+.pebble:nth-child(2){border-radius:44% 56% 42% 58% / 60% 44% 56% 40%}
+.pebble:nth-child(3){border-radius:52% 48% 60% 40% / 46% 58% 42% 54%}
+.pebble:nth-child(4){border-radius:40% 60% 48% 52% / 54% 42% 58% 46%}
+.pebble:nth-child(5){border-radius:56% 44% 46% 54% / 44% 54% 46% 56%}
+.pebble[aria-pressed="true"]{background:var(--c);color:#fff;transform:translateY(-4px) rotate(-3deg);text-shadow:0 1px 2px rgba(0,0,0,.25)}
+.pebble:hover{transform:translateY(-3px)}
+.hint{font-size:15px;color:var(--soft);margin:6px 0 0}
+.namebtn{margin-top:10px;font-family:var(--body);font-size:16px;font-weight:500;background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:8px 22px;cursor:pointer}
+.promises{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:30px}
+.promise{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px 18px;font-size:16px;line-height:1.7}
+.promise b{display:block;font-family:var(--disp);font-size:20px;color:var(--sea)}
+</style>
+<header class="hero"><div class="wrap">
+<span class="eyebrow">دليل للأمهات · مبسّط من دراسة علمية</span> <a class="eyebrow" href="../#/concept/emotional-illiteracy" style="text-decoration:none">الدراسة الأصلية في ADHD Wiki</a>
+<h1>حين لا يجد طفلي <em>كلمات</em> لما يشعر به</h1>
+<p class="lead">قد يصرخ، أو ينسحب، أو يقول «لا أعرف» و«لا يهمني». هذا لا يعني أنه عنيد، ولا أنكِ قصّرتِ. بعض الأطفال يجدون صعوبة في معرفة مشاعرهم وتسميتها، وهناك خطوات صغيرة تساعدهم. هذا الدليل يشرحها لكِ ببساطة<sup class="c" data-r="wiki"></sup>.</p>
+<div class="pebbles" role="group" aria-label="أحجار المشاعر">
+<button class="pebble" style="--c:#ee6a58" aria-pressed="false" data-w="محبَط">؟</button>
+<button class="pebble" style="--c:#8574d6" aria-pressed="false" data-w="خائف">؟</button>
+<button class="pebble" style="--c:#0e8a8a" aria-pressed="false" data-w="خجلان">؟</button>
+<button class="pebble" style="--c:#d98a12" aria-pressed="false" data-w="حزين">؟</button>
+<button class="pebble" style="--c:#3b82c4" aria-pressed="false" data-w="متعب">؟</button>
+</div>
+<p class="hint">كل حجر هنا شعور بلا اسم. اضغطي على حجر لتسميه، وهذا ما نفعله مع أطفالنا: نعطي الشعور اسمًا بهدوء.</p>
+<button class="namebtn" id="nameAll" type="button">سمِّيها كلها</button>
+<div class="promises">
+<div class="promise"><b>بلا لوم</b>لا لكِ ولا له. الأمر صعوبة، وليس سوء تربية ولا قلة أدب.</div>
+<div class="promise"><b>خطوات صغيرة</b>جمل قصيرة وأفكار يمكن تجربتها اليوم، واحدة واحدة.</div>
+<div class="promise"><b>بلا تشخيص</b>الدليل لا يحدد ما عند طفلك. هذا عمل المختص.</div>
+</div>
+</div></header>
+
+<style>
+section{padding:56px 0 8px}
+section h2{font-size:clamp(28px,5vw,40px);font-weight:800;margin-bottom:14px}
+section h2 span{color:var(--coral)}
+.prose{max-width:62ch}.prose p{margin:0 0 16px}
+.note{border-inline-start:6px solid var(--sun);background:var(--card);border-radius:16px;padding:14px 20px;margin:20px 0;font-size:17px}
+.stat{display:flex;gap:18px;align-items:center;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:18px 22px;margin:20px 0}
+.big{font-family:var(--disp);font-weight:800;font-size:54px;line-height:1;color:var(--lilac)}
+.stat p{margin:0;flex:1;min-width:220px;font-size:17px}
+sup.c{font-size:12px;line-height:0;unicode-bidi:isolate;direction:ltr;margin-inline-start:2px;font-family:system-ui,sans-serif}
+sup.c a{text-decoration:none;font-weight:600;padding:0 1px}
+</style>
+<main>
+<section id="s-what"><div class="wrap">
+<h2>ما الذي <span>يحدث</span>؟</h2>
+<div class="prose">
+<p>المشاعر إشارات، مثل جهاز إنذار الدخان: تخبرنا أن شيئًا مهمًا يحدث<sup class="c" data-r="mccabe"></sup>. عند بعض الأطفال تصل الإشارة قوية لكن بلا اسم. فلا يعرف الطفل ما يشعر به، ولا يجد ما يقوله، فيخرج الشعور سلوكًا: غضبًا، أو بكاءً، أو صمتًا.</p>
+<p>وقد ترين طفلًا يتماسك في المدرسة طوال النهار ثم ينهار حين يصل البيت<sup class="c" data-r="mccabe"></sup>. هذا لا يعني أنه يتصنّع. غالبًا هو يحمل الكثير بداخله ولا يعرف كيف يضعه.</p>
+<p>يسمّي العلماء صعوبة معرفة الشعور ووصفه «الأليكسيثيميا»، وتُترجم أحيانًا «عمى المشاعر». هو اسم علمي لصعوبة معينة، وليس حكمًا على طفلك.</p>
+</div>
+<div class="stat">
+<div class="big">22%</div>
+<p>في دراسة على بالغين مصابين بـADHD، نحو واحد من كل خمسة تجاوز العتبة المستعملة لهذه الصعوبة، مقابل نحو 5% في عينة من عامة الناس<sup class="c" data-r="edel2010"></sup>. وهي شائعة أيضًا عند التوحديين ولا تخصّ ADHD وحده<sup class="c" data-r="kinnaird"></sup>. أي أن طفلك ليس وحيدًا في هذا.</p>
+</div>
+</div></section>
+
+<style>
+.faces{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:18px}
+.face{background:var(--card);border:1px solid var(--line);border-top:8px solid var(--c);border-radius:24px;padding:20px 22px}
+.face h3{font-size:22px;color:var(--c);margin-bottom:2px}
+.face .tag{font-size:14px;color:var(--soft);margin:0 0 10px}
+.face p{margin:0 0 10px;font-size:17px;line-height:1.8}
+.face .help{background:color-mix(in srgb,var(--c) 12%,var(--card));border-radius:14px;padding:10px 14px;font-size:16px}
+.face .help b{color:var(--c)}
+</style>
+<section id="s-faces"><div class="wrap">
+<h2>ثلاثة <span>وجوه</span> متقاربة</h2>
+<div class="prose"><p>عندما نقول «صعوبة مع المشاعر» فقد نقصد أحد ثلاثة أشياء. الكتب نادرًا ما تفصل بينها، وقد تجتمع عند الطفل نفسه<sup class="c" data-r="edel2010"></sup>. نذكرها هنا لتعرفي أن الأداة المناسبة تختلف، لا لتحدّدي أيها عند طفلك.</p></div>
+<div class="faces">
+<article class="face" style="--c:#8574d6"><h3>«لا أعرف ما أشعر به»</h3><p class="tag">عمى المشاعر</p>
+<p>يجد صعوبة في تحديد الشعور ووصفه. يقول «لا أعرف» أو «لا يهمني»، أو يظهر الشعور غضبًا أو انسحابًا بلا اسم<sup class="c" data-r="rathvon"></sup>.</p>
+<p class="help"><b>ما يساعد:</b> كلمات جاهزة، وتسمية لطيفة بصيغة احتمال، وصبر. لا تتوقعي أن يتضح الأمر سريعًا.</p></article>
+<article class="face" style="--c:#0e8a8a"><h3>«كأنه مطفأ»</h3><p class="tag">تبلّد أو انفصال عن الشعور</p>
+<p>يبدو شاردًا أو باردًا أو صامتًا. الجهاز العصبي قد يقرر ذلك تلقائيًا، وليس الطفل «يختار» أن يبتعد<sup class="c" data-r="siegelYes"></sup>.</p>
+<p class="help"><b>ما يساعد:</b> الأمان والهدوء والاستراحة أولًا، ثم الاقتراب من الشعور على مهل. لا تُجبريه على الكلام.</p></article>
+<article class="face" style="--c:#ee6a58"><h3>«أكثر مما أحتمل»</h3><p class="tag">فيض الانفعال</p>
+<p>انفعال قوي وسريع يسبق التفكير: صراخ أو نوبة غضب أو بكاء شديد. الطفل نادرًا ما «يختار» الدخول فيه<sup class="c" data-r="siegelYes"></sup>.</p>
+<p class="help"><b>ما يساعد:</b> التهدئة أولًا بوقفة وتنفس هادئ، ثم التسمية بعد أن يهدأ. فالكلام وسط العاصفة لا يصل.</p></article>
+</div>
+<p class="note">إن بدا لكِ أكثر من وجه عند طفلك فهذا طبيعي. ولا نحاول هنا أن نحدّد أيها هو، ولا لماذا. هذا لمختص يعرف طفلك.</p>
+</div></section>
+
+<style>
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:18px}
+.why .box{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:20px 22px}
+.why h3{font-size:21px;color:var(--sea);margin-bottom:6px}
+.why p{margin:0;font-size:17px;line-height:1.85}
+.quote{font-family:var(--disp);font-size:clamp(24px,4vw,34px);font-weight:800;color:var(--coral);text-align:center;margin:30px 0 8px}
+</style>
+<section id="s-why"><div class="wrap">
+<h2>لماذا يحدث؟ <span>وليس ذنب أحد</span></h2>
+<div class="why">
+<div class="box"><h3>غالبًا «لا يستطيع»</h3><p>يقول سيجل وبرايسون إن الطفل في هذه اللحظات غالبًا لا يستطيع، وليس أنه لا يريد<sup class="c" data-r="siegelYes"></sup>. وعند أطفال بين 8 و12 سنة مصابين بـADHD ارتبطت صعوبة معرفة الانفعال بسلوك ردّ فعل لا مقصود<sup class="c" data-r="chadd"></sup>.</p></div>
+<div class="box"><h3>أسباب كثيرة محتملة</h3><p>تربط الأبحاث هذه الصعوبة بأمور متعددة، منها الضغط والتجارب الصعبة المبكرة. وهذا الارتباط صغير إلى متوسط ولا يثبت أن شيئًا بعينه هو السبب<sup class="c" data-r="kick"></sup>. فلا أحد يستطيع أن يقول من الخارج إن أسلوبك أو أسلوب أحد هو السبب.</p></div>
+<div class="box"><h3>وسبب سلوك طفلك بعينه؟</h3><p>قد يكون ADHD، أو ضغطًا، أو أمرًا آخر، وقد تجتمع عدة أسباب. لا نخمّن هنا. وإن أقلقكِ الأمر فتقييم مختص هو الطريق الصحيح، وليس الحدس.</p></div>
+</div>
+<p class="quote">الشعور الذي لا اسم له يبحث عن طريق للخروج.</p>
+<div class="prose" style="margin-inline:auto;text-align:center"><p style="color:var(--soft);font-size:16px">عبارة مختصرة بقلم معدّ الدليل، تلخّص الفكرة، وليست اقتباسًا من مرجع.</p></div>
+</div></section>
+
+<style>
+.signs{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.signs li{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 18px;font-size:17px;line-height:1.75;display:flex;gap:12px;align-items:flex-start}
+.signs li::before{content:"";flex:none;width:14px;height:14px;margin-top:9px;border-radius:50% 40% 55% 45%;background:var(--c,var(--sun))}
+.signs li:nth-child(3n+1){--c:var(--coral)}.signs li:nth-child(3n+2){--c:var(--lilac)}.signs li:nth-child(3n){--c:var(--sea)}
+</style>
+<section id="s-signs"><div class="wrap">
+<h2>قد <span>تلاحظين</span> أحيانًا</h2>
+<div class="prose"><p>هذه أمثلة فقط. وجود واحدة منها لا يعني شيئًا بحد ذاته، ولا نستعملها لتشخيص طفلك.</p></div>
+<ul class="signs">
+<li>ينفجر غضبًا ولا يعرف أو لا يقول لماذا.</li>
+<li>يردّ بـ«لا أعرف» أو «لا يهمني» أو «ممل» حين تسألينه<sup class="c" data-r="rathvon"></sup>.</li>
+<li>ينسحب أو يصمت أو ينطفئ عندما يزيد الضغط<sup class="c" data-r="siegelYes"></sup>.</li>
+<li>يبدو متماسكًا خارج البيت ثم ينهار حين يرجع<sup class="c" data-r="mccabe"></sup>.</li>
+<li>يتجنب أمرًا معينًا دون أن يستطيع أن يشرح السبب.</li>
+<li>يتعب سريعًا أو يستسلم عند الحمل الزائد.</li>
+</ul>
+</div></section>
+
+<style>
+.steps{counter-reset:s;display:grid;gap:18px;margin-top:20px}
+.step{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:22px 24px 22px;position:relative;display:grid;gap:12px;transition:border-color .3s,background .3s}
+.step.done{border-color:var(--sea);background:color-mix(in srgb,var(--mint) 55%,var(--card))}
+.step-h{display:flex;gap:14px;align-items:center}
+.step-h::before{content:counter(s);flex:none;width:46px;height:46px;border-radius:50% 44% 56% 48%;background:var(--sea);color:#fff;font-family:var(--disp);font-size:24px;display:grid;place-items:center}
+.step h3{font-size:23px;flex:1}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.try,.avoid{border-radius:16px;padding:12px 16px;font-size:17px;line-height:1.8}
+.try{background:color-mix(in srgb,var(--sea) 13%,var(--card))}.avoid{background:color-mix(in srgb,var(--coral) 13%,var(--card))}
+.try b{color:var(--sea)}.avoid b{color:var(--coral)}
+.try b,.avoid b{display:block;font-family:var(--disp);font-size:18px}
+.why-note{font-size:15px;color:var(--soft);margin:0}
+.chk{display:inline-flex;gap:8px;align-items:center;font-size:16px;cursor:pointer;color:var(--soft);justify-self:start}
+.chk input{width:22px;height:22px;accent-color:var(--sea)}
+.meter{position:sticky;top:58px;z-index:5;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 18px;margin-top:18px;display:flex;gap:14px;align-items:center;font-size:16px}
+.bar{flex:1;height:10px;border-radius:999px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--sea),var(--sun));border-radius:999px;transition:width .4s}
+</style>
+<section id="s-do"><div class="wrap">
+<h2>ماذا <span>أفعل</span>؟ ثمان خطوات صغيرة</h2>
+<div class="prose"><p>لا يلزمكِ تجربتها كلها، ولا بالترتيب. اختاري واحدة اليوم. وإن لم تنجح مرة فهذا لا يعني أنكِ أخطأتِ. فقط جرّبي في وقت آخر. ضعي علامة على ما جرّبتِه لتتابعي تقدمك.</p></div>
+<div class="meter" aria-live="polite"><span id="mtxt">جرّبتِ 0 من 8</span><div class="bar"><i id="mbar"></i></div></div>
+<div class="steps" id="steps">
+
+<article class="step" data-i="1"><div class="step-h"><h3>ابدئي بالحضور، لا بالأسئلة</h3></div>
+<div class="cols"><div class="try"><b>جرّبي</b>اجلسي بقربه وقولي: «هذا أحزنك» أو «أنا هنا». التصديق قبل أي شيء<sup class="c" data-r="siegelND"></sup>.</div>
+<div class="avoid"><b>تجنّبي</b>«لماذا فعلت هذا؟» فهو سؤال لا يستطيع الجواب عنه، ويبدو كاتهام<sup class="c" data-r="rathvon"></sup>. وكذلك «لا تبكِ».</div></div>
+<p class="why-note">في تجربة مخبرية على بالغين ساءت حالة من تلقّى ردًّا يُبطل شعوره<sup class="c" data-r="greville"></sup>.</p>
+<label class="chk"><input type="checkbox"> جرّبتُها</label></article>
+
+<article class="step" data-i="2"><div class="step-h"><h3>سمّي الشعور باحتمال وبدفء</h3></div>
+<div class="cols"><div class="try"><b>جرّبي</b>«يبدو أنك منزعج من...». اتركي له أن يصحّح لك.</div>
+<div class="avoid"><b>تجنّبي</b>«أنت غاضب!» بثقة، كأنكِ تخبرينه بما يشعر. التسمية الواثقة قد تبدو إخبارًا<sup class="c" data-r="rathvon"></sup>.</div></div>
+<label class="chk"><input type="checkbox"> جرّبتُها</label></article>
+
+<article class="step" data-i="3"><div class="step-h"><h3>احكي القصة معه جنبًا إلى جنب</h3></div>
+<div class="cols"><div class="try"><b>جرّبي</b>في السيارة، أو أثناء اللعب أو البناء أو الرسم. ابدئي القصة بنفسك وانتظريه ليكمل<sup class="c" data-r="siegelWBC"></sup>.</div>
+<div class="avoid"><b>تجنّبي</b>أن تجلسيه وجهًا لوجه وتطلبي منه أن يشرح. وإن رفض فأجّلي.</div></div>
+<p class="why-note">تسمية الشعور خفّفت الضيق قليلًا في تجارب مخبرية على بالغين أصحاء<sup class="c" data-r="lieb2007 lieb2011"></sup>. لا نعرف بعدُ كم تنفع الأطفال، ولا من لا يستطيع التسمية أصلًا.</p>
+<label class="chk"><input type="checkbox"> جرّبتُها</label></article>
+
+<article class="step" data-i="4"><div class="step-h"><h3>لا تضغطي عليه ليتكلم</h3></div>
+<div class="cols"><div class="try"><b>جرّبي</b>«إن أردت أخبرتني لاحقًا، وأنا قريبة». ويمكنه أن يكتب أو يرسم أو يحكي لشخص آخر<sup class="c" data-r="siegelWBC"></sup>.</div>
+<div class="avoid"><b>تجنّبي</b>أن تحوّلي أدوات التهدئة إلى عقوبة: «استعمل التنفس الآن، أنت تعرف!»<sup class="c" data-r="bertin"></sup>.</div></div>
+<label class="chk"><input type="checkbox"> جرّبتُها</label></article>
+
+<article class="step" data-i="5"><div class="step-h"><h3>أعطيه كلمات جاهزة</h3></div>
+<div class="cols"><div class="try"><b>جرّبي</b>قائمة مصورة، أو ألوان للمشاعر<sup class="c" data-r="bertin"></sup>، أو جمل قصيرة: «أحتاج استراحة»، «هناك شيء خطأ»، «لا أستطيع الكلام الآن»<sup class="c" data-r="greene"></sup>. في هذا الدليل لوحة جاهزة في الأسفل.</div>
+<div class="avoid"><b>تجنّبي</b>أن تطلبي منه «ابحث عن الكلمة المناسبة» وحده. الكلمة قد لا تكون عنده بعد.</div></div>
+<p class="why-note">الخبراء يختلفون: بعضهم يركّز على توسيع مفردات المشاعر، وغرين يرى أن الأهم تحديد الهمّ نفسه. جرّبي ما يناسب طفلك<sup class="c" data-r="greene bertin"></sup>.</p>
+<label class="chk"><input type="checkbox"> جرّبتُها</label></article>
+
+<article class="step" data-i="6"><div class="step-h"><h3>بعد أن يهدأ: ما الذي كان يلزمه؟</h3></div>
+<div class="cols"><div class="try"><b>جرّبي</b>«هل كنت تحتاج راحة؟ أن أسمعك؟ أن تشعر أنك قادر؟». وتقبّلي جواب «لا أعرف»<sup class="c" data-r="rosenberg bryson"></sup>. وتذكّري حاجات الجسد: جوع وتعب قد يبدوان «سلوكًا سيئًا»<sup class="c" data-r="robertson"></sup>.</div>
+<div class="avoid"><b>تجنّبي</b>«أنت تحتاج كذا» وكأنكِ تعرفين. اعرضيها احتمالًا. ولا تجعلي الطلب أمرًا مقنّعًا.</div></div>
+<p class="why-note">هذه فكرة عملية من الكتب، ولم نجد تجربة علمية تختبرها بصورة مستقلة<sup class="c" data-r="wiki"></sup>.</p>
+<label class="chk"><input type="checkbox"> جرّبتُها</label></article>
+
+<article class="step" data-i="7"><div class="step-h"><h3>اجعلي الجسد بوابة، بلطف</h3></div>
+<div class="cols"><div class="try"><b>جرّبي</b>«أين تحسّ به؟ في بطنك؟ صدرك؟» أو تنفّسا معًا بهدوء، ويمكن أن تُمرّا على الجسد من الرأس للقدمين في وقت قصير<sup class="c" data-r="burdick"></sup>.</div>
+<div class="avoid"><b>تجنّبي</b>الإجبار. وإن كان وراء الطفل تجربة مؤلمة، فقد توقظ بعض التمارين مشاعر صعبة، فاسألي مختصًا قبل أن تتعمقي<sup class="c" data-r="burdick"></sup>.</div></div>
+<p class="why-note">الدليل على أن «الإحساس بالجسد» يساعد في ADHD مختلط، فهذه فكرة تُجرَّب لا وعد<sup class="c" data-r="wiki"></sup>.</p>
+<label class="chk"><input type="checkbox"> جرّبتُها</label></article>
+
+<article class="step" data-i="8"><div class="step-h"><h3>ابدئي بنفسك</h3></div>
+<div class="cols"><div class="try"><b>جرّبي</b>سمّي مشاعرك أمامه ببساطة: «أنا متعبة وأحتاج دقيقة». وإن وجدتِ أنكِ أنتِ أيضًا تجدين صعوبة في تسمية مشاعرك، فهذا شائع وقابل للتدريب<sup class="c" data-r="bertin"></sup>.</div>
+<div class="avoid"><b>تجنّبي</b>أن تحمّلي نفسك الذنب. لا أحد يتقن هذا من أول مرة، وأنتِ تتعلمين مع طفلك.</div></div>
+<label class="chk"><input type="checkbox"> جرّبتُها</label></article>
+
+</div>
+</div></section>
+
+<style>
+.pairs{display:grid;gap:14px;margin-top:20px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.pair>div{padding:16px 20px;font-size:17px;line-height:1.75}
+.pair .no{background:color-mix(in srgb,var(--coral) 12%,var(--card))}
+.pair .yes{background:color-mix(in srgb,var(--sea) 14%,var(--card))}
+.pair small{display:block;font-family:var(--disp);font-size:16px;margin-bottom:2px}
+.pair .no small{color:var(--coral)}.pair .yes small{color:var(--sea)}
+@media (max-width:560px){.pair{grid-template-columns:1fr}}
+</style>
+<section id="s-words"><div class="wrap">
+<h2>جمل <span>جاهزة</span> للحظات الصعبة</h2>
+<div class="prose"><p>أحيانًا لا نجد الكلمات في لحظة التعب. هذه جمل قصيرة يمكنكِ أن تحفظيها. وهي صياغات من إعداد هذا الدليل مبنية على إرشادات المراجع<sup class="c" data-r="siegelND rathvon bertin"></sup>، وليست نصوصًا منقولة منها.</p></div>
+<div class="pairs">
+<div class="pair"><div class="no"><small>بدل أن نقول</small>«لماذا فعلتَ هذا؟»</div><div class="yes"><small>جرّبي</small>«يبدو أن شيئًا ضايقك. أنا هنا، وسنفهمه معًا.»</div></div>
+<div class="pair"><div class="no"><small>بدل أن نقول</small>«لا تبكِ، الأمر بسيط!»</div><div class="yes"><small>جرّبي</small>«هذا أحزنك. لا بأس أن تحزن.»</div></div>
+<div class="pair"><div class="no"><small>بدل أن نقول</small>«أنت غاضب!»</div><div class="yes"><small>جرّبي</small>«يبدو أنك منزعج. هل أصبتُ؟»</div></div>
+<div class="pair"><div class="no"><small>بدل أن نقول</small>«قل لي ما بك الآن!»</div><div class="yes"><small>جرّبي</small>«خذ وقتك. إن أردت أخبرتني بعدها، أو رسمنا معًا.»</div></div>
+<div class="pair"><div class="no"><small>بدل أن نقول</small>«لا تقل لا أعرف!»</div><div class="yes"><small>جرّبي</small>«لا بأس إن لم تعرف. هل نجرّب كلمات؟ محبَط؟ خائف؟ متعب؟»</div></div>
+<div class="pair"><div class="no"><small>بدل أن نقول</small>«استعمل التنفس، أنت تعرف!»</div><div class="yes"><small>جرّبي</small>«هيا نتنفس معًا، أنا وأنت.»</div></div>
+</div>
+</div></section>
+
+<style>
+.board{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px;margin-top:20px;align-items:start}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{font-family:var(--body);font-size:18px;font-weight:500;border:2px solid var(--c);color:var(--c);background:var(--card);border-radius:999px;padding:6px 20px;cursor:pointer;transition:background .25s,color .25s}
+.chip[aria-pressed="true"]{background:var(--c);color:#fff}
+.detail{background:var(--card);border:1px solid var(--line);border-top:8px solid var(--c);border-radius:24px;padding:20px 22px;min-height:230px}
+.detail h3{font-size:30px;color:var(--c);margin-bottom:8px}
+.detail dt{font-family:var(--disp);font-size:17px;color:var(--soft);margin-top:10px}
+.detail dd{margin:0;font-size:18px}
+@media (max-width:700px){.board{grid-template-columns:1fr}}
+</style>
+<section id="s-board"><div class="wrap">
+<h2>لوحة <span>المشاعر</span> للأسرة</h2>
+<div class="prose"><p>اضغطي على شعور لترى كيف قد يظهر في الجسد وماذا قد يحتاج الطفل. يمكنكِ تلوينها مع طفلك وتعليقها في البيت. القوائم الجاهزة تساعد على توسيع المفردات<sup class="c" data-r="rosenberg"></sup>. هذه قائمة للبدء من إعداد هذا الدليل، وليست قائمة رسمية، وكل طفل يعبّر بطريقته.</p></div>
+<div class="board">
+<div class="chips" id="chips" role="group" aria-label="المشاعر"></div>
+<div class="detail" id="detail" aria-live="polite"></div>
+</div>
+</div></section>
+
+<style>
+.care{background:linear-gradient(150deg,color-mix(in srgb,var(--lilac) 16%,var(--card)),var(--card));border:1px solid var(--line);border-radius:32px;padding:26px 28px}
+.care ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.care li{padding-inline-start:28px;position:relative;font-size:17px;line-height:1.8}
+.care li::before{content:"";position:absolute;inset-inline-start:0;top:12px;width:14px;height:14px;border-radius:50%;background:var(--lilac)}
+</style>
+<section id="s-help"><div class="wrap">
+<h2>متى <span>نستشير</span> مختصًا؟</h2>
+<div class="care">
+<p style="margin:0">اطلبي مساعدة مختص أولًا، قبل أي تمرين في هذا الدليل، إذا لاحظتِ شيئًا مما يلي<sup class="c" data-r="wiki"></sup>:</p>
+<ul>
+<li>كلام أو أفكار عن إيذاء نفسه أو إيذاء غيره. هنا لا يكفي أي نص أو تمرين، فاطلبي مساعدة عاجلة.</li>
+<li>شعور بعدم الواقعية أو ابتعاد عن جسده وعن العالم يستمر أسابيع أو يعطّل حياته.</li>
+<li>تجربة مؤلمة معروفة أو إهمال أو اعتداء، مع غياب الشعور أو ذكريات تقتحمه.</li>
+<li>حزن أو يأس مع فقدان المتعة والطاقة، أو تغيّر في النوم والأكل.</li>
+<li>تغيّر مفاجئ في مزاجه أو أدائه أو علاقاته، أو انسحاب شديد.</li>
+</ul>
+<p style="margin:14px 0 0;font-size:16px;color:var(--soft)">وطلب المساعدة ليس اعترافًا بالتقصير. هو اهتمام بطفلك. اذكري للمختص ما لاحظتِه بكلماتك البسيطة، فهذا يكفي.</p>
+</div>
+</div></section>
+
+<style>
+.honest{background:color-mix(in srgb,var(--sun) 16%,var(--card));border:1px solid var(--line);border-radius:32px;padding:26px 28px}
+.honest ul{margin:12px 0 0;padding-inline-start:22px;display:grid;gap:10px;font-size:17px;line-height:1.85}
+.honest li::marker{color:var(--sun)}
+</style>
+<section id="s-honest"><div class="wrap">
+<h2>بصراحة: ماذا <span>نعرف</span> وماذا لا نعرف؟</h2>
+<div class="honest">
+<ul>
+<li>اضطراب تنظيم الانفعال (الانفعال الشديد والسريع) عند بالغي ADHD مثبت بتحليل تلوي، وبفرق كبير<sup class="c" data-r="beheshti"></sup>.</li>
+<li>أما «عمى المشاعر» تحديدًا عند المصابين بـADHD فدراساته أصغر وأحدث، ولم نجد تحليلًا تلويًا لها<sup class="c" data-r="wiki"></sup>.</li>
+<li>لم نجد دراسة تعزل هذه الصعوبة عند الأطفال المصابين بـADHD. أغلب الأدلة من بالغين، وكثير مما في الدليل من خبرة مؤلفي الكتب، لا من تجارب على الأطفال<sup class="c" data-r="wiki"></sup>.</li>
+<li>العلاجات النفسية خفّضت هذه الصعوبة بأثر متوسط عند بالغين من غير ADHD، لكن «تحديد الشعور» نفسه لم يتغير بسرعة، والذي تحسّن هو «وصف الشعور»<sup class="c" data-r="mazza"></sup>. لذلك الصبر جزء من الطريق.</li>
+<li>الدراسة الأصلية ما زالت بانتظار مراجعة مختص، وهذا الدليل مرجع تعليمي عائلي وليس تشخيصًا ولا وصفة دواء<sup class="c" data-r="wiki"></sup>.</li>
+</ul>
+</div>
+</div></section>
+
+<style>
+.closing{text-align:center;padding:44px 0 8px}
+.closing p{font-family:var(--disp);font-size:clamp(24px,4.5vw,34px);font-weight:800;color:var(--sea);margin:0 auto;max-width:28ch;line-height:1.5}
+.refs{padding-bottom:50px}
+.refs ol{direction:ltr;text-align:left;margin:16px 0 0;padding-inline-start:0;padding-left:34px;display:grid;gap:10px;font-size:15px;line-height:1.65;font-family:system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.refs li{scroll-margin-top:80px;word-break:break-word}
+.refs li:target,.refs li.flash{background:color-mix(in srgb,var(--sun) 25%,transparent);border-radius:8px}
+.refs a{color:var(--sea)}
+.foot{border-top:1px solid var(--line);margin-top:28px;padding:20px 0 40px;font-size:15px;color:var(--soft)}
+</style>
+<section class="closing"><div class="wrap"><p>أنتِ لا تحتاجين أن تكوني مثالية. يكفي أن تبقي قريبة.</p></div></section>
+
+<section id="s-refs" class="refs"><div class="wrap">
+<h2>المصادر <span>والمراجع</span></h2>
+<div class="prose"><p>رتّبنا المراجع بنمط فانكوفر: يُرقَّم كل مرجع بحسب أول ظهور له في النص، وتشير الأرقام الصغيرة بين أقواس إلى موضعه هنا.</p></div>
+<ol id="reflist"></ol>
+<div class="foot">الدليل تبسيط لدراسة «عمى المشاعر (الأليكسيثيميا)» في موقع ADHD Wiki: مرجع العائلة. <a href="../#/concept/emotional-illiteracy">اقرئي الدراسة الأصلية</a>. حقوق الكتب لمؤلفيها، وننصح بقراءة الأصل. مرجع تعليمي عائلي، وليس تشخيصًا ولا وصفة دواء، والقرارات الطبية للطبيب أو المختص.</div>
+</div></section>
+</main>
+
+<script>
+(function(){
+var REFS={
+wiki:{t:"ADHD Wiki: مرجع العائلة. عمى المشاعر (الأليكسيثيميا) [Internet]. ADHD Wiki; 2026 [cited 2026 Dec 6].",u:"https://oaelhag.github.io/ADHD-wiki/#/concept/emotional-illiteracy"},
+mccabe:{t:"McCabe J. How to ADHD: an insider's guide to working with your brain (not against it). New York: Rodale Books; 2024."},
+edel2010:{t:"Edel MA, Rudel A, Hubert C, et al. Alexithymia, emotion processing and social anxiety in adults with ADHD. Eur J Med Res. 2010;15(9):403-9.",u:"https://pmc.ncbi.nlm.nih.gov/articles/PMC3351908"},
+kinnaird:{t:"Kinnaird E, Stewart C, Tchanturia K. Investigating alexithymia in autism: a systematic review and meta-analysis. Eur Psychiatry. 2019;55:80-9.",u:"https://pmc.ncbi.nlm.nih.gov/articles/PMC6331035"},
+rathvon:{t:"Rathvon N. The unmotivated child: helping your underachiever become a successful student. New York: Simon & Schuster; 1996."},
+siegelYes:{t:"Siegel DJ, Bryson TP. The yes brain: how to cultivate courage, curiosity, and resilience in your child. New York: Bantam Books; 2018."},
+chadd:{t:"Ciccarelli J, Jiang Y. Physiological and emotional awareness in individuals with ADHD [Internet]. CHADD [cited 2026 Dec 6]. A summary of Factor PI, Rosen PJ, Reyes RA. J Atten Disord. 2016;20:168-77.",u:"https://chadd.org/attention-article/physiological-and-emotional-awareness-in-individuals-with-adhd/"},
+kick:{t:"Kick L, Schleicher D, Ecker A, Kandsperger S, Brunner R, Jarvers I. Alexithymia as a mediator between adverse childhood events and the development of psychopathology: a meta-analysis. Front Psychiatry. 2024;15:1412229.",u:"https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2024.1412229/full"},
+siegelND:{t:"Siegel DJ, Bryson TP. No-drama discipline: the whole-brain way to calm the chaos and nurture your child's developing mind. New York: Bantam Books; 2014."},
+greville:{t:"Greville-Harris M, Hempel R, Karl A, Dieppe P, Lynch TR. The power of invalidating communication: receiving invalidating feedback predicts threat-related emotional, physiological, and social responses. J Soc Clin Psychol. 2016;35(6):471-93. doi:10.1521/jscp.2016.35.6.471",u:"https://eprints.soton.ac.uk/396514"},
+siegelWBC:{t:"Siegel DJ, Bryson TP. The whole-brain child: 12 revolutionary strategies to nurture your child's developing mind. New York: Delacorte Press; 2011."},
+lieb2007:{t:"Lieberman MD, Eisenberger NI, Crockett MJ, Tom SM, Pfeifer JH, Way BM. Putting feelings into words: affect labeling disrupts amygdala activity in response to affective stimuli. Psychol Sci. 2007;18(5):421-8.",u:"https://sites.lifesci.ucla.edu/psych-sanlab/wp-content/uploads/sites/31/2016/03/Lieberman_2007_PsychScience.pdf"},
+lieb2011:{t:"Lieberman MD, Inagaki TK, Tabibnia G, Crockett MJ. Subjective responses to emotional stimuli during labeling, reappraisal, and distraction. Emotion. 2011;11(3):468-80.",u:"https://escholarship.org/content/qt6n48b650/qt6n48b650.pdf?t=qaeiqw"},
+bertin:{t:"Bertin M. Mindful parenting for ADHD: a guide to cultivating calm, reducing stress, and helping children thrive. Oakland (CA): New Harbinger Publications; 2015."},
+greene:{t:"Greene RW. Lost at school: why our kids with behavioral challenges are falling through the cracks and how we can help them. New York: Scribner; 2008."},
+rosenberg:{t:"Rosenberg MB. Nonviolent communication: a language of life. 2nd ed. Encinitas (CA): PuddleDancer Press; 2003."},
+bryson:{t:"Bryson TP, Wisen-Vincent G. The way of play: using little moments of big connection to raise calm and confident kids. New York: Rodale Books; 2025."},
+robertson:{t:"Robertson A. Being a mom with ADHD: reduce stress, manage sensory overwhelm, and enjoy the parenting adventure. Oakland (CA): New Harbinger Publications; 2026."},
+burdick:{t:"Burdick DE. ADHD: non-medication treatments and skills for children and teens: 162 tools, techniques, activities and handouts. Eau Claire (WI): PESI Publishing & Media; 2015."},
+beheshti:{t:"Beheshti A, Chavanon ML, Christiansen H. Emotion dysregulation in adults with attention deficit hyperactivity disorder: a meta-analysis. BMC Psychiatry. 2020. doi:10.1186/s12888-020-2442-7",u:"https://link.springer.com/article/10.1186/s12888-020-2442-7"},
+mazza:{t:"Mazza A, Davis P, Johnson L, Larkin F, Cole SN. Identifying therapies to effectively reduce alexithymia: a systematic review and meta-analysis. J Affect Disord. 2026;400:121167.",u:"https://eprints.whiterose.ac.uk/id/eprint/237119"}
+};
+var order=[],num={};
+document.querySelectorAll('sup.c').forEach(function(s){
+  var keys=s.getAttribute('data-r').split(/\s+/).filter(Boolean);
+  keys.forEach(function(k){ if(!REFS[k]){console.log('missing ref',k);return;} if(!(k in num)){order.push(k);num[k]=order.length;} });
+  var ns=keys.map(function(k){return num[k];}).sort(function(a,b){return a-b;});
+  var out='[';
+  ns.forEach(function(n,i){ out+=(i?',':'')+'<a href="#ref-'+n+'" data-ref="'+n+'">'+n+'</a>'; });
+  s.innerHTML=out+']';
+});
+var ol=document.getElementById('reflist');
+order.forEach(function(k,i){
+  var r=REFS[k],li=document.createElement('li');li.id='ref-'+(i+1);
+  li.appendChild(document.createTextNode(r.t+(r.u?' Available from: ':'')));
+  if(r.u){var a=document.createElement('a');a.href=r.u;a.textContent=r.u;a.rel='noopener';li.appendChild(a);}
+  ol.appendChild(li);
+});
+function go(id){var el=document.getElementById(id);if(el){el.scrollIntoView({behavior:'smooth',block:'start'});}return el;}
+document.addEventListener('click',function(e){
+  var a=e.target.closest('a[data-go]');
+  if(a){e.preventDefault();go(a.getAttribute('href').slice(1));return;}
+  var c=e.target.closest('a[data-ref]');
+  if(c){e.preventDefault();var el=go('ref-'+c.getAttribute('data-ref'));if(el){el.classList.add('flash');setTimeout(function(){el.classList.remove('flash');},2200);}}
+});
+
+/* أحجار التسمية */
+var pebs=[].slice.call(document.querySelectorAll('.pebble'));
+function setP(p,on){p.setAttribute('aria-pressed',on?'true':'false');p.textContent=on?p.getAttribute('data-w'):'؟';}
+pebs.forEach(function(p){p.addEventListener('click',function(){setP(p,p.getAttribute('aria-pressed')!=='true');sync();});});
+var nb=document.getElementById('nameAll');
+function sync(){var all=pebs.every(function(p){return p.getAttribute('aria-pressed')==='true';});nb.textContent=all?'أعيديها بلا أسماء':'سمِّيها كلها';}
+nb.addEventListener('click',function(){var all=pebs.every(function(p){return p.getAttribute('aria-pressed')==='true';});pebs.forEach(function(p){setP(p,!all);});sync();});
+
+/* لوحة المشاعر */
+var F=[
+["غاضب","#ee6a58","حرارة في الوجه، قبضة مشدودة، فكّ مشدود.","غالبًا هناك شعور تحته: خوف أو خجل أو إحباط. وقد يحتاج أن يهدأ أولًا ثم أن يُسمَع."],
+["محبَط","#d98a12","ثقل في الصدر، رغبة في الاستسلام أو في رمي الأشياء.","أن نعترف بأن الأمر صعب، وأن نقسمه إلى خطوة أصغر."],
+["خائف","#8574d6","بطن مشدود، قلب سريع، رغبة في الهرب أو الالتصاق.","أمان وقرب وصوت هادئ، ثم كلمات بسيطة عمّا يخيفه."],
+["قلِق","#3b82c4","تنفس سريع، أيدٍ باردة، أسئلة متكررة.","وضوح لما سيحدث، وتنفس بطيء معًا."],
+["خجلان","#0e8a8a","وجه ساخن، نظرة للأسفل، رغبة في الاختباء.","ألا يُلام أمام الناس. وأن يعرف أن الخطأ لا يُنقص من قيمته."],
+["حزين","#5a6fd1","ثقل في الجسد، دموع أو صمت، قلة رغبة في اللعب.","حضن أو قرب بلا كلام كثير، وأن يسمع «لا بأس أن تحزن»."],
+["متعب","#7a8b99","جفون ثقيلة، شرود، سرعة في الانفعال.","راحة أو طعام أو نوم أولًا. أحيانًا الجسد هو الشعور."],
+["وحيد","#a15fa8","فراغ في الصدر، التصاق أو ابتعاد مفاجئ.","وقت قصير معه بلا هاتف ولا طلبات، ولو خمس دقائق."],
+["متحمّس","#e0902a","طاقة عالية وخفّة، حركة كثيرة، كلام سريع.","مكان يفرّغ فيه طاقته، ومشاركتنا فرحه."],
+["فخور","#2f9e6a","صدر منفتح، ابتسامة، رغبة في أن يُري ما أنجز.","أن نلاحظ جهده لا نتيجته فقط."]
+];
+var chips=document.getElementById('chips'),det=document.getElementById('detail');
+function show(i){
+  var f=F[i];
+  [].forEach.call(chips.children,function(c,j){c.setAttribute('aria-pressed',j===i?'true':'false');});
+  det.style.setProperty('--c',f[1]);
+  det.innerHTML='<h3>'+f[0]+'</h3><dl><dt>قد يظهر في الجسد</dt><dd>'+f[2]+'</dd><dt>قد يحتاج</dt><dd>'+f[3]+'</dd></dl>';
+}
+F.forEach(function(f,i){var b=document.createElement('button');b.type='button';b.className='chip';b.style.setProperty('--c',f[1]);b.textContent=f[0];b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){show(i);});chips.appendChild(b);});
+show(0);
+
+/* متابعة التجارب */
+var KEY='ei-guide-tried',saved=[];
+try{saved=JSON.parse(localStorage.getItem(KEY)||'[]');}catch(e){saved=[];}
+var steps=[].slice.call(document.querySelectorAll('.step'));
+function upd(){
+  var n=steps.filter(function(s){return s.querySelector('input').checked;}).length;
+  document.getElementById('mtxt').textContent='جرّبتِ '+n+' من '+steps.length;
+  document.getElementById('mbar').style.width=(n/steps.length*100)+'%';
+  try{localStorage.setItem(KEY,JSON.stringify(steps.map(function(s){return s.querySelector('input').checked;})));}catch(e){}
+}
+steps.forEach(function(s,i){
+  var inp=s.querySelector('input');
+  if(saved[i]){inp.checked=true;s.classList.add('done');}
+  inp.addEventListener('change',function(){s.classList.toggle('done',inp.checked);upd();});
+});
+upd();
+})();
+</script>
+</body>
+</html>
