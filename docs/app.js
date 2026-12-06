@@ -399,11 +399,11 @@
     return `<h2>متى تراجع مختصًا ${chip('specialist')}</h2><ul class="body">${n.redFlags.map(x => `<li>${esc(x)}</li>`).join('')}</ul>${n.redFlagsNote ? `<p class="muted small">${esc(n.redFlagsNote)}</p>` : ''}`;
   }
   // ---------- دليل «ماذا تفعل» والمراجع ----------
-  const HLV = { do: ['افعل', 'st-yes'], disputed: ['مختلف عليه', 'st-cond'], caution: ['احترس', 'st-no'] };
+  const HLV = { do: ['افعل', 'st-yes'], dont: ['لا تفعل', 'st-no st-dont'], disputed: ['مختلف عليه', 'st-cond'], caution: ['احترس', 'st-no'] };
   function howtoBlock(n) {
     if (!(n.howto || []).length) return '';
     return `<h2 id="howto-h">ماذا تفعل بعد كل هذا؟ ${chip('inference')}</h2>
-      <p class="muted small">خلاصة عملية مبنية على ما سبق في هذه الصفحة، ومن اجتهاد معدّ الموقع في الترتيب. ${HLV.do[0]}: تتفق عليه المصادر المقروءة أو يسنده دليل. ${HLV.disputed[0]}: المصادر تختلف فيه أو دليله ضعيف. ${HLV.caution[0]}: قد يضر أو يعارض ما قُرئ. ${n.howtoNote ? esc(n.howtoNote) : ''}</p>`
+      <p class="muted small">خلاصة عملية مبنية على ما سبق في هذه الصفحة، ومن اجتهاد معدّ الموقع في الترتيب. ${HLV.do[0]}: تتفق عليه المصادر المقروءة أو يسنده دليل. ${HLV.dont[0]}: تحذّر منه المصادر المقروءة أو يعارضه الدليل. ${HLV.disputed[0]}: المصادر تختلف فيه أو دليله ضعيف. ${HLV.caution[0]}: قد يضر أو يعارض ما قُرئ. ${n.howtoNote ? esc(n.howtoNote) : ''}</p>`
       + n.howto.map(g => `<section class="card hgroup"><h3>${esc(g.title)}</h3>${g.intro ? `<p class="muted small">${esc(g.intro)}</p>` : ''}
         <ol class="hsteps">${g.steps.map(s => `<li class="hs hs-${s.level}"><span class="stchip ${HLV[s.level][1]}">${HLV[s.level][0]}</span> <strong>${esc(s.t)}</strong><br><span class="small">${esc(s.why)}</span>${refLinks(s.refs)}${studyLinks(s.studies)}</li>`).join('')}</ol></section>`).join('');
   }

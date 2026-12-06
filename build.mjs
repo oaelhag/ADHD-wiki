@@ -265,8 +265,8 @@ if (fs.existsSync(NOTES_DIR)) {
       if (!CONFIDENCE.includes(cl.confidence)) throw new Error(`${id}: درجة ثقة غير معروفة في «${cl.q}»`);
       refs(cl.refs); stu(cl.studies, 'ادعاء');
     }
-    // دليل «ماذا تفعل»: مجموعات خطوات، كل خطوة بدرجة: do (افعل) أو disputed (مختلف عليه) أو caution (احترس)
-    const HLV = ['do', 'disputed', 'caution'];
+    // دليل «ماذا تفعل»: مجموعات خطوات، كل خطوة بدرجة: do (افعل) أو dont (لا تفعل) أو disputed (مختلف عليه) أو caution (احترس)
+    const HLV = ['do', 'dont', 'disputed', 'caution'];
     for (const g of n.howto || []) {
       for (const k of ['id', 'title']) if (!g[k]) throw new Error(`${id}: مجموعة في howto بلا ${k}`);
       if (!Array.isArray(g.steps) || !g.steps.length) throw new Error(`${id}: مجموعة howto «${g.title}» بلا خطوات`);

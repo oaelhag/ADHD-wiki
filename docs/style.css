@@ -467,6 +467,7 @@ ul.guide-ch{list-style:none;padding:0}
 .st-yes { background: #dcefe3; color: #17502e; }
 .st-cond { background: #fbeed0; color: #6b4a00; }
 .st-no { background: #f6dcdc; color: #7a1f1f; }
+.st-dont { font-weight: 700; outline: 1px solid #7a1f1f; }
 @media (prefers-color-scheme: dark) { .st-yes { background: #1d3a29; color: #bfe6cc; } .st-cond { background: #3d3216; color: #f0d58f; } .st-no { background: #432222; color: #f0bcbc; } .pending { background: #3a3113; border-color: #8a6d1f; } }
 
 .howto { border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); margin: 10px 0 14px; padding: 6px 14px; }
