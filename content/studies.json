@@ -3408,6 +3408,184 @@
    ],
    "scopeNote": "ADHD وعمر 9–14؛ قريبة من الحالة لكن ضعيفة التوثيق.",
    "checked": "2026-12-06"
+  },
+  {
+   "id": "talsma-2018",
+   "type": "تحليل تلوي",
+   "level": "L2",
+   "short": "Talsma وآخرون 2018: الفاعلية الذاتية والأداء الدراسي (سهم مزدوج)",
+   "cite": "Talsma K, et al. I believe, therefore I achieve (and vice versa): a meta-analytic cross-lagged panel analysis of self-efficacy and academic performance. (صفحة مستودع جامعة تسمانيا؛ المجلة والسنة غير ظاهرتين في الصفحة المقروءة.)",
+   "url": "https://figshare.utas.edu.au/articles/journal_contribution/I_believe_therefore_I_achieve_and_vice_versa_a_meta-analytic_cross-lagged_panel_analysis_of_self-efficacy_and_academic_performance/22962173",
+   "n": 2688,
+   "design": "تحليل تلوي لارتباطات دراسات طولية بموجتين: 11 دراسة، مع نموذج مسارات متقاطعة (cross-lagged).",
+   "finding": "تأثير الأداء في الفاعلية اللاحقة (β=0.205) أكبر من تأثير الفاعلية في الأداء (β=0.071). عند البالغين العلاقة في الاتجاهين، أما عند الأطفال فالأداء يؤثر في الفاعلية اللاحقة ولا يظهر العكس.",
+   "readScope": "صفحة المستودع (الملخص فقط؛ المجلة والتفاصيل غير ظاهرة)",
+   "limits": [
+    "11 دراسة فقط",
+    "قراءة الملخص لا النص",
+    "الصفحة لا تذكر القيود",
+    "ارتباطات طولية لا تجارب",
+    "قياس الفاعلية الأكاديمية لا ADHD"
+   ],
+   "scopeNote": "يُقرأ بحذر: الأداء يسبق الفاعلية عند الأطفال في هذا التحليل.",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "valentine-2004",
+   "type": "تحليل تلوي",
+   "level": "L2",
+   "short": "Valentine وآخرون 2004: المعتقدات الذاتية والتحصيل",
+   "cite": "Valentine JC, DuBois DL, Cooper H. The relation between self-beliefs and academic achievement: a meta-analytic review. Educational Psychologist. (السنة والمجلد غير ظاهرين في المقتطف.)",
+   "url": "https://dukespace.lib.duke.edu/items/6c0b07c7-e708-45b2-8463-a4f0c6e45470/full",
+   "design": "تحليل تلوي لدراسات طولية في أثر المعتقدات الذاتية على التحصيل اللاحق مع ضبط التحصيل الأول.",
+   "finding": "الأثر صغير مفيد: معامل نحو 0.08 في المتوسط. ويقوى حين تكون المعتقدات خاصة بالمجال الدراسي وتطابق مقياس التحصيل.",
+   "readScope": "مقتطف نتيجة البحث (الملخص)",
+   "limits": [
+    "مقتطف فقط",
+    "الأثر صغير",
+    "لا ADHD"
+   ],
+   "scopeNote": "«تقدير الذات» و«الفاعلية» هنا معتقدات ذاتية عامة وخاصة، لا مفهوم باندورا وحده.",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "bandura-schunk-1981",
+   "type": "تجربة عشوائية صغيرة",
+   "level": "L3",
+   "short": "Bandura وSchunk 1981: الأهداف القريبة والكفاءة والاهتمام",
+   "cite": "Bandura A, Schunk DH. Cultivating competence, self-efficacy, and intrinsic interest through proximal self-motivation. J Pers Soc Psychol. 1981;41(3):586-598.",
+   "url": "https://core.ac.uk/download/357623113.pdf",
+   "n": 40,
+   "design": "تجربة عشوائية بأربع مجموعات على 40 طفلًا (7–10 سنوات) لديهم ضعف شديد في الطرح: أهداف قريبة، أو هدف بعيد، أو بلا أهداف، أو ضابط.",
+   "finding": "الأطفال ذوو الأهداف القريبة أنهوا صفحات أكثر (74% مقابل 55% و53%)، وأعلى فاعلية ذاتية، واختار 90% منهم حل الطرح في وقت حر مقابل نحو 40% عند غيرهم، وتقديرهم لأنفسهم أدق.",
+   "readScope": "النص (نسخة المستودع، دون الجداول)",
+   "limits": [
+    "40 طفلًا ولا يُذكر حجم كل مجموعة",
+    "الطرح فقط ومع ضعف شديد",
+    "الأهداف مقترحة لا مفروضة",
+    "الارتباط لا يثبت الاتجاه",
+    "نسخة قد تختلف عن المنشورة"
+   ],
+   "scopeNote": "أطفال دون ADHD؛ أساس فكرة «الأهداف الصغيرة تبني الثقة». رقم «81% مقابل 45%» في كتاب Heath لم أجده في الصفحة المقروءة.",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "maier-seligman-2016",
+   "type": "مراجعة نظرية",
+   "level": "L4",
+   "short": "Maier وSeligman 2016: العجز المتعلَّم بعد خمسين عامًا",
+   "cite": "Maier SF, Seligman MEP. Learned helplessness at fifty: insights from neuroscience. Psychol Rev. 2016;123(4):349-367.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4920136",
+   "doi": "10.1037/rev0000033",
+   "design": "مراجعة نظرية لتجارب حيوانية (جرذان في الغالب) في ضبط الضغوط.",
+   "finding": "يصحّح المؤلفان نظريتهما: السلبية استجابة افتراضية غير متعلَّمة لضغط طويل، والعنصر الفاعل هو اكتشاف التحكم (قشرة أمام الجبهة تثبّط النواة الظهرية). والتحكم السابق «يحصّن» لاحقًا. ويصفان تطبيق ذلك على الإنسان بأنه «فرضية قابلة للاختبار والتكذيب».",
+   "readScope": "النص (أول 100 ألف حرف من 189 ألفًا)",
+   "limits": [
+    "أغلب الأدلة من الحيوان",
+    "أدلة الإنسان أقل",
+    "المؤلفان صاحبا النظرية",
+    "لا ADHD ولا أطفال"
+   ],
+   "scopeNote": "يغيّر فهم «العجز المتعلَّم» الشائع في الكتب: التحكم هو المحمي لا اليأس المتعلَّم.",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "owens-2007",
+   "type": "مراجعة نقدية",
+   "level": "L4",
+   "short": "Owens وآخرون 2007: الانحياز الإيجابي الوهمي عند أطفال ADHD",
+   "cite": "Owens JS, Goldfine ME, Evangelista NM, Hoza B, Kaiser NM. A critical review of self-perceptions and the positive illusory bias in children with ADHD. Clin Child Fam Psychol Rev. 2007;10(4):335-351.",
+   "url": "https://link.springer.com/doi/10.1007/s10567-007-0027-3",
+   "doi": "10.1007/s10567-007-0027-3",
+   "design": "مراجعة نقدية للأدبيات.",
+   "finding": "أطفال ADHD يقدّمون تقارير إيجابية جدًا عن كفاءتهم مقارنة بمعيار خارجي، ظاهرة سُميت الانحياز الإيجابي الوهمي. ويشير المقتطف إلى دراسات لم تجد تقديرات أعلى مقارنة بالضابط.",
+   "readScope": "المقتطف (الملخص)",
+   "limits": [
+    "مقتطف فقط",
+    "الدراسات في الأغلب على الأولاد",
+    "ظاهرة محل جدل"
+   ],
+   "scopeNote": "مناقض لفكرة «طفل ADHD يقلل من قدرته دائمًا».",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "tu-2019",
+   "type": "دراسة طولية",
+   "level": "L3",
+   "short": "Tu وOwens وHinshaw: هل الانحياز الإيجابي الوهمي وهمي عند بنات ADHD؟",
+   "cite": "Tu JW, Owens EB, Hinshaw SP. Positive illusory bias still illusory? Investigating discrepant self-perceptions in girls with ADHD. PMC7967872 (PMID 30649391).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7967872",
+   "design": "دراسة طولية (جامعة بيركلي): 140 بنتًا مصابة و88 مقارنة، من 6–12 سنة حتى 17–24 عامًا، بمقارنة تقييم الذات بتقييم الأهل والمعلمين والأخصائي.",
+   "finding": "قيّمت الفتيات المصابات أنفسهن أعلى قليلًا من الآخرين لكن الفرق غير دال؛ والفتيات المقارِنات قيّمن أنفسهن أقل. التقييم الخارجي للكفاءة تنبأ بأداء الشباب أكثر من التباين. يقول المؤلفون إن «الانحياز» عند البنات قد يكون تسمية خاطئة.",
+   "readScope": "النص (أول 100 ألف حرف)",
+   "limits": [
+    "بنات فقط",
+    "مستوى اجتماعي اقتصادي أعلى قليلًا",
+    "فقد بيانات غير عشوائي",
+    "لا يختبر الأولاد"
+   ],
+   "scopeNote": "بنات فقط، من 6 إلى 24 سنة. يعارض تعميم الانحياز، ولا ينفي وجوده عند الأولاد.",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "newark-2016",
+   "type": "دراسة مقارنة",
+   "level": "L3",
+   "short": "Newark وآخرون 2016: تقدير الذات والفاعلية عند بالغي ADHD",
+   "cite": "Newark PE, Elsässer M, Stieglitz RD. Self-esteem, self-efficacy, and resources in adults with ADHD. J Atten Disord. 2016;20(3):279-290.",
+   "url": "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_1765985508",
+   "n": 86,
+   "design": "مقارنة مقطعية: 43 بالغًا مصابًا و43 ضابطًا بمقاييس ذاتية.",
+   "finding": "بالغو ADHD سجّلوا تقدير ذات وفاعلية ذاتية أقل من الضابط، ومواردهم النفسية ناقصة جزئيًا لا كلها.",
+   "readScope": "الملخص في سجل مكتبة",
+   "limits": [
+    "مقطعية ومقاييس ذاتية",
+    "عينة صغيرة",
+    "الأرقام غير ظاهرة في الملخص",
+    "لا نعرف السبب والاتجاه"
+   ],
+   "scopeNote": "بالغون؛ لا تُنقل إلى الأطفال.",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "sisk-2018",
+   "type": "تحليل تلوي",
+   "level": "L2",
+   "short": "Sisk وآخرون 2018: عقلية النمو والتحصيل (تحليلان تلويان)",
+   "cite": "Sisk VF, Burgoyne AP, Sun J, Butler JL, Macnamara BN. To what extent and under which circumstances are growth mind-sets important to academic achievement? Two meta-analyses. Psychol Sci. 2018;29(4):549-571.",
+   "url": "https://hhs.purdue.edu/skill-learning-and-performance-lab/wp-content/uploads/sites/43/2024/08/sisk-et-al-2018-to-what-extent-and-under-which-circumstances-are-growth-mind-sets-important-to-academic-achievement-two.pdf",
+   "doi": "10.1177/0956797617739704",
+   "design": "تحليلان تلويان: الارتباط بين عقلية النمو والتحصيل (273 حجم أثر، 365,915 طالبًا)، وتدخلات عقلية النمو (43 حجم أثر، 57,155).",
+   "finding": "الارتباط r=.10 والأثر التدخلي d=0.08، وهما ضعيفان. كان الأثر أكبر عند منخفضي الدخل (d=0.34 من 7 أحجام فقط). ويرى المؤلفون أن السياسات الشاملة «قد لا تكون حصيفة».",
+   "readScope": "النص (أول 100 ألف حرف من 105 آلاف)",
+   "limits": [
+    "أغلبها ارتباطات",
+    "تحيز نشر محتمل",
+    "أعمار عامة لا ADHD",
+    "أحد المؤلفين (Macnamara) ناقد معروف للنظرية"
+   ],
+   "scopeNote": "يخص الاعتقاد بأن الذكاء ينمو، وهو غير الفاعلية الذاتية.",
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "macnamara-burgoyne-2023",
+   "type": "تحليل تلوي",
+   "level": "L2",
+   "short": "Macnamara وBurgoyne 2023: هل تحسّن تدخلات عقلية النمو التحصيل؟",
+   "cite": "Macnamara BN, Burgoyne AP. Do growth mindset interventions impact students' academic achievement? A systematic review and meta-analysis with recommendations for best practices. Psychol Bull. 2023;149(3-4):133-173.",
+   "url": "https://artscimedia.case.edu/wp-content/uploads/sites/141/2022/11/15112145/Macnamara-Burgoyne-2022-Preprint.pdf",
+   "doi": "10.1037/bul0000352",
+   "n": 97672,
+   "design": "مراجعة منهجية وتحليل تلوي: 63 دراسة (نسخة ما قبل النشر).",
+   "finding": "الأثر الكلي d=0.05 ويزول بعد تصحيح تحيز النشر. وفي أعلى الدراسات جودة (6 دراسات) d=0.02 غير دال. ويرى المؤلفان أن الأثر الظاهر ينسب لضعف التصميم وتحيز الإبلاغ. دراسات من باحثين لهم مصلحة مالية أبلغت عن آثار أكبر.",
+   "readScope": "نسخة ما قبل النشر (أول 100 ألف حرف من 252 ألفًا)",
+   "limits": [
+    "قراءة نسخة ما قبل النشر لا النهائية",
+    "متنازع عليه: تحليل تلوي آخر (Burnette 2023) خلص بشكل أدق، وتعليق يرى أن الخلاف منهجي",
+    "لا ADHD"
+   ],
+   "scopeNote": "الجدل قائم؛ لا نقول إن النظرية خاطئة بل إن أثر التدخلات الواسعة ضعيف أو غير مؤكد.",
+   "checked": "2026-12-06"
   }
  ]
 }
