@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>الواجب والمذاكرة بلا معركة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;800&family=Readex+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="guide.css">
+<style>
+.tray{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+.slot{width:150px;min-height:74px;border-radius:22px;border:2.5px dashed var(--stone);display:grid;place-items:center;text-align:center;font-size:15px;line-height:1.5;padding:8px;color:var(--soft);background:var(--card);transition:background .3s,border-color .3s}
+.slot.full{border-style:solid;border-color:var(--sea);background:color-mix(in srgb,var(--sea) 14%,var(--card));color:var(--ink)}
+.fell{display:flex;gap:8px;flex-wrap:wrap;min-height:34px;margin:6px 0}
+.fell span{background:color-mix(in srgb,var(--coral) 16%,var(--card));color:var(--coral);border-radius:999px;padding:0 14px;font-size:15px;text-decoration:line-through}
+.slotlabel{font-size:15px;color:var(--soft);margin:2px 0}
+.sheet{margin:12px 0 0;padding:14px 18px;border-radius:18px;background:var(--card);border:2px solid var(--sea);font-size:17px}
+.sheet label{display:flex;gap:10px;align-items:center;cursor:pointer}
+.sheet input{width:20px;height:20px;accent-color:var(--sea)}
+.ctrl{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+</style>
+</head>
+<body class="home" data-key="home-learning">
+
+<nav class="nav" aria-label="أقسام الدليل"><div class="nav-in">
+<a href="#s-wm" data-go>لماذا ينسى؟</a><a href="#s-hw" data-go>الواجب</a><a href="#s-steps" data-go>ثماني خطوات</a><a href="#s-words" data-go>جمل جاهزة</a><a href="#s-study" data-go>المذاكرة</a><a href="#s-help" data-go>متى أستشير مختصًا</a><a href="#s-honest" data-go>ماذا نعرف</a><a href="#s-refs" data-go>المصادر</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+<span class="eyebrow">دليل للأمهات · لطفل بعمر 11 سنة تقريبًا</span><a class="eyebrow" href="../#/concept/homework">الدراسات الأصلية في ADHD Wiki</a>
+<h1>الواجب والمذاكرة <em>بلا معركة</em></h1>
+<p class="lead">يضيع منه الواجب، وينسى ما طُلب منه، ويتحول وقت الدراسة إلى مشادّة. هذا لا يعني أنه كسول، ولا أنكِ تقصّرين. هنا شرح بسيط للذاكرة والواجب والمذاكرة، وخطوات صغيرة تُجرَّب واحدة واحدة<sup class="c" data-r="wikiWM wikiHW wikiSM"></sup>.</p>
+
+<div class="tool" id="trayTool" style="margin-top:0">
+<h3>جرّبي: كم يحمل الذهن؟</h3>
+<p class="hint" style="margin:0 0 6px">اطلبي من «طفلك» خمس خطوات متتالية، وانظري ماذا يحدث. هذا توضيح تقريبي، والعدد في الرسم ليس رقمًا علميًا.</p>
+<p class="slotlabel">في الذهن الآن:</p>
+<div class="tray" id="slots"><div class="slot">فارغ</div><div class="slot">فارغ</div><div class="slot">فارغ</div></div>
+<p class="slotlabel">سقط من الذهن:</p>
+<div class="fell" id="fell" aria-live="polite"></div>
+<div class="ctrl"><button class="btn" id="giveBtn" type="button">أعطيه الخطوة التالية</button><button class="btn ghost" id="resetBtn" type="button">من جديد</button></div>
+<div class="sheet" id="sheet" hidden></div>
+</div>
+
+<div class="promises">
+<div class="promise"><b>بلا لوم</b>النسيان قيد في الذهن لحظة الحاجة، وليس قلة اهتمام.</div>
+<div class="promise"><b>خطوات صغيرة</b>جرّبي واحدة هذا الأسبوع، وضعي علامة على ما جرّبتِه.</div>
+<div class="promise"><b>بصراحة</b>نقول لكِ ما أثبتته الدراسات وما لم نجد عليه دليلًا.</div>
+</div>
+</div></header>
+
+<main>
+<section id="s-wm"><div class="wrap">
+<h2>لماذا <span>ينسى</span>؟ الذاكرة العاملة</h2>
+<div class="prose">
+<p>الذاكرة العاملة أن يبقى الشيء في ذهنه لحظات ليفعل به شيئًا. مثل: «افتح الدفتر، واكتب التاريخ، ثم حلّ التمرين الثاني». عند باركلي هي «تذكّر ما يجب فعله الآن»، وليست حفظ المعلومات<sup class="c" data-r="barkley12"></sup>.</p>
+<p>سعتها صغيرة. وتفيض إذا زاد الانفعال أو التشتت أو الحمل. فيبدو الطفل كأنه «لم يسمع»، وهو سمع، لكن التعليمة سقطت.</p>
+</div>
+<div class="stats">
+<div class="stat"><div class="big">62%</div><p>في دراسة مخبرية على أطفال ADHD، ضعف نحو 62% منهم في الذاكرة العاملة. أي أن ذلك ليس عند كل طفل<sup class="c" data-r="kofler"></sup>. وتحليل تلوي وجد عجزًا عند الأطفال كمجموعة<sup class="c" data-r="martinussen"></sup>.</p></div>
+<div class="stat"><div class="big" style="font-size:34px">قصير</div><p>تدريب الذاكرة بالحاسوب يحسّن المهمة التي تدرّب عليها لفترة قصيرة، ولا ينتقل أثره بعيدًا إلى المدرسة<sup class="c" data-r="melby rapport cortese sala faraone"></sup>.</p></div>
+</div>
+<p class="note">كثير من الكتب تفسّر النسيان بالذاكرة العاملة لا بالكسل. لكن الدراسات تثبت فروقًا بين المجموعات، ولا تقول لماذا ينسى طفلك أنتِ تحديدًا. فاعتبريه تفسيرًا يستحق التجربة: أعطيه تعليمة أقصر أو مكتوبة، وانظري هل يتغير الأمر. وقبل ذلك اسألي: هل سمعها وفهمها فعلًا؟ فقد تكون المشكلة في أن المعلومة لم تدخل أصلًا<sup class="c" data-r="mccabe"></sup>.</p>
+<div class="cards">
+<article class="card" style="--c:#0e8a8a"><h3>أخرجي المعلومة من رأسه</h3><p>ملاحظة لاصقة في مكان العمل، قائمة بالخطوات، مؤقت مرئي، ساعة أمامه. بدل «تذكّر»، ضعي التذكير أمام عينيه.</p><p class="why-note">مبدأ تتفق عليه كتب كثيرة، ولم نجد تجربة تقيس أثره في الذاكرة العاملة تحديدًا<sup class="c" data-r="wikiWM"></sup>.</p></article>
+<article class="card" style="--c:#7a68cf"><h3>قسّمي الطلب</h3><p>خطوة واحدة في كل مرة. لا تعطيه ثلاث تعليمات دفعة واحدة. وبعد أن ينتهي من الأولى اعطه الثانية.</p></article>
+<article class="card" style="--c:#ee6a58"><h3>قلّلي التبديل</h3><p>كل انتقال بين مهمتين يعيد تحميل الذهن من جديد. اتركيه يُنهي شيئًا قبل أن يبدأ آخر.</p></article>
+<article class="card" style="--c:#d98a12"><h3>أبعدي المشتتات</h3><p>الهاتف بعيدًا عن مكان الدراسة. نقول هذا لأنه معقول، لكن لا نعرف حجم أثره، وليس عندنا رقم مثبت.</p></article>
+<article class="card" style="--c:#3b82c4"><h3>اسألي عن الجسم أولًا</h3><p>هل هو جائع أو متعب أو منفعل أو قليل النوم؟ هذه تزيد النسيان. خفّفيها قبل أن تحكمي على ذاكرته.</p></article>
+<article class="card" style="--c:#2f9e6a"><h3>لا تشتري برنامج «تدريب ذاكرة»</h3><p>لا يعالج ADHD ولا يحسّن الدراسة بصورة مثبتة. وإن أعلن عن نتائج كبيرة فاطلبي دليلًا على انتقالها إلى المدرسة<sup class="c" data-r="faraone"></sup>.</p></article>
+</div>
+</div></section>
+
+<section id="s-hw"><div class="wrap">
+<h2>الواجب: لماذا يصير <span>معركة</span>؟</h2>
+<div class="prose">
+<p>الواجب يطلب منه أشياء كثيرة في وقت واحد: أن يبدأ شيئًا لا يحبه، وأن ينظّم أوراقه ووقته، وأن ينتبه مدة طويلة. وهو يفعل ذلك بعد يوم مدرسي أنهكه، وثمرته بعيدة.</p>
+<p>ثم يدخل الوالد قلقًا، فيرتفع الصوت، وتصير العلاقة هي ساحة الصراع. هذا تفسير الكتب، وليس نتيجة تجربة<sup class="c" data-r="rathvon saline"></sup>. والمعنى المطمئن: المشكلة في الموقف، ليست فيكِ ولا فيه.</p>
+</div>
+<div class="stats">
+<div class="stat"><div class="big" style="font-size:34px">دعم</div><p>ارتبط الدعم الذي يترك له الاستقلالية بتحصيل أفضل قليلًا، وارتبط التدخل المتحكم بتحصيل أضعف. هذا ارتباط لا يثبت السبب، ومن رياضيات طلاب عاديين<sup class="c" data-r="jiang"></sup>.</p></div>
+<div class="stat"><div class="big">16</div><p>برنامجان قصيران (16 جلسة) لطلاب ADHD في المتوسطة حسّنا إكمال الواجب وتنظيم أدواته بتقرير الوالدين، وبقي الأثر 6 أشهر. لكن لم يظهر فرق بتقرير المعلمين ولا في الدرجات<sup class="c" data-r="langberg"></sup>.</p></div>
+</div>
+<p class="note">أما فائدة الواجب نفسه فأقوى في الصفوف الأكبر منها في الصغيرة، لكن كل الدراسات فيها عيوب تصميم، ولم نجد دراسة تحدد مدة مثلى<sup class="c" data-r="cooper"></sup>. وكتب تذكر أرقامًا مثل «10 دقائق لكل صف». هي أرقام بلا مصدر عندنا، فلا تحاسبي نفسك عليها.</p>
+<div class="note" style="border-color:var(--sea)"><b>في عمر 11:</b> الغالب أن يحتاج بنية وتنظيمًا مشتركًا. أي أن تساعديه على ترتيب الجلسة، ثم تتراجعين تدريجيًا. وفي الابتدائي الأصغر يحتاج حضورًا وتقسيمًا أكثر، وفي الثانوي يحتاج اتفاقًا وتدريبًا بلا مراقبة لصيقة. وهذا من اجتهاد معدّ الموقع<sup class="c" data-r="wikiHW"></sup>.</div>
+</div></section>
+
+<section id="s-steps"><div class="wrap">
+<h2>ثماني خطوات <span>صغيرة</span></h2>
+<div class="prose"><p>لا يلزمكِ تجربتها كلها ولا بالترتيب. اختاري واحدة هذا الأسبوع. وإن لم تنجح فجرّبي في وقت آخر، فهذا لا يعني أنكِ أخطأتِ. ضعي علامة على ما جرّبتِه. أغلبها مبني على اتفاق الكتب، لا على تجارب.</p></div>
+<div class="meter" aria-live="polite"><span id="mtxt">جرّبتِ 0 من 8</span><div class="bar"><i id="mbar"></i></div></div>
+<div class="steps">
+
+<article class="step"><div class="step-h"><h3>اهدئي أنتِ أولًا</h3></div>
+<div class="cols"><div class="try"><b>جرّبي</b>نَفَس عميق قبل أن تفتحي الدفتر. ثم اسألي نفسك: هل «لا يستطيع» الآن أم «لا يريد»؟ وفكّري في النوم والقلق وصعوبات التعلم<sup class="c" data-r="saline bertin"></sup>.</div>
+<div class="avoid"><b>تجنّبي</b>أن تبدئي الواجب وأنتِ غاضبة أو متعبة. صفي ما ترينه («الدفتر لم يُفتح بعد») بدل الحكم عليه («أنت كسول»)<sup class="c" data-r="rathvon"></sup>.</div></div>
+<label class="chk"><input class="try-box" type="checkbox"> جرّبتُها</label></article>
+
+<article class="step"><div class="step-h"><h3>استراحة قصيرة ثم يبدأ</h3></div>
+<div class="cols"><div class="try"><b>جرّبي</b>استراحة بعد المدرسة، وقولي له متى تنتهي: «عشر دقائق ثم نبدأ». وحركة قصيرة قبل البدء تساعد بعض الأطفال<sup class="c" data-r="saline"></sup>.</div>
+<div class="avoid"><b>تجنّبي</b>أن تتركي الاستراحة بلا نهاية، أو أن تبدئي الواجب فور دخوله البيت وهو منهك.</div></div>
+<p class="why-note">اتفاق كتب، ولم نجد دراسة على الاستراحة قبل الواجب<sup class="c" data-r="wikiHW"></sup>.</p>
+<label class="chk"><input class="try-box" type="checkbox"> جرّبتُها</label></article>
+
+<article class="step"><div class="step-h"><h3>مكان ثابت ووقت ثابت</h3></div>
+<div class="cols"><div class="try"><b>جرّبي</b>نفس المكان ونفس الساعة تقريبًا. شاشات مطفأة، والهاتف بعيدًا. ومؤقت مرئي بعدّ تنازلي<sup class="c" data-r="rathvon saline bertin"></sup>.</div>
+<div class="avoid"><b>تجنّبي</b>تغيير المكان كل يوم، أو أن يكون التلفاز يعمل في الغرفة المجاورة بصوت عالٍ.</div></div>
+<label class="chk"><input class="try-box" type="checkbox"> جرّبتُها</label></article>
+
+<article class="step"><div class="step-h"><h3>ابدئي بالأصعب، وقسّمي</h3></div>
+<div class="cols"><div class="try"><b>جرّبي</b>جدول واجب يومي يبدأ بالأصعب، وفترات قصيرة. اكتبي له الخطوات على ورقة بدل أن تكرريها شفهيًا<sup class="c" data-r="rathvon dawson"></sup>.</div>
+<div class="avoid"><b>تجنّبي</b>«أنهِ كل شيء ثم ارتح». الانتظار الطويل يُنهك ذهنه.</div></div>
+<label class="chk"><input class="try-box" type="checkbox"> جرّبتُها</label></article>
+
+<article class="step"><div class="step-h"><h3>نظام تنظيم صغير</h3></div>
+<div class="cols"><div class="try"><b>جرّبي</b>مجلد تسليم واحد، وتقويم أسبوعي يُراجَع مساء الأحد، وقائمة تحقق بدل الإلحاح. وفحص الحقيبة كل يوم<sup class="c" data-r="bertin dawson"></sup>.</div>
+<div class="avoid"><b>تجنّبي</b>أن تحملي أنتِ كل التنظيم عنه إلى الأبد. ابدئي بالمشاركة ثم انسحبي ببطء.</div></div>
+<p class="why-note">وجود منظومة تنظيم وتسجيل للواجب يتفق مع ما كان في برنامج Langberg<sup class="c" data-r="langberg"></sup>.</p>
+<label class="chk"><input class="try-box" type="checkbox"> جرّبتُها</label></article>
+
+<article class="step"><div class="step-h"><h3>حين يتعثر في الدفتر</h3></div>
+<div class="cols"><div class="try"><b>جرّبي</b>إن قال «لا أعرف»: اقرئي التعليمات بصوت عالٍ، وأعيدي صياغتها، وحلّي مثالًا معه. وإن غضب: «تريد مساعدة؟ استراحة؟ عناقًا؟»<sup class="c" data-r="rathvon saline"></sup>.</div>
+<div class="avoid"><b>تجنّبي</b>«لماذا لم تفهم؟» فهو سؤال لا جواب له، ويبدو كاتهام.</div></div>
+<label class="chk"><input class="try-box" type="checkbox"> جرّبتُها</label></article>
+
+<article class="step"><div class="step-h"><h3>تراجعي على مراحل</h3></div>
+<div class="cols"><div class="try"><b>جرّبي</b>أولًا تعملان معًا. ثم هو يعمل وأنتِ قريبة. ثم يعمل وحده وتراقبين من بعيد. ساعديه حين يطلب، ولا تتحكمي في التفاصيل<sup class="c" data-r="bertin dawson jiang"></sup>.</div>
+<div class="avoid"><b>تجنّبي</b>التصحيح الفوري لكل خطأ، فهو يحوّل الواجب إلى سيطرة.</div></div>
+<div class="two" style="margin:0"><div><b>راثفون</b>لا تجلسي بجانبه، وراجعي حين يطلب<sup class="c" data-r="rathvon"></sup>.</div><div><b>بيرتن</b>ابدئي بالعمل معه ثم راجعا ثم أشرفي من بعيد<sup class="c" data-r="bertin"></sup>.</div></div>
+<p class="why-note">الكتب تختلف، ولا دراسة قرأناها تحسم أيهما أفضل لطفل ADHD<sup class="c" data-r="wikiHW"></sup>. جرّبي ما يهدّئه.</p>
+<label class="chk"><input class="try-box" type="checkbox"> جرّبتُها</label></article>
+
+<article class="step"><div class="step-h"><h3>العلاقة قبل الدرجات</h3></div>
+<div class="cols"><div class="try"><b>جرّبي</b>إن كان منهكًا فاقصري الواجب، أو اتركي ما بقي مع ملاحظة للمعلمة. هذا مختلف عليه بين الكتب، وقد لا تقبله مدرستك، فاتفقي معها أولًا (راجعي دليل المدرسة).</div>
+<div class="avoid"><b>تجنّبي</b>التهديد «سترسب»، وحرمانه من الاستراحة أو الرياضة عقابًا، وأن يأتي الواجب على حساب نومه<sup class="c" data-r="wikiHW"></sup>.</div></div>
+<label class="chk"><input class="try-box" type="checkbox"> جرّبتُها</label></article>
+
+</div>
+<p class="note">ودليل المدرسة يكمل هذا الدليل: كيف تتحدثين مع المعلمة، وماذا تطلبين، وبطاقة التقرير اليومي. <a href="school-partnership.html" style="font-weight:600">افتحي دليل المدرسة</a>.</p>
+</div></section>
+
+<section id="s-words"><div class="wrap">
+<h2>جمل <span>جاهزة</span> للحظات التوتر</h2>
+<div class="prose"><p>هذه صياغات من إعداد هذا الدليل، مبنية على إرشادات المراجع<sup class="c" data-r="saline rathvon"></sup>، وليست نصوصًا منقولة منها. خذي ما يشبه صوتك.</p></div>
+<div class="pairs">
+<div class="pair"><div class="no"><small>بدل أن نقول</small>«ألم أقل لك ثلاث مرات؟»</div><div class="yes"><small>جرّبي</small>«هذه ورقة بالخطوات. خطوة واحدة الآن، ثم أنظر معك.»</div></div>
+<div class="pair"><div class="no"><small>بدل أن نقول</small>«لماذا لم تبدأ بعد؟»</div><div class="yes"><small>جرّبي</small>«هل تحتاج خمس دقائق أولًا، أم أجلس معك أول مسألة؟»</div></div>
+<div class="pair"><div class="no"><small>بدل أن نقول</small>«أنت كسول!»</div><div class="yes"><small>جرّبي</small>«أرى أن الدفتر لم يُفتح بعد. ما الذي يجعل البدء صعبًا الآن؟»</div></div>
+<div class="pair"><div class="no"><small>بدل أن نقول</small>«سترسب إن بقيت هكذا!»</div><div class="yes"><small>جرّبي</small>«سنكمل ما نستطيع الآن، ونرتّب الباقي معًا.»</div></div>
+<div class="pair"><div class="no"><small>بدل أن نقول</small>«لا تقل لا أعرف!»</div><div class="yes"><small>جرّبي</small>«لا بأس. هل أقرأ لك السؤال بصوت عالٍ؟»</div></div>
+</div>
+</div></section>
+
+<section id="s-study"><div class="wrap">
+<h2><span>المذاكرة</span> للامتحانات</h2>
+<div class="prose">
+<p>أقوى أدلة المذاكرة جاءت من طلاب عاديين، وأغلبها من طلاب جامعة في المختبر. ولا توجد دراسة قرأناها على أطفال المدارس المصابين بـADHD في مذاكرتهم اليومية<sup class="c" data-r="wikiSM"></sup>. لذلك نقدّم ما يلي بوصفه تجارب صغيرة: جرّبي على مادة قصيرة، وانظري هل ثبتت المعلومة.</p>
+</div>
+<div class="cards">
+<article class="card" style="--c:#0e8a8a"><h3>غطِّي وتذكّر</h3><p>بدل أن يعيد القراءة، يغطي الصفحة ويحاول أن يقول ما فيها، ثم يقارن ويصحح. في مراجعة كبيرة كان الاختبار الذاتي في أعلى القائمة<sup class="c" data-r="dunlosky"></sup>.</p><p class="why-note">وفي دراستين صغيرتين على طلاب جامعة مصابين: في إحداهما أفاد الاسترجاع مثل غيرهم<sup class="c" data-r="minear"></sup>، وفي الأخرى لم يتفوق على إعادة القراءة<sup class="c" data-r="stern"></sup>. فالصورة مختلطة.</p></article>
+<article class="card" style="--c:#7a68cf"><h3>وزّعي على أيام</h3><p>جلسات قصيرة على عدة أيام أفضل من ليلة واحدة. والفاصل الأفضل بين الجلسات يطول كلما طال الوقت حتى الاختبار<sup class="c" data-r="cepeda"></sup>.</p></article>
+<article class="card" style="--c:#ee6a58"><h3>قلّلي إعادة القراءة والتظليل</h3><p>تعطيان إحساسًا بالإتقان، لكن فائدتهما في المراجعة نفسها منخفضة<sup class="c" data-r="dunlosky"></sup>.</p></article>
+<article class="card" style="--c:#d98a12"><h3>جلسة قصيرة بمؤقت واستراحة</h3><p>الاستراحات القصيرة تنعشه وتخفف التعب، لكن لم يظهر أنها ترفع الأداء العام بالضرورة<sup class="c" data-r="albulescu"></sup>. ولا دليل على نسبة بعينها مثل 25 و5.</p></article>
+<article class="card" style="--c:#3b82c4"><h3>لا تصنّفيه «بصريًا» أو «سمعيًا»</h3><p>لم يجد الباحثون دليلًا على أن مطابقة التعليم لنمط مفضّل يحسّن التعلم<sup class="c" data-r="pashler"></sup>. جرّبي طريقتين على مادة صغيرة وقارني.</p></article>
+<article class="card" style="--c:#2f9e6a"><h3>الفهم قبل الحفظ</h3><p>ما لا يفهمه لا يثبت. اسأليه: لماذا؟ وما العلاقة بينه وبين ما نعرفه؟ وإن كان جهده كبيرًا ونتائجه ضعيفة لأسابيع، فاسألي عن تقييم لصعوبات التعلم.</p></article>
+</div>
+
+<div class="tool" id="planner">
+<h3>خطة مراجعة موزعة</h3>
+<p class="hint" style="margin:0">اختاري يوم الامتحان لنقترح جلسات قصيرة موزعة بدل ليلة واحدة. هذا مثال للتوزيع فقط، وليس جدولًا مثبتًا علميًا<sup class="c" data-r="cepeda"></sup>.</p>
+<label for="exdate">يوم الامتحان</label>
+<input type="date" id="exdate">
+<div class="ctrl"><button class="btn" id="planBtn" type="button">اقترحي الجلسات</button></div>
+<div class="out" id="planOut" hidden></div>
+</div>
+<p class="note" style="margin-top:20px">ولا تغيّري الطريقة كل يوم. جرّبي طريقة واحدة على مادة واحدة نحو أسبوع، ثم قيّمي. وفي الليالي التي تسبق الامتحان يبقى النوم أهم من السهر. <a href="../#/concept/sleep">دراسة النوم على الموقع</a>.</p>
+</div></section>
+
+<section id="s-help"><div class="wrap">
+<h2>متى <span>نستشير</span> مختصًا؟</h2>
+<div class="care">
+<p style="margin:0">اطلبي مساعدة مختص أولًا، قبل أي تمرين في هذا الدليل، إذا لاحظتِ شيئًا مما يلي<sup class="c" data-r="wikiHW"></sup>:</p>
+<ul>
+<li>استمرار الإخفاق لأسابيع رغم الروتين والدعم، أو تراجع مفاجئ في الدرجات. يستدعي تقييمًا لصعوبات التعلم (قراءة أو كتابة أو حساب) والنظر والسمع والنوم.</li>
+<li>رفض الذهاب إلى المدرسة، أو آلام جسدية متكررة قبلها. قد يكون قلقًا أو تنمرًا أو صعوبة تعلم.</li>
+<li>انهيارات شديدة أو عنف أو كلام عن إيذاء نفسه حول الواجب. توقفي عن الضغط واطلبي مساعدة مختص.</li>
+<li>نوم قليل مزمن أو نعاس نهاري، فهو يضرّ التذكر والمزاج.</li>
+<li>نسيان جديد شديد أو تدهور مفاجئ في الأداء أو الكلام، أو صداع أو غياب وعي أو إصابة رأس. هذا يحتاج طبيبًا فورًا.</li>
+<li>نسيان ثابت في مجال واحد (القراءة أو الكتابة أو الحساب) رغم الدعم. اسألي عن تقييم للتعلم، لا عن تدريب للذاكرة.</li>
+</ul>
+<p style="margin:14px 0 0;font-size:16px;color:var(--soft)">وأي سؤال عن الدواء وأثره في التركيز أو الذاكرة يقرره الطبيب. هذا الدليل لا يتناوله.</p>
+</div>
+</div></section>
+
+<section id="s-honest"><div class="wrap">
+<h2>بصراحة: ماذا <span>نعرف</span> وماذا لا نعرف؟</h2>
+<div class="honest">
+<ul>
+<li>ضعف الذاكرة العاملة ثابت عند أطفال ADHD كمجموعة، وليس عند كل طفل. ولا ندري إن كان عند طفلك<sup class="c" data-r="kofler martinussen"></sup>.</li>
+<li>لم نقرأ دراسة تقيس هل تساعد القوائم والتذكيرات الذاكرة العاملة عند ADHD. هي مبدأ في الكتب<sup class="c" data-r="wikiWM"></sup>.</li>
+<li>لا توجد دراسة قرأناها على الجلوس بجانب الطفل مقابل التنحي، ولا على مدة الواجب المثلى، ولا على الاستراحة قبله<sup class="c" data-r="wikiHW"></sup>.</li>
+<li>برنامج الواجب والتنظيم جُرّب على طلاب المتوسطة في أمريكا، ولا نعرف إن كان يناسب كل عمر ولا كل بلد<sup class="c" data-r="langberg"></sup>.</li>
+<li>أغلب أدلة المذاكرة من طلاب جامعة في المختبر، فلا تُعمَّم على طفل في الحادية عشرة<sup class="c" data-r="wikiSM"></sup>.</li>
+<li>الدراسات الثلاث على الموقع ما زالت بانتظار مراجعة مختص، وهذا الدليل مرجع تعليمي عائلي وليس تشخيصًا.</li>
+</ul>
+</div>
+</div></section>
+
+<section class="closing"><div class="wrap"><p>لا يلزم أن يتحول البيت إلى مدرسة. يكفي أن يبقى الواجب ممكنًا والعلاقة سليمة.</p></div></section>
+
+<section id="s-refs" class="refs"><div class="wrap">
+<h2>المصادر <span>والمراجع</span></h2>
+<div class="prose"><p>رتّبنا المراجع بنمط فانكوفر: يُرقَّم كل مرجع بحسب أول ظهور له في النص، وتشير الأرقام الصغيرة بين أقواس إلى موضعه هنا.</p></div>
+<ol id="reflist"></ol>
+<div class="foot">الدليل تبسيط لدراسات «الذاكرة العاملة» و«الواجب المنزلي» و«طرق المذاكرة» في موقع ADHD Wiki: مرجع العائلة. <a href="../#/concept/working-memory">الذاكرة العاملة</a> · <a href="../#/concept/homework">الواجب المنزلي</a> · <a href="../#/concept/study-methods">طرق المذاكرة</a> · <a href="school-partnership.html">دليل المدرسة</a>. حقوق الكتب لمؤلفيها، وننصح بقراءة الأصل. مرجع تعليمي عائلي، وليس تشخيصًا ولا وصفة دواء، والقرارات الطبية للطبيب أو المختص.</div>
+</div></section>
+</main>
+
+<script>
+window.GUIDE_REFS={
+wikiWM:{t:"ADHD Wiki: مرجع العائلة. الذاكرة العاملة [Internet]. ADHD Wiki; 2026 [cited 2026 Dec 7].",u:"https://oaelhag.github.io/ADHD-wiki/#/concept/working-memory"},
+wikiHW:{t:"ADHD Wiki: مرجع العائلة. الواجب المنزلي [Internet]. ADHD Wiki; 2026 [cited 2026 Dec 7].",u:"https://oaelhag.github.io/ADHD-wiki/#/concept/homework"},
+wikiSM:{t:"ADHD Wiki: مرجع العائلة. طرق المذاكرة [Internet]. ADHD Wiki; 2026 [cited 2026 Dec 7].",u:"https://oaelhag.github.io/ADHD-wiki/#/concept/study-methods"},
+barkley12:{t:"Barkley RA. 12 principles for raising a child with ADHD. New York: Guilford Press; 2020."},
+kofler:{t:"Kofler MJ, Irwin LN, Soto EF, et al. Executive functioning heterogeneity in pediatric ADHD. J Abnorm Child Psychol. 2019;47:273-86. doi:10.1007/s10802-018-0438-2",u:"https://link.springer.com/doi/10.1007/s10802-018-0438-2"},
+martinussen:{t:"Martinussen R, Hayden J, Hogg-Johnson S, Tannock R. A meta-analysis of working memory impairments in children with attention-deficit/hyperactivity disorder. J Am Acad Child Adolesc Psychiatry. 2005;44(4):377-84.",u:"https://pubmed.ncbi.nlm.nih.gov/15782085/"},
+melby:{t:"Melby-Lervåg M, Hulme C. Is working memory training effective? A meta-analytic review. Dev Psychol. 2013;49(2):270-91.",u:"https://pubmed.ncbi.nlm.nih.gov/22612437/"},
+rapport:{t:"Rapport MD, Orban SA, Kofler MJ, Friedman LM. Do programs designed to train working memory, other executive functions, and attention benefit children with ADHD? A meta-analytic review of cognitive, academic, and behavioral outcomes. Clin Psychol Rev. 2013;33:1237-52. doi:10.1016/j.cpr.2013.08.005"},
+cortese:{t:"Cortese S, Ferrin M, Brandeis D, et al. Cognitive training for attention-deficit/hyperactivity disorder: meta-analysis of clinical and neuropsychological outcomes from randomized controlled trials. J Am Acad Child Adolesc Psychiatry. 2015;54(3):164-74.",u:"https://eprints.soton.ac.uk/376603"},
+sala:{t:"Sala G, Gobet F. Working memory training in typically developing children: a meta-analysis of the available evidence. Dev Psychol. 2017;53(4):671-85.",u:"https://livrepository.liverpool.ac.uk/3006842/"},
+faraone:{t:"Faraone SV, Banaschewski T, Coghill D, et al. The World Federation of ADHD International Consensus Statement: 208 evidence-based conclusions about the disorder. Neurosci Biobehav Rev. 2021;128:789-818.",u:"https://orca.cardiff.ac.uk/id/eprint/138374/"},
+mccabe:{t:"McCabe J. How to ADHD: an insider's guide to working with your brain (not against it). New York: Rodale Books; 2024."},
+rathvon:{t:"Rathvon N. The unmotivated child: helping your underachiever become a successful student. New York: Simon & Schuster; 1996."},
+saline:{t:"Saline S. What your ADHD child wishes you knew: working together to empower kids for success in school and life. New York: TarcherPerigee; 2018."},
+jiang:{t:"Jiang Q, Shi L, Zheng D, Mao W. Parental homework involvement and students' mathematics achievement: a meta-analysis. Front Psychol. 2023;14:1218534.",u:"https://pmc.ncbi.nlm.nih.gov/articles/PMC10373934"},
+langberg:{t:"Langberg JM, Dvorsky MR, Molitor SJ, et al. Overcoming the research-to-practice gap: a randomized trial with two brief homework and organization interventions for students with ADHD as implemented by school mental health providers. J Consult Clin Psychol. 2017. doi:10.1037/ccp0000265"},
+cooper:{t:"Cooper H, Robinson JC, Patall EA. Does homework improve academic achievement? A synthesis of research, 1987-2003. Rev Educ Res. 2006;76(1):1-62.",u:"https://scholars.duke.edu/publication/688435"},
+bertin:{t:"Bertin M. Mindful parenting for ADHD: a guide to cultivating calm, reducing stress, and helping children thrive. Oakland (CA): New Harbinger Publications; 2015."},
+dawson:{t:"Dawson P, Guare R. Smart but scattered: the revolutionary \"executive skills\" approach to helping kids reach their potential. New York: Guilford Press; 2009."},
+dunlosky:{t:"Dunlosky J, Rawson KA, Marsh EJ, Nathan MJ, Willingham DT. Improving students' learning with effective learning techniques. Psychol Sci Public Interest. 2013;14(1):4-58. doi:10.1177/1529100612453266",u:"https://www.psychologicalscience.org/journals/pspi/1529100612453266/"},
+minear:{t:"Minear M, Coane JH, Cooney LH, Boland SC, Serrano JW. Is practice good enough? Retrieval benefits students with ADHD but does not compensate for poor encoding in unmedicated students. Front Psychol. 2023;14:1186566.",u:"https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1186566/full"},
+stern:{t:"Stern P, Halamish V. Free-recall retrieval practice tasks for students with ADHD: whole-text versus section recall. Front Psychol. 2023;14:1301726.",u:"https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2023.1301726/pdf"},
+cepeda:{t:"Cepeda NJ, Pashler H, Vul E, Wixted J, Rohrer D. Distributed practice in verbal recall tasks: a review and quantitative synthesis. Psychol Bull. 2006;132(3):354-80.",u:"https://escholarship.org/uc/item/3rr6q10c"},
+albulescu:{t:"Albulescu P, et al. \"Give me a break!\" A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance. PLoS One. 2022;17(8):e0272460.",u:"https://pubmed.ncbi.nlm.nih.gov/36044424/"},
+pashler:{t:"Pashler H, McDaniel M, Rohrer D, Bjork R. Learning styles: concepts and evidence. Psychol Sci Public Interest. 2008;9(3):105-19.",u:"https://digitalcommons.usf.edu/psy_facpub/1765/"}
+};
+</script>
+<script src="guide.js"></script>
+<script>
+(function(){
+  /* درج الذهن */
+  var INS=['افتح دفتر الحساب','اكتب التاريخ','حلّ التمرين الثاني صفحة 12','ثم راجع الحل','وضع الدفتر في الحقيبة'];
+  var CAP=3,idx=0;
+  var slots=document.getElementById('slots'),fell=document.getElementById('fell'),give=document.getElementById('giveBtn'),reset=document.getElementById('resetBtn'),sheet=document.getElementById('sheet');
+  function render(){
+    [].forEach.call(slots.children,function(s,i){var t=INS[i];if(i<idx&&i<CAP){s.textContent=t;s.className='slot full';}else{s.textContent='فارغ';s.className='slot';}});
+    fell.innerHTML='';
+    for(var i=CAP;i<idx;i++){var sp=document.createElement('span');sp.textContent=INS[i];fell.appendChild(sp);}
+    if(idx<INS.length){give.textContent=idx===0?'أعطيه الخطوة الأولى':'أعطيه الخطوة التالية';give.onclick=function(){idx++;sheet.hidden=true;render();};}
+    else{give.textContent='أخرجيها إلى ورقة';give.onclick=function(){showSheet();};}
+  }
+  function showSheet(){
+    sheet.hidden=false;sheet.innerHTML='<b>الورقة أمامه، والذهن مرتاح:</b>';
+    INS.forEach(function(t,i){var l=document.createElement('label');var c=document.createElement('input');c.type='checkbox';l.appendChild(c);l.appendChild(document.createTextNode(' '+(i+1)+'. '+t));sheet.appendChild(l);});
+    var p=document.createElement('p');p.className='hint';p.textContent='لم يعد عليه أن يتذكر الترتيب. يكفيه أن ينظر إلى الورقة ويضع علامة.';sheet.appendChild(p);
+  }
+  reset.addEventListener('click',function(){idx=0;sheet.hidden=true;render();});
+  render();
+
+  /* خطة المراجعة */
+  var d=document.getElementById('exdate');
+  try{var t=new Date();t.setDate(t.getDate()+7);d.value=t.toISOString().slice(0,10);}catch(e){}
+  document.getElementById('planBtn').addEventListener('click',function(){
+    var out=document.getElementById('planOut');out.hidden=false;
+    if(!d.value){out.textContent='اختاري يوم الامتحان أولًا.';return;}
+    var today=new Date();today.setHours(0,0,0,0);var ex=new Date(d.value+'T00:00:00');
+    var days=Math.round((ex-today)/864e5);
+    if(days<=0){out.textContent='هذا اليوم اليوم أو مضى. اختاري تاريخًا قادمًا.';return;}
+    var k=Math.min(4,days),offs=[];
+    if(k===1){offs=[0];}else{for(var j=0;j<k;j++){offs.push(Math.round(j*(days-1)/(k-1)));}}
+    offs=offs.filter(function(v,i){return offs.indexOf(v)===i;});
+    var h='<b>اقتراح: '+offs.length+' جلسات قصيرة بدل جلسة واحدة</b><ol>';
+    offs.forEach(function(o,i){var dt=new Date(today);dt.setDate(dt.getDate()+o);var s;try{s=dt.toLocaleDateString('ar',{weekday:'long',day:'numeric',month:'long'});}catch(e){s=dt.toDateString();}
+      h+='<li>'+s+(i===0?': غطِّ وتذكّر ما تعلّمه حتى الآن.':i===offs.length-1?': آخر مراجعة قبل الامتحان بيوم. اختبر نفسك ثم نَم مبكرًا.':': غطِّ وتذكّر، وصحّح ما نسيه.')+'</li>';});
+    out.innerHTML=h+'</ol>';
+  });
+})();
+</script>
+</body>
+</html>
