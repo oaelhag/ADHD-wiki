@@ -1,0 +1,510 @@
+{
+ "reviewed": "2026-12-22",
+ "scope": {
+  "covers": "الخزي وتقدير الذات عند طفل أو بالغ مع ADHD، وما يفعله الأهل.",
+  "excludes": "لا يشخّص اكتئابًا أو قلقًا، ولا يعالج الصدمة."
+ },
+ "reviewer": {
+  "status": "pending"
+ },
+ "frames": [
+  {
+   "id": "talk",
+   "ar": "الكلام يضعفه",
+   "desc": "تسمية الخزي ومشاركته في أمان."
+  },
+  {
+   "id": "bond",
+   "ar": "الصلة تحمي",
+   "desc": "تصحيح بلا إهانة، وعودة سريعة للاتصال."
+  },
+  {
+   "id": "worth",
+   "ar": "قيمة غير مشروطة",
+   "desc": "القبول لا يُشترى بالإنجاز."
+  },
+  {
+   "id": "strength",
+   "ar": "نقاط القوة",
+   "desc": "خبرات نجاح حقيقية ووصفها."
+  }
+ ],
+ "stancesTitle": "كيف تعالج الكتب الخزي وتقدير الذات",
+ "stancesNote": "التصنيف اجتهاد معدّ الموقع.",
+ "stances": [
+  {
+   "book": "brown-dare-to-lead",
+   "ch": "ch4",
+   "stance": "talk",
+   "t": "الخزي «أنا سيئ» والذنب «فعلت سيئًا». يقوى بالصمت ويضعف بالتعاطف.",
+   "basis": "أبحاث المؤلفة، في سياق القيادة والبالغين"
+  },
+  {
+   "book": "kelly-ramundo-you-mean-im-not-lazy-stupid-or-crazy",
+   "ch": "ch10",
+   "stance": "talk",
+   "t": "الكلام في مكان آمن يخفف الخزي.",
+   "basis": "خبرة وقصص، عن النساء البالغات"
+  },
+  {
+   "book": "brown-smart-but-stuck",
+   "ch": "ch10",
+   "stance": "talk",
+   "t": "الخزي يدفع إلى الإخفاء، وإعلانه خطوة.",
+   "basis": "حالة سريرية"
+  },
+  {
+   "book": "siegel-no-drama-discipline",
+   "ch": "ch2",
+   "stance": "bond",
+   "t": "إهانة الطفل تتحول إلى خجل مؤذٍ بأن ذاته معيبة.",
+   "basis": "خبرة المؤلفين ونظريات يعرضانها"
+  },
+  {
+   "book": "mate-scattered-minds",
+   "ch": "ch15",
+   "stance": "bond",
+   "t": "الخزي يشتد حين ينقطع الاتصال بالوالد ولا يعود بسرعة.",
+   "basis": "رأي طبيب وخبرته"
+  },
+  {
+   "book": "mate-scattered-minds",
+   "ch": "ch25",
+   "stance": "worth",
+   "t": "قيمة غير مشروطة بالإنجاز تحمي أكثر من قيمة «أنا جدير لأني أنجز».",
+   "basis": "رأي المؤلف"
+  },
+  {
+   "book": "neff-germer-msc-for-burnout",
+   "ch": "ch12",
+   "stance": "worth",
+   "t": "القيمة المربوطة بآخر إنجاز هشة. الرحمة بالنفس بديل.",
+   "basis": "بحوث المؤلفين وغيرهم"
+  },
+  {
+   "book": "nagoski-burnout",
+   "ch": "ch8",
+   "stance": "worth",
+   "t": "النقد القاسي للذات يولد الذنب والخزي.",
+   "basis": "تلخيص أبحاث"
+  },
+  {
+   "book": "barkley-taking-charge-of-adhd",
+   "ch": "ch8",
+   "stance": "strength",
+   "t": "ابحثوا عن مسارات نجاح: رياضة وفن وهوايات.",
+   "basis": "خبرة سريرية"
+  },
+  {
+   "book": "burdick-adhd-non-medication-treatments",
+   "ch": "ch5",
+   "stance": "strength",
+   "t": "قوائم نقاط القوة، مع الانتباه للصراخ والمقارنة.",
+   "basis": "تمارين وخبرة"
+  },
+  {
+   "book": "uh-dorset-adhd-children-advice-pack",
+   "ch": "ch8",
+   "stance": "strength",
+   "t": "النقد المتكرر يأكل تقدير الذات.",
+   "basis": "منشور خدمة صحية"
+  },
+  {
+   "book": "hampton-adhd-2-social-anxiety",
+   "ch": "ch7",
+   "stance": "strength",
+   "t": "قوائم صفات ومهارات وإنجازات، للبالغين.",
+   "basis": "تمارين كتاب عمل"
+  }
+ ],
+ "passing": [
+  "barkley-executive-functions",
+  "barkley-taking-charge-of-adult-adhd",
+  "bertin-mindful-parenting-adhd",
+  "braaten-bright-kids-who-couldnt-care-less",
+  "brown-focus-adhd-productivity",
+  "cheshire-merseyside-adult-adhd-info-pack",
+  "davis-how-to-keep-house-while-drowning",
+  "dawson-guare-smart-but-scattered",
+  "faraone-wfadhd-consensus-2021",
+  "guillebeau-time-anxiety",
+  "hamdani-self-care-for-adhd",
+  "hari-stolen-focus",
+  "harper-30-day-executive-functioning-adults",
+  "heath-switch",
+  "hendriksen-how-to-be-enough",
+  "holderness-adhd-is-awesome",
+  "johnson-hold-me-tight",
+  "kaufman-personal-mba",
+  "lembke-dopamine-nation-workbook",
+  "lembke-dopamine-nation",
+  "lyons-defusing-explosive-adhd",
+  "maskell-adhd-a-to-z",
+  "nelsen-positive-discipline-a-to-z",
+  "neufeld-mate-hold-on-to-your-kids",
+  "othman-mumtali-bil-faragh",
+  "palagyi-inattentive-adhd-workbook-adults",
+  "parke-clarke-stewart-parental-incarceration-young-children",
+  "pink-emery-dirty-laundry",
+  "pollak-self-compassion-for-parents",
+  "puryear-your-life-can-be-better",
+  "ramsay-once-i-get-started",
+  "ramsay-rethinking-adult-adhd",
+  "robertson-being-a-mom-with-adhd",
+  "rodsky-fair-play",
+  "sarkis-klein-add-and-your-money",
+  "stone-difficult-conversations",
+  "surman-bilkey-fast-minds",
+  "webster-stratton-incredible-years",
+  "natterson-decoding-boys"
+ ],
+ "otherSense": [
+  "carnegie-how-to-win-friends",
+  "weiss-million-dollar-consulting",
+  "rosenberg-nonviolent-communication"
+ ],
+ "otherSenseNote": "هنا المعنى عن العمل أو التأثير في الناس.",
+ "summary": [
+  {
+   "k": "الفرق",
+   "t": "الذنب: «فعلت خطأ»، ويمكن إصلاحه. الخزي: «أنا الخطأ»، ويدفع للإخفاء أو الانفجار.",
+   "refs": [
+    [
+     "brown-dare-to-lead",
+     "ch4"
+    ],
+    [
+     "mate-scattered-minds",
+     "ch15"
+    ]
+   ]
+  },
+  {
+   "k": "عند ADHD",
+   "t": "تقدير الذات أقل في المتوسط عند أطفال ومراهقي ADHD. ليس كل طفل كذلك.",
+   "studies": [
+    "betancourt-2024"
+   ]
+  },
+  {
+   "k": "ما يرتبط به",
+   "t": "العلاقة المتوترة والمودة المشروطة ارتبطتا بخزي أكثر وتقدير أهش. الارتباط لا يثبت السبب.",
+   "studies": [
+    "vaneickels-2025",
+    "haines-schutte-2023"
+   ]
+  },
+  {
+   "k": "ما قد يساعد",
+   "t": "فصل الفعل عن الشخص، ومدح صادق محدد، وأماكن ينجح فيها الطفل، وقبول لا يتوقف على الدرجات.",
+   "refs": [
+    [
+     "barkley-taking-charge-of-adhd",
+     "ch8"
+    ],
+    [
+     "mate-scattered-minds",
+     "ch25"
+    ]
+   ],
+   "studies": [
+    "brummelman-2017"
+   ]
+  }
+ ],
+ "agree": [
+  {
+   "t": "النقد المتكرر والإهانة يؤذيان.",
+   "refs": [
+    [
+     "uh-dorset-adhd-children-advice-pack",
+     "ch8"
+    ],
+    [
+     "siegel-no-drama-discipline",
+     "ch2"
+    ],
+    [
+     "burdick-adhd-non-medication-treatments",
+     "ch5"
+    ]
+   ]
+  },
+  {
+   "t": "للطفل حاجة إلى ما ينجح فيه.",
+   "refs": [
+    [
+     "barkley-taking-charge-of-adhd",
+     "ch8"
+    ],
+    [
+     "burdick-adhd-non-medication-treatments",
+     "ch5"
+    ]
+   ]
+  }
+ ],
+ "differ": [
+  {
+   "t": "هل كل خجل ضار؟",
+   "why": "سيغل يذكر «خجلًا صحيًا» ينبه لتجاوز الحد، وماتيه يقول إن بعضه طبيعي. براون ترى الخزي مؤلمًا ومعطِّلًا، وتفرقه عن الذنب النافع.",
+   "refs": [
+    [
+     "siegel-no-drama-discipline",
+     "ch2"
+    ],
+    [
+     "mate-scattered-minds",
+     "ch15"
+    ],
+    [
+     "brown-dare-to-lead",
+     "ch4"
+    ]
+   ]
+  },
+  {
+   "t": "المدح: أكثر أم أدق؟",
+   "why": "كتب إدارة السلوك تكثر المدح، وماتيه يحذر من المبالغة ويصف الجهد. دراسة واحدة تؤيد تجنب المبالغة.",
+   "refs": [
+    [
+     "mate-scattered-minds",
+     "ch17"
+    ],
+    [
+     "barkley-taking-charge-of-adhd",
+     "ch8"
+    ]
+   ],
+   "studies": [
+    "brummelman-2017"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "q": "«كلما مدحناه أكثر ارتفعت ثقته»",
+   "verdict": "ليس إن كان المدح مبالغًا",
+   "confidence": "mid",
+   "t": "المدح المبالغ تنبأ بتقدير أقل في دراسة على أعمار 7–11.",
+   "studies": [
+    "brummelman-2017"
+   ]
+  },
+  {
+   "q": "«نقد الأهل هو سبب ضعف ثقته»",
+   "verdict": "لا يثبت",
+   "confidence": "low",
+   "t": "الارتباط موجود، لكن الأثر قد يسير في الاتجاهين. لا لوم هنا.",
+   "studies": [
+    "musser-2016",
+    "pinquart-gerke-2019"
+   ]
+  },
+  {
+   "q": "«لا تخبروه بتشخيصه حتى لا يخجل»",
+   "verdict": "لم نقرأ دليلًا على ذلك",
+   "confidence": "unrated",
+   "t": "ما قرأناه أن الوصمة الذاتية ارتبطت بتقدير أقل. لم نقرأ دراسة تقارن الإخبار بعدمه. اسألوا المختص عن طريقة الإخبار.",
+   "studies": [
+    "jelinkova-2024"
+   ]
+  }
+ ],
+ "howtoNote": "اختاروا خطوة واحدة. التغيير بطيء، والعودة بعد الخطأ مقبولة.",
+ "howto": [
+  {
+   "id": "words",
+   "title": "في لحظة الخطأ",
+   "steps": [
+    {
+     "t": "صفوا الفعل لا الشخص: «الكأس انكسر، ننظفه معًا» لا «أنت مهمل».",
+     "why": "يبقى الخطأ قابلًا للإصلاح.",
+     "level": "do",
+     "refs": [
+      [
+       "brown-dare-to-lead",
+       "ch4"
+      ]
+     ]
+    },
+    {
+     "t": "صححوا على انفراد وبلا سخرية أو مقارنة.",
+     "why": "الإهانة قد تتحول إلى خجل مؤذٍ.",
+     "level": "do",
+     "refs": [
+      [
+       "siegel-no-drama-discipline",
+       "ch2"
+      ],
+      [
+       "burdick-adhd-non-medication-treatments",
+       "ch5"
+      ]
+     ]
+    },
+    {
+     "t": "إن غضبتم، ارجعوا بسرعة وأعيدوا الاتصال.",
+     "why": "طول الانقطاع يزيد الخزي عند ماتيه.",
+     "level": "do",
+     "refs": [
+      [
+       "mate-scattered-minds",
+       "ch15"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "daily",
+   "title": "كل يوم",
+   "steps": [
+    {
+     "t": "امدحوا شيئًا محددًا رأيتموه، بحجمه الحقيقي.",
+     "why": "المبالغة قد تعكس الأثر.",
+     "level": "do",
+     "refs": [
+      [
+       "mate-scattered-minds",
+       "ch17"
+      ]
+     ],
+     "studies": [
+      "brummelman-2017"
+     ]
+    },
+    {
+     "t": "احموا وقت الهواية التي ينجح فيها. لا تجعلوها عقابًا.",
+     "why": "تعطي دليلًا حيًا على القدرة.",
+     "level": "do",
+     "refs": [
+      [
+       "barkley-taking-charge-of-adhd",
+       "ch8"
+      ]
+     ]
+    },
+    {
+     "t": "لا تربطوا المودة بالدرجات أو السلوك.",
+     "why": "المودة المشروطة ارتبطت بتقدير ذات هش.",
+     "level": "dont",
+     "studies": [
+      "haines-schutte-2023"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "parent",
+   "title": "للوالدين أنفسهما",
+   "steps": [
+    {
+     "t": "لاحظوا جملة «أنا والد فاشل»، وبدلوها بوصف الموقف.",
+     "why": "القيمة المربوطة بالأداء هشة عند الكبار أيضًا.",
+     "level": "do",
+     "refs": [
+      [
+       "neff-germer-msc-for-burnout",
+       "ch12"
+      ],
+      [
+       "nagoski-burnout",
+       "ch8"
+      ]
+     ]
+    },
+    {
+     "t": "شاركوا الخزي مع شخص آمن يسمع ولا يحاكم.",
+     "why": "يقوى بالصمت.",
+     "level": "do",
+     "refs": [
+      [
+       "brown-dare-to-lead",
+       "ch4"
+      ],
+      [
+       "kelly-ramundo-you-mean-im-not-lazy-stupid-or-crazy",
+       "ch10"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "redFlags": [
+  "كلام عن تمني الموت أو إيذاء النفس، ولو بصيغة مزاح: طوارئ أو مختص حالًا.",
+  "«أنا لا أستحق شيئًا» متكررة، أو انسحاب من الأصدقاء والهوايات لأسابيع.",
+  "تغير واضح في النوم أو الأكل أو رفض المدرسة."
+ ],
+ "redFlagsNote": "هذه علامات تحتاج مختصًا، لا مزيدًا من التشجيع فقط.",
+ "gaps": [
+  "لم نقرأ دراسة تقيس الخزي نفسه عند أطفال ADHD.",
+  "تحليل تقدير الذات رأينا منه مقتطف الملخص فقط.",
+  "لم نقرأ دراسة تدخل يرفع تقدير الذات عند أطفال ADHD.",
+  "لم نقرأ دراسات على أطفال عرب.",
+  "الكتب العابرة صُنفت آليًا."
+ ],
+ "tools": [
+  [
+   "mate-scattered-minds",
+   3
+  ],
+  [
+   "mate-scattered-minds",
+   2
+  ],
+  [
+   "brown-dare-to-lead",
+   13
+  ],
+  [
+   "neff-germer-msc-for-burnout",
+   2
+  ],
+  [
+   "hampton-adhd-2-social-anxiety",
+   14
+  ],
+  [
+   "burdick-adhd-non-medication-treatments",
+   5
+  ]
+ ],
+ "related": [
+  "rejection-sensitivity",
+  "self-compassion",
+  "perfectionism",
+  "repair"
+ ],
+ "evidence": [
+  {
+   "id": "betancourt-2024",
+   "use": "تقدير الذات عند أطفال ADHD."
+  },
+  {
+   "id": "vaneickels-2025",
+   "use": "العلاقة والخزي."
+  },
+  {
+   "id": "haines-schutte-2023",
+   "use": "المودة المشروطة."
+  },
+  {
+   "id": "brummelman-2017",
+   "use": "المدح المبالغ."
+  },
+  {
+   "id": "pinquart-gerke-2019",
+   "use": "أساليب التربية وحدود السببية."
+  },
+  {
+   "id": "jelinkova-2024",
+   "use": "الوصمة الذاتية."
+  },
+  {
+   "id": "musser-2016",
+   "use": "النقد المستمر وأعراض ADHD."
+  }
+ ]
+}

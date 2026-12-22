@@ -4042,6 +4042,141 @@
    "scopeNote": "أطفال 6–16 سنة.",
    "readScope": "قُرئ الملف عبر أداة تلخيص آلية للصفحة.",
    "checked": "2026-12-22"
+  },
+  {
+   "id": "betancourt-2024",
+   "type": "meta-analysis",
+   "level": "L2",
+   "short": "Betancourt وزملاؤها 2024",
+   "cite": "Betancourt JL, Alderson RM, Roberts DK, Bullard CC. Self-esteem in children and adolescents with and without ADHD: a meta-analytic review. Clin Psychol Rev. 2024.",
+   "doi": "10.1016/j.cpr.2024.102394",
+   "url": "https://doi.org/10.1016/j.cpr.2024.102394",
+   "design": "تحليل تلوي",
+   "n": "49 حجم أثر؛ 2,500 بـ ADHD و9,448 دون",
+   "finding": "تقدير الذات أقل في المتوسط عند أطفال ومراهقي ADHD، بفارق متوسط في العام والدراسي والاجتماعي.",
+   "limits": [
+    "متوسط مجموعات لا يصف كل طفل.",
+    "لم نقرأ قيود المؤلفين."
+   ],
+   "scopeNote": "أطفال ومراهقون.",
+   "readScope": "مقتطف من الملخص ظهر في نتائج البحث فقط.",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "haines-schutte-2023",
+   "type": "meta-analysis",
+   "level": "L2",
+   "short": "Haines وSchutte 2023",
+   "cite": "Haines JE, Schutte NS. Parental conditional regard: a meta-analysis. J Adolesc. 2023;95(2):195-223.",
+   "doi": "10.1002/jad.12111",
+   "url": "https://rune.une.edu.au/bitstreams/b36b0d24-354b-4ed5-bd3c-61290accb501/download",
+   "design": "تحليل تلوي",
+   "n": "31 عينة، 11,404",
+   "finding": "المودة المشروطة بالأداء ارتبطت بتقدير ذات مشروط وأعراض اكتئاب أكثر وشعور أقل بالقرب.",
+   "limits": [
+    "ارتباط لا سببية.",
+    "أغلب المشاركين مراهقون وشباب.",
+    "بعض النتائج من عينات قليلة."
+   ],
+   "scopeNote": "عينات عامة، ليست خاصة بـ ADHD.",
+   "readScope": "قُرئ معظم النص عبر أداة تلخيص آلية.",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "vaneickels-2025",
+   "type": "meta-analysis",
+   "level": "L2",
+   "short": "van Eickels وزملاؤها 2025",
+   "cite": "van Eickels RL, Siegel M, Juhasz AJ, Zemp M. The parent-child relationship and child shame and guilt: a meta-analytic systematic review. Child Dev. 2025;96(3):907-929.",
+   "doi": "10.1111/cdev.14212",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12023818/",
+   "design": "تحليل تلوي",
+   "n": "65 عينة، 19,144",
+   "finding": "العلاقة المضطربة ارتبطت بخزي أكثر، والإيجابية بخزي أقل. الارتباطات صغيرة.",
+   "limits": [
+    "ارتباط لا يثبت الاتجاه.",
+    "لم تُقرأ قيود المؤلفين."
+   ],
+   "scopeNote": "أطفال وبالغون، عينات غير خاصة بـ ADHD.",
+   "readScope": "قُرئ نحو نصف النص على PMC.",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "brummelman-2017",
+   "type": "study",
+   "level": "L3",
+   "short": "Brummelman وزملاؤه 2017",
+   "cite": "Brummelman E, Nelemans SA, Thomaes S, Orobio de Castro B. When parents’ praise inflates, children’s self-esteem deflates. Child Dev. 2017;88(6):1799-1809.",
+   "doi": "10.1111/cdev.12936",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28857141/",
+   "design": "دراسة طولية بالملاحظة",
+   "n": "120 والدًا وطفلًا، 7–11",
+   "finding": "المدح المبالغ فيه تنبأ بتقدير ذات أقل. المدح غير المبالغ لم يتنبأ بارتفاع ولا انخفاض.",
+   "limits": [
+    "عينة هولندية صغيرة.",
+    "ملاحظة لا تجربة."
+   ],
+   "scopeNote": "أطفال 7–11 من عينة عامة.",
+   "readScope": "الملخص على PubMed.",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "pinquart-gerke-2019",
+   "type": "meta-analysis",
+   "level": "L2",
+   "short": "Pinquart وGerke 2019",
+   "cite": "Pinquart M, Gerke DC. Associations of parenting styles with self-esteem in children and adolescents: a meta-analysis. J Child Fam Stud. 2019.",
+   "doi": "10.1007/s10826-019-01417-5",
+   "url": "https://link.springer.com/doi/10.1007/s10826-019-01417-5",
+   "design": "تحليل تلوي",
+   "n": "116 دراسة",
+   "finding": "الأسلوب الحازم الدافئ ارتبط بتقدير ذات أعلى. وفي البيانات الطولية لم يظهر أن الأسلوب يغيّر تقدير الذات.",
+   "limits": [
+    "قلة الدراسات الطولية.",
+    "الأثر قد يسير من الطفل إلى الوالد."
+   ],
+   "scopeNote": "أطفال ومراهقون، عينات عامة.",
+   "readScope": "الملخص على صفحة الناشر.",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "jelinkova-2024",
+   "type": "study",
+   "level": "L3",
+   "short": "Jelinkova وزملاؤها 2024",
+   "cite": "Jelinkova Z, Charabin, Miller, Climie EA. Self-stigma in youth with ADHD and their parents. J Atten Disord. 2024;28(12):1598-1611.",
+   "doi": "10.1177/10870547241273161",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11403931",
+   "design": "دراسة مقطعية",
+   "n": "52 أسرة، أعمار 8–17",
+   "finding": "الوصمة الذاتية عند الأبناء ارتبطت بتقدير ذات أقل. كانت منخفضة في المتوسط في هذه العينة.",
+   "limits": [
+    "عينة صغيرة.",
+    "أغلب الآباء المشاركين أمهات.",
+    "مقطعية."
+   ],
+   "scopeNote": "أطفال ADHD في كندا.",
+   "readScope": "قُرئ على PMC عبر أداة تلخيص آلية.",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "musser-2016",
+   "type": "study",
+   "level": "L3",
+   "short": "Musser وزملاؤها 2016",
+   "cite": "Musser ED, Karalunas SL, Dieckmann N, Peris TS, Nigg JT. Attention-deficit/hyperactivity disorder developmental trajectories related to parental expressed emotion. J Abnorm Psychol. 2016.",
+   "doi": "",
+   "url": "https://www.apa.org/news/press/releases/2016/02/adhd-critical-parents",
+   "design": "دراسة طولية",
+   "n": "388 بـ ADHD و127 دون",
+   "finding": "النقد الأبوي المستمر ارتبط باستمرار أعراض ADHD. الباحثة تقول إن البيانات لا تثبت أن النقد هو السبب.",
+   "limits": [
+    "قد تكون شدة الأعراض هي ما يستدعي النقد.",
+    "عينة أغلبها بيضاء."
+   ],
+   "scopeNote": "أطفال تابعتهم الدراسة ثلاث سنوات.",
+   "readScope": "قُرئ البيان الصحفي لـ APA لا الدراسة.",
+   "checked": "2026-12-22"
   }
  ]
 }
