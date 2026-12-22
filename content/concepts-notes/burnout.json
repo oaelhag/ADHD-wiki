@@ -1,0 +1,490 @@
+{
+ "reviewed": "2026-12-22",
+ "scope": {
+  "covers": "إنهاك الوالدين (parental burnout): ما هو، وما يرتبط به، وما قد يخففه، خاصة لمن يحمل الرعاية اليومية.",
+  "excludes": "لا تشخّص إنهاكًا ولا اكتئابًا، ولا تعالج إنهاك العمل أو الدراسة، ولا تغني عن مختص."
+ },
+ "reviewer": {
+  "status": "pending"
+ },
+ "frames": [
+  {
+   "id": "care",
+   "ar": "اعتنِ بنفسك",
+   "desc": "استراحات صغيرة مجدولة، ومعالجة مصادر الضغط."
+  },
+  {
+   "id": "compassion",
+   "ar": "الرحمة بالنفس",
+   "desc": "تقليل جلد الذات أثناء اليوم نفسه."
+  },
+  {
+   "id": "body",
+   "ar": "تفريغ الضغط من الجسد",
+   "desc": "حركة وتنفس وتواصل."
+  },
+  {
+   "id": "share",
+   "ar": "توزيع الحمل",
+   "desc": "المشكلة ليست في الفرد وحده: من يحمل ماذا، ومن يسنده."
+  }
+ ],
+ "stancesTitle": "كيف تعالج الكتب الإنهاك",
+ "stancesNote": "التصنيف اجتهاد معدّ الموقع.",
+ "stances": [
+  {
+   "book": "barkley-taking-charge-of-adhd",
+   "ch": "ch10",
+   "stance": "care",
+   "t": "اعتنِ بنفسك لأن ذلك يفيد الطفل. عالج مصدر الضغط لا الشعور وحده، وتناوبا المسؤولية لتكون لكل والد راحة متوقعة.",
+   "basis": "خبرة سريرية"
+  },
+  {
+   "book": "bertin-mindful-parenting-adhd",
+   "ch": "ch3",
+   "stance": "care",
+   "t": "وقت قصير لنفسك ولعلاقاتك، وهدف واحد في كل مرة. الوالد المصاب بـ ADHD قد يصعب عليه تنفيذ الخطط.",
+   "basis": "خبرة سريرية ودراسات يذكرها المؤلف"
+  },
+  {
+   "book": "morgan-parenting-children-adhd-workbook",
+   "ch": "ch3",
+   "stance": "care",
+   "t": "خطوات صغيرة مجدولة، ولو خمس دقائق.",
+   "basis": "كتاب تمارين"
+  },
+  {
+   "book": "uh-dorset-adhd-children-advice-pack",
+   "ch": "ch12",
+   "stance": "care",
+   "t": "أخذ استراحة من الرعاية ليس فشلًا. وإن ساءت الصحة النفسية فاطلبوا الطبيب.",
+   "basis": "منشور خدمة صحية"
+  },
+  {
+   "book": "pollak-self-compassion-for-parents",
+   "ch": "ch1",
+   "stance": "compassion",
+   "t": "وقفة قصيرة لملاحظة حاجتك قبل الانفجار، وكلام لطيف مع النفس.",
+   "basis": "خبرة علاجية وممارسات رحمة"
+  },
+  {
+   "book": "neff-germer-msc-for-burnout",
+   "ch": "ch2",
+   "stance": "compassion",
+   "t": "الإنهاك رعاية غير متوازنة. الرحمة بالنفس داخل اليوم دون وقت إضافي، مع حدود.",
+   "basis": "بحوث المؤلفين وغيرهم"
+  },
+  {
+   "book": "nagoski-burnout",
+   "ch": "ch1",
+   "stance": "body",
+   "t": "حل المشكلة لا يُنهي الضغط في الجسد. الحركة والتنفس والتواصل تُكمل دورة الضغط.",
+   "basis": "تلخيص أبحاث، مع صياغات قوية"
+  },
+  {
+   "book": "nagoski-burnout",
+   "ch": "conclusion",
+   "stance": "share",
+   "t": "العلاج ليس العناية الفردية وحدها، بل أن يعتني الناس ببعضهم.",
+   "basis": "رأي المؤلفتين"
+  },
+  {
+   "book": "rodsky-fair-play",
+   "ch": "ch3",
+   "stance": "share",
+   "t": "العبء موزع بلا عدل غالبًا. انقلوا مسؤوليات كاملة، والسفر لا يعفي الشريك من مهام يمكن أداؤها من بعيد.",
+   "basis": "خبرة المؤلفة ومقابلات"
+  },
+  {
+   "book": "hanson-mother-nurture",
+   "ch": "ch7",
+   "stance": "share",
+   "t": "اتفقا على القيم ثم تفاوضا على العبء، ومنه عبء التخطيط غير المرئي.",
+   "basis": "خبرة المؤلفين"
+  },
+  {
+   "book": "greene-explosive-child",
+   "ch": "ch10",
+   "stance": "share",
+   "t": "مقدم الرعاية الأساسي قد ينهك ويستاء حين يكون الآخر بعيدًا بسبب العمل. التنسيق على طريقة واحدة.",
+   "basis": "خبرة سريرية"
+  },
+  {
+   "book": "fonseca-emotional-intensity-gifted",
+   "ch": "ch2",
+   "stance": "share",
+   "t": "الدعم من أهل آخرين، ومنه عبر الإنترنت.",
+   "basis": "تذكره المؤلفة بمرجع"
+  }
+ ],
+ "passing": [
+  "burdick-adhd-non-medication-treatments",
+  "holderness-adhd-is-awesome",
+  "orlov-adhd-effect-on-marriage",
+  "pink-emery-dirty-laundry",
+  "puryear-your-life-can-be-better",
+  "saline-what-your-adhd-child-wishes-you-knew"
+ ],
+ "otherSense": [
+  "brown-focus-adhd-productivity",
+  "maskell-adhd-a-to-z",
+  "mccabe-how-to-adhd",
+  "guillebeau-time-anxiety",
+  "hamdani-self-care-for-adhd",
+  "hari-stolen-focus",
+  "williams-procrastination-playbook",
+  "oakley-schewe-learn-like-a-pro",
+  "horsley-unlimited-memory",
+  "lembke-dopamine-nation",
+  "pink-drive",
+  "carnegie-how-to-stop-worrying",
+  "barkley-taking-charge-of-adult-adhd"
+ ],
+ "otherSenseNote": "هنا الإنهاك عند البالغ المصاب أو في العمل والدراسة، أو الكلمة بمعنى التعب العام.",
+ "summary": [
+  {
+   "k": "ما هو",
+   "t": "استنزاف طويل في دور الوالدية، قد يصحبه ابتعاد عاطفي عن الأبناء وشعور بالعجز. ليس كسلًا ولا قلة حب.",
+   "refs": [
+    [
+     "bertin-mindful-parenting-adhd",
+     "ch3"
+    ]
+   ],
+   "studies": [
+    "mikolajczak-roskam-2018"
+   ]
+  },
+  {
+   "k": "السبب المرجّح",
+   "t": "اختلال طويل بين ما يضغط وما يسند. ليس صعوبة الطفل وحدها.",
+   "studies": [
+    "mikolajczak-roskam-2018"
+   ]
+  },
+  {
+   "k": "لماذا يهم",
+   "t": "ارتبط بأفكار الهروب والانتحار، وبالإهمال والعنف، وبالخلاف بين الشريكين. لذلك يستحق المساعدة مبكرًا.",
+   "studies": [
+    "mikolajczak-2018-consequences"
+   ]
+  },
+  {
+   "k": "ما قد يساعد",
+   "t": "برامج جماعية خففته في تجارب. ومعها توزيع حقيقي للحمل.",
+   "refs": [
+    [
+     "rodsky-fair-play",
+     "ch3"
+    ]
+   ],
+   "studies": [
+    "pb-meta-2025",
+    "bayot-2024"
+   ]
+  }
+ ],
+ "agree": [
+  {
+   "t": "العناية بالوالد جزء من رعاية الطفل، لا أنانية.",
+   "refs": [
+    [
+     "barkley-taking-charge-of-adhd",
+     "ch10"
+    ],
+    [
+     "bertin-mindful-parenting-adhd",
+     "ch3"
+    ],
+    [
+     "uh-dorset-adhd-children-advice-pack",
+     "ch12"
+    ]
+   ]
+  },
+  {
+   "t": "خطوة صغيرة منتظمة أقرب للتنفيذ من خطة كبيرة.",
+   "refs": [
+    [
+     "morgan-parenting-children-adhd-workbook",
+     "ch3"
+    ],
+    [
+     "bertin-mindful-parenting-adhd",
+     "ch3"
+    ]
+   ]
+  }
+ ],
+ "differ": [
+  {
+   "t": "هل الحل فردي؟",
+   "why": "بعض الكتب تركز على عادات الوالد. ناغوسكي ورودسكي تقولان إن توزيع الحمل والدعم من الآخرين أساس. النموذج البحثي يشمل الاثنين.",
+   "refs": [
+    [
+     "barkley-taking-charge-of-adhd",
+     "ch10"
+    ],
+    [
+     "nagoski-burnout",
+     "conclusion"
+    ],
+    [
+     "rodsky-fair-play",
+     "ch3"
+    ]
+   ],
+   "studies": [
+    "mikolajczak-roskam-2018"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "q": "«أهل أطفال ADHD أكثر عرضة للإنهاك»",
+   "verdict": "مرجّح ولم نقرأ رقمًا خاصًا بـ ADHD",
+   "confidence": "low",
+   "t": "دراسة وجدت إنهاكًا أعلى عند أهل أطفال باحتياجات خاصة، دون معرفة التشخيصات. وباركلي يذكر ضغطًا مرتفعًا.",
+   "refs": [
+    [
+     "barkley-taking-charge-of-adhd",
+     "ch10"
+    ]
+   ],
+   "studies": [
+    "roskam-2023"
+   ]
+  },
+  {
+   "q": "«اليقظة الذهنية هي أفضل علاج»",
+   "verdict": "لم يثبت تفوقها",
+   "confidence": "low",
+   "t": "برنامج اليقظة والرحمة لم يتفوق على برنامج آخر، في عيّنة صغيرة.",
+   "studies": [
+    "bayot-2024"
+   ]
+  },
+  {
+   "q": "«مع الوقت يزول وحده»",
+   "verdict": "لم نقرأ دليلًا على ذلك",
+   "confidence": "unrated",
+   "t": "لا تنتظروا. من يشعر به يستحق دعمًا الآن.",
+   "studies": [
+    "mikolajczak-roskam-2018"
+   ]
+  }
+ ],
+ "howtoNote": "اختاروا خطوة واحدة هذا الأسبوع. لا تضيفوا الخطوات كلها إلى حمل المنهك.",
+ "howto": [
+  {
+   "id": "notice",
+   "title": "أولًا: لاحظوا",
+   "steps": [
+    {
+     "t": "اسألوا: ما الذي يضغطني؟ وما الذي يسندني؟ اكتبوا ثلاثة من كل جهة.",
+     "why": "الإنهاك يرتبط باختلال هذا الميزان.",
+     "level": "do",
+     "studies": [
+      "mikolajczak-roskam-2018"
+     ]
+    },
+    {
+     "t": "اكتبوا الأحداث التي تسبق الانفجار، واختاروا واحدًا لتغييره.",
+     "why": "معالجة المصدر لا الشعور وحده.",
+     "level": "do",
+     "refs": [
+      [
+       "barkley-taking-charge-of-adhd",
+       "ch10"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "share",
+   "title": "خففوا الحمل فعلًا",
+   "steps": [
+    {
+     "t": "يتولى الطرف الآخر مسؤولية كاملة: تخطيطها وتذكرها وتنفيذها، لا «مساعدة عند الطلب».",
+     "why": "التخطيط حمل لا يُرى.",
+     "level": "do",
+     "refs": [
+      [
+       "rodsky-fair-play",
+       "ch3"
+      ],
+      [
+       "hanson-mother-nurture",
+       "ch7"
+      ]
+     ]
+    },
+    {
+     "t": "إن كان أحد الوالدين مسافرًا: متابعة المدرسة، وحجز المواعيد، وطلب الأغراض.",
+     "why": "رودسكي: السفر لا يعفي من مهام تُدار من بعيد.",
+     "level": "do",
+     "refs": [
+      [
+       "rodsky-fair-play",
+       "ch3"
+      ]
+     ]
+    },
+    {
+     "t": "اطلبوا من قريب أو صديق عونًا محددًا ووقتًا محددًا.",
+     "why": "الدعم الخارجي من الموارد.",
+     "level": "do",
+     "refs": [
+      [
+       "nagoski-burnout",
+       "ch6"
+      ]
+     ],
+     "studies": [
+      "mikolajczak-roskam-2018"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "self",
+   "title": "استراحة صغيرة",
+   "steps": [
+    {
+     "t": "خمس إلى خمس عشرة دقيقة مكتوبة في اليوم لشيء يريحكم.",
+     "why": "ما لا يُجدول لا يأتي.",
+     "level": "do",
+     "refs": [
+      [
+       "morgan-parenting-children-adhd-workbook",
+       "ch3"
+      ],
+      [
+       "bertin-mindful-parenting-adhd",
+       "ch3"
+      ]
+     ]
+    },
+    {
+     "t": "حركة أو تنفس بطيء بعد المواقف الثقيلة.",
+     "why": "الضغط يبقى في الجسد بعد انتهاء الموقف.",
+     "level": "do",
+     "refs": [
+      [
+       "nagoski-burnout",
+       "ch1"
+      ]
+     ]
+    },
+    {
+     "t": "كلموا أنفسكم كما تكلمون صديقًا منهكًا.",
+     "why": "تمرين الرحمة بالنفس.",
+     "level": "do",
+     "refs": [
+      [
+       "neff-germer-msc-for-burnout",
+       "ch2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "help",
+   "title": "متى تطلبون مختصًا",
+   "steps": [
+    {
+     "t": "إن استمر الإنهاك أو ساءت الحالة النفسية، راجعوا طبيبًا أو مختصًا نفسيًا، واسألوا عن برنامج دعم للأهل.",
+     "why": "البرامج الموجهة خففته في تجارب.",
+     "level": "do",
+     "refs": [
+      [
+       "uh-dorset-adhd-children-advice-pack",
+       "ch12"
+      ]
+     ],
+     "studies": [
+      "pb-meta-2025"
+     ]
+    }
+   ]
+  }
+ ],
+ "redFlags": [
+  "أفكار إيذاء النفس أو تمني عدم الاستيقاظ: اطلبوا الطوارئ أو مختصًا فورًا، ولا تبقوا وحدكم.",
+  "رغبة ملحة في الهروب وترك كل شيء.",
+  "خوف من أن تؤذي طفلك، أو ضرب أو إهمال حدث: اطلبوا عونًا اليوم.",
+  "انعدام النوم أو الأكل لأيام، أو استعمال مادة لتحمل اليوم."
+ ],
+ "redFlagsNote": "هذه ليست فشلًا. هي علامة أنكم تحتاجون من يسندكم الآن.",
+ "gaps": [
+  "لم نقرأ دراسة خاصة بإنهاك أهل أطفال ADHD بمقياس الإنهاك الوالدي.",
+  "لم نقرأ دراسات على أسر عربية أو على أهل يعيشون فراقًا قسريًا.",
+  "تحليل التدخلات قُرئ منه مقتطف فقط.",
+  "لم نقرأ النص الكامل لدراسة العواقب ولا دراسة 42 بلدًا.",
+  "ربط الكتب العابرة بالمفهوم آلي ولم يُراجع موضعًا موضعًا."
+ ],
+ "tools": [
+  [
+   "nagoski-burnout",
+   2
+  ],
+  [
+   "neff-germer-msc-for-burnout",
+   1
+  ],
+  [
+   "pollak-self-compassion-for-parents",
+   2
+  ],
+  [
+   "rodsky-fair-play",
+   5
+  ],
+  [
+   "barkley-taking-charge-of-adhd",
+   14
+  ],
+  [
+   "hanson-mother-nurture",
+   10
+  ]
+ ],
+ "related": [
+  "self-compassion",
+  "united-front",
+  "resilience",
+  "repair"
+ ],
+ "evidence": [
+  {
+   "id": "mikolajczak-roskam-2018",
+   "use": "ميزان المخاطر والموارد."
+  },
+  {
+   "id": "mikolajczak-2018-consequences",
+   "use": "ما يرتبط بالإنهاك من مخاطر."
+  },
+  {
+   "id": "roskam-2021",
+   "use": "يختلف انتشاره بين الثقافات."
+  },
+  {
+   "id": "roskam-2023",
+   "use": "الاحتياجات الخاصة وتراكم العوامل."
+  },
+  {
+   "id": "bayot-2024",
+   "use": "برنامجان خففاه دون تفوق أحدهما."
+  },
+  {
+   "id": "pb-meta-2025",
+   "use": "التدخلات تخففه في المتوسط."
+  },
+  {
+   "id": "gavin-2023",
+   "use": "أهل أطفال ADHD يصفون ضغط الواجب وحكمهم على أنفسهم."
+  }
+ ]
+}

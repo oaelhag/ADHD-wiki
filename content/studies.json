@@ -3806,6 +3806,124 @@
    "scopeNote": "قيس الأقران بعمر نحو 10 سنوات والنتائج في المراهقة.",
    "readScope": "قُرئت مخطوطة المؤلف.",
    "checked": "2026-12-22"
+  },
+  {
+   "id": "mikolajczak-roskam-2018",
+   "type": "دراسة تتبعية ونموذج نظري",
+   "level": "L3",
+   "short": "Mikolajczak وRoskam 2018",
+   "cite": "Mikolajczak M, Roskam I. A theoretical and clinical framework for parental burnout: The balance between risks and resources (BR2). Front Psychol. 2018;9:886.",
+   "doi": "10.3389/fpsyg.2018.00886",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6006266/",
+   "design": "استبيان إلكتروني على موجتين بفاصل نحو ستة أشهر.",
+   "n": "923 والدًا، أغلبهم في بلجيكا",
+   "finding": "ميزان المخاطر والموارد تنبأ بالإنهاك (نحو 28% من التباين بعد ستة أشهر). ومن العوامل الخاصة بالوالدية: دعم الشريك في التربية والدعم الخارجي وأسلوب التربية.",
+   "limits": [
+    "عيّنة أوروبية متعلمة أغلبها نساء.",
+    "فقد نحو 40% في الموجة الثانية.",
+    "تقرير ذاتي.",
+    "من مؤلفي المقياس نفسه."
+   ],
+   "scopeNote": "أهل عمومًا، لا أهل أطفال ADHD.",
+   "readScope": "قُرئت المقالة على PMC دون الملاحق.",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "mikolajczak-2018-consequences",
+   "type": "دراسة مقطعية",
+   "level": "L3",
+   "short": "Mikolajczak وآخرون 2018",
+   "cite": "Mikolajczak M, Brianda ME, Avalosse H, Roskam I. Consequences of parental burnout: Its specific effect on child neglect and violence. Child Abuse Negl. 2018;80:134-145.",
+   "doi": "10.1016/j.chiabu.2018.03.025",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29604504/",
+   "design": "استبيان مقارن بين إنهاك الوالدين وإنهاك العمل.",
+   "n": "1,551 والدًا",
+   "finding": "ارتبط إنهاك الوالدين بأفكار الهروب وأفكار الانتحار، وبالإهمال والعنف تجاه الأطفال، وبخلاف الشريكين.",
+   "limits": [
+    "مقطعية: لا تثبت السبب.",
+    "تقرير ذاتي."
+   ],
+   "scopeNote": "أهل عمومًا.",
+   "readScope": "قُرئ الملخص.",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "roskam-2021",
+   "type": "دراسة دولية مقطعية",
+   "level": "L3",
+   "short": "Roskam وآخرون 2021",
+   "cite": "Roskam I, Aguiar J, Akgun E, et al. Parental burnout around the globe: A 42-country study. Affect Sci. 2021;2(1):58-79.",
+   "doi": "10.1007/s42761-020-00028-4",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33758826/",
+   "design": "استبيان في 42 بلدًا.",
+   "n": "17,409 والدين (71% أمهات)",
+   "finding": "انتشار الإنهاك يختلف كثيرًا بين البلدان، ويزيد في الثقافات الفردية.",
+   "limits": [
+    "مقطعية، وعيّنات غير ممثلة بالضرورة.",
+    "المقارنة بين ثقافات صعبة."
+   ],
+   "scopeNote": "أهل عمومًا.",
+   "readScope": "قُرئ الملخص.",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "roskam-2023",
+   "type": "دراسة مقطعية",
+   "level": "L3",
+   "short": "Roskam وMikolajczak 2023",
+   "cite": "Roskam I, Mikolajczak M. Parental burnout in the context of special needs, adoption, and single parenthood. Children. 2023;10(7):1131.",
+   "doi": "10.3390/children10071131",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10378352/",
+   "design": "مقارنة مجموعات متطابقة من استبيان.",
+   "n": "2,563 والدًا؛ مقارنة الاحتياجات الخاصة على 25 زوجًا فقط",
+   "finding": "أهل أطفال باحتياجات خاصة كان إنهاكهم أعلى (d=0.68)، وارتفع المتوسط كلما تراكمت عوامل الهشاشة.",
+   "limits": [
+    "لا بيانات عن تشخيص الأطفال، فلا نعرف كم منهم ADHD.",
+    "المجموعة المقارنة صغيرة.",
+    "مقطعية."
+   ],
+   "scopeNote": "أغلبهم أمهات في بلجيكا.",
+   "readScope": "قُرئت المقالة على PMC.",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "bayot-2024",
+   "type": "مقارنة بين برنامجين",
+   "level": "L3",
+   "short": "Bayot وآخرون 2024",
+   "cite": "Bayot M, Brianda ME, van der Straten N, Mikolajczak M, Shankland R, Roskam I. Treating parental burnout: Impact and particularities of a mindfulness- and compassion-based approach. Children. 2024;11:168.",
+   "doi": "10.3390/children11020168",
+   "url": "https://mdpi.com/2227-9067/11/2/168",
+   "design": "برنامجان جماعيان 8 أسابيع: يقظة ورحمة بالنفس، مقابل «التربية في توازن».",
+   "n": "44 حُللت بياناتهم من 76",
+   "finding": "تحسن الإنهاك في المجموعتين دون فرق بينهما. وسبعة والدين ذكروا إنهاكًا أعلى بعد البرنامج.",
+   "limits": [
+    "عيّنة أصغر من المطلوب (158).",
+    "لا مجموعة بلا تدخل.",
+    "التزام ضعيف بالتمارين المنزلية."
+   ],
+   "scopeNote": "أهل عمومًا في بلجيكا.",
+   "readScope": "قُرئ الجزء الأول من النص (نحو 85%).",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "pb-meta-2025",
+   "type": "تحليل تلوي للتدخلات",
+   "level": "L2",
+   "short": "تحليل تلوي للتدخلات (PubMed 41443317)",
+   "cite": "A meta-analysis of parental burnout interventions. PubMed PMID 41443317.",
+   "doi": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41443317/",
+   "design": "تحليل تلوي لتدخلات نفسية وتثقيفية.",
+   "n": "15 دراسة، 1,380 مشاركًا",
+   "finding": "التجارب المعشّاة أظهرت خفضًا متوسطًا إلى كبير في الإنهاك، استمر حتى ثلاثة أشهر.",
+   "limits": [
+    "قُرئ مقتطف من الملخص ظهر في البحث فقط، والصفحة لم تُفتح.",
+    "عدد المؤلفين وأسماؤهم لم تظهر."
+   ],
+   "scopeNote": "أهل عمومًا وأهل أطفال بأمراض مزمنة.",
+   "readScope": "مقتطف من الملخص في نتائج البحث فقط.",
+   "checked": "2026-12-22"
   }
  ]
 }
