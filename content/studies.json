@@ -3924,6 +3924,124 @@
    "scopeNote": "أهل عمومًا وأهل أطفال بأمراض مزمنة.",
    "readScope": "مقتطف من الملخص في نتائج البحث فقط.",
    "checked": "2026-12-22"
+  },
+  {
+   "id": "zhao-2022",
+   "type": "meta-analysis",
+   "level": "L2",
+   "short": "Zhao وزملاؤه 2022",
+   "cite": "Zhao F, Wu H, Li Y, Zhang H, Hou J. Coparenting behavior and children internalizing/externalizing problems: a meta-analysis. Int J Environ Res Public Health. 2022;19(16):10346.",
+   "doi": "10.3390/ijerph191610346",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9407961",
+   "design": "تحليل تلوي",
+   "n": "93 دراسة، 41,207 مشاركين",
+   "finding": "ارتبط تعاون الوالدين بمشكلات سلوكية وانفعالية أقل، والخلاف بمشكلات أكثر. الارتباط صغير، وكان الخلاف أقوى الأبعاد.",
+   "limits": [
+    "ارتباط لا سببية.",
+    "لم يضبط أثر العلاقة الزوجية.",
+    "في النص تضارب في أثر العمر على المشكلات الداخلية."
+   ],
+   "scopeNote": "أطفال ومراهقون من عينات عامة، ليست خاصة بـ ADHD.",
+   "readScope": "قُرئ الجزء الأكبر من النص على PMC (نحو 100 ألف من 162 ألف حرف).",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "eira-nunes-2021",
+   "type": "meta-analysis",
+   "level": "L2",
+   "short": "Eira Nunes وزملاؤه 2021",
+   "cite": "Eira Nunes C, de Roten Y, El Ghaziri N, Favez N, Darwiche J. Co-parenting programs: a systematic review and meta-analysis. Fam Relat. 2021;70(3):756-776.",
+   "doi": "10.1111/fare.12438",
+   "url": "https://research.dial.uclouvain.be/bitstreams/04c47b91-d369-40c2-8a49-c109d7311a1f/download",
+   "design": "مراجعة منهجية وتحليل تلوي لتجارب عشوائية",
+   "n": "25 دراسة، منها 16 في التحليل",
+   "finding": "برامج تنسيق الوالدين لها أثر صغير في المتوسط. أثرها على تكيّف الطفل لم يكن دالًا إحصائيًا.",
+   "limits": [
+    "تباين متوسط بين الدراسات.",
+    "جودة متفاوتة.",
+    "مقالات بالإنجليزية فقط."
+   ],
+   "scopeNote": "أزواج في برامج منظمة، لا فراق قسري.",
+   "readScope": "قُرئ ملف المؤلفين عبر أداة تلخيص آلية للصفحة.",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "fellmeth-2018",
+   "type": "meta-analysis",
+   "level": "L2",
+   "short": "Fellmeth وزملاؤه 2018",
+   "cite": "Fellmeth G, Rose-Clarke K, Zhao C, et al. Health impacts of parental migration on left-behind children and adolescents: a systematic review and meta-analysis. Lancet. 2018;392(10164):2567-2582.",
+   "doi": "10.1016/S0140-6736(18)32558-3",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6294734",
+   "design": "مراجعة منهجية وتحليل تلوي",
+   "n": "111 دراسة، 264,967 طفلًا",
+   "finding": "أبناء المهاجرين لديهم أعراض اكتئاب وسلوك أعلى قليلًا في المتوسط. في أعراض الاكتئاب لم يظهر فرق واضح حين هاجر أحد الوالدين فقط.",
+   "limits": [
+    "82% من الدراسات من الصين وعن هجرة داخلية.",
+    "أغلبها مقطعية.",
+    "لا دراسات عن هجرة قسرية."
+   ],
+   "scopeNote": "هجرة عمل، لا فراق سياسي. لا يصح تعميمه مباشرة.",
+   "readScope": "قُرئ نحو ثلثي النص على PMC.",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "baude-2023",
+   "type": "review",
+   "level": "L4",
+   "short": "Baude وزملاؤها 2023",
+   "cite": "Baude A, Henaff G, Potin E, Bourassa A, Saint Jacques MC, Noël J. Information and communication technology use among children separated from one or both parents: a scoping review. Fam Relat. 2023;72(2):601-620.",
+   "doi": "",
+   "url": "https://aifs.gov.au/resources/short-articles/ict-use-enhance-parent-child-relationships-after-separation",
+   "design": "مراجعة استكشافية",
+   "n": "11 دراسة",
+   "finding": "الاتصال بالتقنية ساعد على إبقاء الرابطة عند كثيرين. وبعضهم وجده مؤلمًا أو باردًا حين يكون الوسيلة الوحيدة. والخلاف بين الوالدين يزيد المخاطر.",
+   "limits": [
+    "قاعدة أدلة صغيرة.",
+    "لا نتائج خاصة بالعمر."
+   ],
+   "scopeNote": "انفصال الوالدين ورعاية بديلة، لا أسر متزوجة فرّقتها الظروف.",
+   "readScope": "لم تُقرأ الدراسة نفسها؛ قُرئ عرض معهد AIFS الأسترالي لها.",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "friedman-2024",
+   "type": "study",
+   "level": "L3",
+   "short": "Friedman وزملاؤها 2024",
+   "cite": "Friedman SL, Sigelman CK, Gepty AA. Sources of variability in remote communication between deployed military fathers and their children. Parenting. 2024;25(4).",
+   "doi": "10.1080/15295192.2024.2416991",
+   "url": "https://www.centreforevidence.org/article/20241024-sources-of-variability-in-remote-communication-between-deployed-military-fathers-and-their-children",
+   "design": "دراسة مقطعية",
+   "n": "72 أبًا عسكريًا وشريكاتهم، أبناء 4–17",
+   "finding": "جودة التواصل عن بعد ارتبطت بسلوك الطفل وضغط الأب وقرب الوالدين. ولم ترتبط هذه العوامل بعدد مرات الاتصال.",
+   "limits": [
+    "عينة صغيرة وعسكرية.",
+    "ارتباط لا سببية، وقد يكون سلوك الطفل هو ما يصعّب التواصل."
+   ],
+   "scopeNote": "آباء منتشرون عسكريًا.",
+   "readScope": "قُرئ ملخص على موقع وسيط؛ صفحة المجلة لم تفتح.",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "schirl-2022",
+   "type": "study",
+   "level": "L3",
+   "short": "Schirl وزملاؤها 2022",
+   "cite": "Schirl J, Ruth E, Zemp M. Parenting stress and couple relationship quality in parents of children with ADHD: the moderating role of dyadic coping. Int J Appl Posit Psychol. 2022.",
+   "doi": "10.1007/s41042-022-00082-2",
+   "url": "https://uscholar.univie.ac.at/detail/o:1637043.pdf",
+   "design": "استبيان مقطعي عبر الإنترنت",
+   "n": "446 والدًا",
+   "finding": "ضغط الوالدية أعلى بكثير عند أهل أطفال ADHD. جودة علاقة الزوجين لم تختلف بين المجموعتين.",
+   "limits": [
+    "95.5% أمهات ومن طرف واحد.",
+    "التشخيص من قول الأهل.",
+    "أثر التكيّف السلبي هشّ."
+   ],
+   "scopeNote": "أطفال 6–16 سنة.",
+   "readScope": "قُرئ الملف عبر أداة تلخيص آلية للصفحة.",
+   "checked": "2026-12-22"
   }
  ]
 }
