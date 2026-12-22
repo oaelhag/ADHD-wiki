@@ -1,6 +1,27 @@
 [
   {
     "date": "2026-12-22",
+    "title": "استكمال ثمانية ملخصات",
+    "note": "أُعيد ما اختُصر في صفحات ثمانية كتب: «ابدأ من هنا»، والموازنة، والأسئلة والأرقام، وملاحظات الجودة.",
+    "books": [
+      "ahrens-smart-notes",
+      "forte-para-method",
+      "kleon-steal-like-an-artist",
+      "sivers-anything-you-want",
+      "webster-stratton-herbert-troubled-families",
+      "weiss-million-dollar-consulting",
+      "kirkpatrick-four-levels",
+      "neufeld-mate-hold-on-to-your-kids"
+    ],
+    "links": [
+      [
+        "#/book/ahrens-smart-notes",
+        "افتح الكتاب"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-22",
     "title": "دراسة الأصدقاء والتنمر، ومفاهيم جديدة",
     "note": "دراسة جديدة عن صداقات الطفل ورفض الأقران والتنمر. وأضيفت مصادر أولية جديدة إلى دراسات سابقة، وعشرة مفاهيم كانت ترد في الكتب ولا تظهر في صفحة المفاهيم، منها فرط التركيز والإنهاك واليقظة الذهنية.",
     "books": []
