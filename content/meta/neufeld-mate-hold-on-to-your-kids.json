@@ -1,0 +1,137 @@
+{
+ "note": "تصنيف المستفيدين والأدوات اجتهاد من معدّ الموقع وليس رأي المؤلف.",
+ "sensitiveChapters": [
+  "10",
+  "11",
+  "12",
+  "21"
+ ],
+ "chapterAudiences": {
+  "default": [
+   "parents",
+   "teachers"
+  ]
+ },
+ "tools": {
+  "1": {
+   "kind": "علاقة",
+   "audiences": [
+    "parents",
+    "teachers"
+   ],
+   "tag": "book"
+  },
+  "2": {
+   "kind": "تواصل",
+   "audiences": [
+    "parents",
+    "teachers"
+   ],
+   "tag": "book"
+  },
+  "3": {
+   "kind": "علاقة",
+   "audiences": [
+    "parents",
+    "teachers"
+   ],
+   "tag": "book"
+  },
+  "4": {
+   "kind": "علاقة",
+   "audiences": [
+    "parents",
+    "teachers"
+   ],
+   "tag": "book"
+  },
+  "5": {
+   "kind": "تواصل",
+   "audiences": [
+    "parents",
+    "teachers"
+   ],
+   "tag": "book"
+  },
+  "6": {
+   "kind": "علاقة",
+   "audiences": [
+    "parents",
+    "teachers"
+   ],
+   "tag": "book"
+  },
+  "7": {
+   "kind": "تواصل",
+   "audiences": [
+    "parents",
+    "teachers"
+   ],
+   "tag": "book"
+  },
+  "8": {
+   "kind": "تنظيم الانفعال",
+   "audiences": [
+    "parents",
+    "teachers"
+   ],
+   "tag": "book"
+  },
+  "9": {
+   "kind": "تواصل",
+   "audiences": [
+    "parents",
+    "teachers"
+   ],
+   "tag": "book"
+  },
+  "10": {
+   "kind": "تواصل",
+   "audiences": [
+    "parents",
+    "teachers"
+   ],
+   "tag": "book"
+  },
+  "11": {
+   "kind": "روتين",
+   "audiences": [
+    "parents",
+    "teachers"
+   ],
+   "tag": "book"
+  },
+  "12": {
+   "kind": "روتين",
+   "audiences": [
+    "parents",
+    "teachers"
+   ],
+   "tag": "book"
+  },
+  "13": {
+   "kind": "دعم",
+   "audiences": [
+    "parents",
+    "teachers"
+   ],
+   "tag": "book"
+  },
+  "14": {
+   "kind": "روتين",
+   "audiences": [
+    "parents",
+    "teachers"
+   ],
+   "tag": "book"
+  },
+  "15": {
+   "kind": "علاقة",
+   "audiences": [
+    "parents",
+    "teachers"
+   ],
+   "tag": "book"
+  }
+ }
+}

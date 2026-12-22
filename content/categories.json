@@ -1591,6 +1591,99 @@
         "حل المشكلات",
         "العصف الذهني"
       ]
+    },
+    "ahrens-smart-notes": {
+      "cats": [
+        "self-development",
+        "education",
+        "adult-skills"
+      ],
+      "tags": [
+        "تدوين الملاحظات",
+        "التعلم",
+        "الكتابة",
+        "العقل الثاني"
+      ]
+    },
+    "forte-para-method": {
+      "cats": [
+        "adult-skills",
+        "self-development"
+      ],
+      "tags": [
+        "التنظيم",
+        "المشاريع",
+        "الملفات الرقمية"
+      ]
+    },
+    "kleon-steal-like-an-artist": {
+      "cats": [
+        "self-development",
+        "adult-skills"
+      ],
+      "tags": [
+        "الإبداع",
+        "العادات",
+        "الهوايات"
+      ]
+    },
+    "sivers-anything-you-want": {
+      "cats": [
+        "self-development",
+        "adult-skills"
+      ],
+      "tags": [
+        "ريادة الأعمال",
+        "القرارات",
+        "التفويض"
+      ]
+    },
+    "webster-stratton-herbert-troubled-families": {
+      "cats": [
+        "parenting",
+        "caregiver",
+        "emotions"
+      ],
+      "tags": [
+        "تدريب الوالدين",
+        "المدح",
+        "الحدود",
+        "الإنهاك"
+      ]
+    },
+    "weiss-million-dollar-consulting": {
+      "cats": [
+        "self-development"
+      ],
+      "tags": [
+        "الاستشارة",
+        "التسعير",
+        "التسويق"
+      ]
+    },
+    "kirkpatrick-four-levels": {
+      "cats": [
+        "self-development",
+        "education"
+      ],
+      "tags": [
+        "تقييم التدريب",
+        "الأداء",
+        "القياس"
+      ]
+    },
+    "neufeld-mate-hold-on-to-your-kids": {
+      "cats": [
+        "parenting",
+        "communication",
+        "emotions"
+      ],
+      "tags": [
+        "التعلق",
+        "الأقران",
+        "الانضباط",
+        "الشاشات"
+      ]
     }
   }
 }

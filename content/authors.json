@@ -97,7 +97,8 @@
     "ar": "غابور ماتي",
     "books": [
       "mate-scattered-minds",
-      "mate-when-the-body-says-no"
+      "mate-when-the-body-says-no",
+      "neufeld-mate-hold-on-to-your-kids"
     ]
   },
   {
@@ -574,7 +575,8 @@
     "id": "webster-stratton",
     "ar": "ويبستر-ستراتون",
     "books": [
-      "webster-stratton-incredible-years"
+      "webster-stratton-incredible-years",
+      "webster-stratton-herbert-troubled-families"
     ]
   },
   {
@@ -687,6 +689,48 @@
     "ar": "جيريمي أتلي وبيري كليبان",
     "books": [
       "utley-klebahn-ideaflow"
+    ]
+  },
+  {
+    "id": "ahrens",
+    "ar": "سونكه آرنس",
+    "books": [
+      "ahrens-smart-notes"
+    ]
+  },
+  {
+    "id": "forte",
+    "ar": "تياغو فورتي",
+    "books": [
+      "forte-para-method"
+    ]
+  },
+  {
+    "id": "kleon",
+    "ar": "أوستن كليون",
+    "books": [
+      "kleon-steal-like-an-artist"
+    ]
+  },
+  {
+    "id": "sivers",
+    "ar": "ديريك سيفرز",
+    "books": [
+      "sivers-anything-you-want"
+    ]
+  },
+  {
+    "id": "weiss",
+    "ar": "آلان وايس",
+    "books": [
+      "weiss-million-dollar-consulting"
+    ]
+  },
+  {
+    "id": "kirkpatrick",
+    "ar": "كيركباتريك",
+    "books": [
+      "kirkpatrick-four-levels"
     ]
   }
 ]

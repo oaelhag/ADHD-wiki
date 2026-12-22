@@ -1,5 +1,54 @@
 [
   {
+    "date": "2026-12-22",
+    "title": "ثمانية كتب جديدة",
+    "note": "كتابان في التربية: Hold On to Your Kids (نيوفيلد وماتيه) وTroubled Families (ويبستر-ستراتون وهربرت، لأعمار 3–8). وستة كتب عامة: آرنس، فورتي، كليون، سيفرز، وايس، كيركباتريك. تغيّر عدد المواقف في دراسات المكافآت والعزل، وأضيفت مواقف في العناد والشاشات والتحفيز والفاعلية الذاتية وطرق المذاكرة.",
+    "books": [
+      "neufeld-mate-hold-on-to-your-kids",
+      "webster-stratton-herbert-troubled-families",
+      "ahrens-smart-notes",
+      "forte-para-method",
+      "kleon-steal-like-an-artist",
+      "sivers-anything-you-want",
+      "weiss-million-dollar-consulting",
+      "kirkpatrick-four-levels"
+    ],
+    "links": [
+      [
+        "#/book/neufeld-mate-hold-on-to-your-kids",
+        "تمسّك بأولادك"
+      ],
+      [
+        "#/book/webster-stratton-herbert-troubled-families",
+        "أسر مضطربة"
+      ],
+      [
+        "#/book/ahrens-smart-notes",
+        "الملاحظات الذكية"
+      ],
+      [
+        "#/book/forte-para-method",
+        "PARA"
+      ],
+      [
+        "#/book/kleon-steal-like-an-artist",
+        "اسرق كالفنان"
+      ],
+      [
+        "#/book/sivers-anything-you-want",
+        "أي شيء تريده"
+      ],
+      [
+        "#/book/weiss-million-dollar-consulting",
+        "مليون دولار من الاستشارة"
+      ],
+      [
+        "#/book/kirkpatrick-four-levels",
+        "تقييم التدريب"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-11",
     "title": "أُضيف حديثًا",
     "note": "«تدفق الأفكار» (Ideaflow) لأتلي وكليبان: كتاب عن توليد الأفكار واختبارها بتجارب صغيرة (ليس عن ADHD).",

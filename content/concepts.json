@@ -5012,7 +5012,7 @@
    "Daily Report Card",
    "DRC",
    "Section 504",
-   "IDEA"
+   "(IDEA)"
   ]
  },
  {
@@ -5255,5 +5255,11 @@
    "الثقة بقدرته",
    "الثقة بقدرتهم"
   ]
- }
+ },
+  {"id": "peer-orientation", "ar": "توجّه الأقران", "en": "Peer orientation", "tag": "book", "def": "أن يصير الأقران مرجع الطفل وبوصلته بدل الكبار المتعلق بهم (مفهوم نيوفيلد وماتيه).", "patterns": ["توجّه الأقران", "peer orientation"]},
+  {"id": "collecting", "ar": "جمع الطفل (Collecting)", "en": "Collecting", "tag": "book", "def": "استعادة الاتصال بالطفل بودّ قبل توجيهه، وخصوصًا بعد كل انفصال.", "patterns": ["اجمع أولادك", "(collecting)", "رقصة التعلق"]},
+  {"id": "attachment-village", "ar": "قرية التعلق", "en": "Attachment village", "tag": "book", "def": "شبكة كبار موثوقين يتعلق بهم الطفل ويسندون الوالدين.", "patterns": ["قرية التعلق", "attachment village"]},
+  {"id": "para-method", "ar": "طريقة PARA", "en": "PARA", "tag": "book", "def": "ترتيب المعلومات الرقمية في مشاريع ومجالات وموارد وأرشيف.", "patterns": ["طريقة para", "التعريف بـ para", "projects, areas"]},
+  {"id": "slip-box", "ar": "صندوق البطاقات (Zettelkasten)", "en": "Slip-box", "tag": "book", "def": "ملاحظات قصيرة بكلماتك، مترابطة، تنمو منها الأفكار والكتابة.", "patterns": ["zettelkasten", "slip-box", "صندوق البطاقات"]},
+  {"id": "value-based-fees", "ar": "التسعير على القيمة", "en": "Value-based fees", "tag": "book", "def": "تحديد الأجر بقيمة النتيجة للعميل لا بالساعات.", "patterns": ["التسعير على القيمة", "value-based"]}
 ]
