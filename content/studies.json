@@ -3586,6 +3586,226 @@
    ],
    "scopeNote": "الجدل قائم؛ لا نقول إن النظرية خاطئة بل إن أثر التدخلات الواسعة ضعيف أو غير مؤكد.",
    "checked": "2026-12-06"
+  },
+  {
+   "id": "ginapp-2022",
+   "type": "مراجعة سريعة لدراسات نوعية",
+   "level": "L2",
+   "short": "Ginapp وآخرون 2022",
+   "cite": "Ginapp CM, Macdonald-Gagnon G, Angarita GA, Bold KW, Potenza MN. The lived experiences of adults with attention-deficit/hyperactivity disorder: A rapid review of qualitative evidence. Front Psychiatry. 2022;13:949321.",
+   "doi": "10.3389/fpsyt.2022.949321",
+   "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2022.949321/full",
+   "design": "مراجعة سريعة لدراسات نوعية (أغلبها مقابلات)، بحث في ثلاث قواعد حتى أكتوبر 2021.",
+   "n": "35 دراسة",
+   "finding": "تكرر في وصف البالغين لحياتهم: صعوبة تنظيم الانفعال (ويرى المؤلفون أنها كثيرًا ما تُغفل)، وصعوبة التنظيم والروتين مع حيل مثل القوائم والمنبهات، وانخفاض تقدير الذات الذي تحسّن غالبًا بعد التشخيص.",
+   "limits": [
+    "مراجعة سريعة، فقد تفوتها دراسات، ودراساتها متفاوتة الجودة.",
+    "دراسات نوعية: تصف التجربة ولا تقيس مدى انتشارها.",
+    "المشاركون أغلبهم ذكور بيض، ولا أحد من أفريقيا."
+   ],
+   "scopeNote": "بالغون لا أطفال.",
+   "readScope": "قُرئ الجزء الأول من النص الكامل (نحو الثلثين).",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "french-2024",
+   "type": "مراجعة مظلية",
+   "level": "L2",
+   "short": "French وآخرون 2024",
+   "cite": "French B, Nalbant G, Wright H, Sayal K, Daley D, Groom MJ, Cassidy S, Hall CL. The impacts associated with having ADHD: an umbrella review. Front Psychiatry. 2024;15:1343314.",
+   "doi": "10.3389/fpsyt.2024.1343314",
+   "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2024.1343314/full",
+   "design": "مراجعة للمراجعات المنشورة 1991–2023 مع تركيب سردي.",
+   "n": "125 مراجعة",
+   "finding": "مراجعات النوم تشير إلى صعوبات في بدء النوم واستمراره، وتأثير متبادل مع أعراض ADHD. ومراجعات الأقران كلها وجدت أداءً أضعف مع الأقران عند الأطفال.",
+   "limits": [
+    "42% من المراجعات جيدة الجودة والباقي متوسط أو ضعيف.",
+    "تركيب سردي بلا تحليل تلوي جديد، والارتباط لا يعني السببية.",
+    "اللغة الإنجليزية فقط."
+   ],
+   "scopeNote": "أطفال وبالغون؛ انتبه لمن تخص كل نتيجة.",
+   "readScope": "قُرئ الجزء الأول من النص الكامل (نحو 40%).",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "sainsbury-2024",
+   "type": "مسح لآراء الأهل",
+   "level": "L3",
+   "short": "Sainsbury وآخرون 2024",
+   "cite": "Sainsbury WJ, Whitehouse AJO, Carrasco KD, Waddington H. Parent-reported Areas of Greatest Challenge for their ADHD and/or Autistic Children. Adv Neurodev Disord. 2024;9(2):330-337.",
+   "doi": "10.1007/s41252-024-00417-x",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12222311/",
+   "design": "سؤال مفتوح واحد في استبيان إلكتروني في نيوزيلندا، عيّنة ملاءمة.",
+   "n": "258 والدًا، منهم 85 لطفل لديه ADHD فقط",
+   "finding": "عند أهل أطفال ADHD: أكثر ما ذُكر صعوبةً خصائص ADHD (61.2%) ثم السلوك الموجّه للخارج (40%) ثم عدم انتظام الانفعال (38.8%).",
+   "limits": [
+    "عيّنة ملاءمة تغلب عليها الأمهات والأسر الأعلى تعليمًا.",
+    "سؤال واحد، وهو عن الصعوبات فقط.",
+    "النسب تصف ما ذكره الأهل، لا شدة المشكلة."
+   ],
+   "scopeNote": "متوسط عمر الأطفال نحو 9 سنوات.",
+   "readScope": "قُرئ نص المقالة على PMC.",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "gavin-2023",
+   "type": "دراسة نوعية",
+   "level": "L3",
+   "short": "Gavin وآخرون 2023",
+   "cite": "Gavin B, Holme I, Minihan E, O'Reilly G, McNicholas F. Understanding the \"battleground\" of homework and ADHD: A qualitative study of parents' perspectives and experiences. Soc Sci Humanit Open. 2023;8(1):100587.",
+   "doi": "10.1016/j.ssaho.2023.100587",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2590291123001924",
+   "design": "مقابلات ومجموعات تركيز مع أهل في أيرلندا، من أعضاء جمعية دعم.",
+   "n": "13 والدًا (11 أمًّا)",
+   "finding": "وصف الأهل الواجب بأنه ضغط يومي مستمر، وأن الصراع امتد إلى العلاقات داخل الأسرة ومنها بين الوالدين، وأن كثيرين حكموا على أنفسهم بالفشل، ورأوا أن ضبط انفعالهم هم مهم.",
+   "limits": [
+    "عيّنة صغيرة من جمعية دعم واحدة.",
+    "الورقة تعرض محورين فقط من ثمانية.",
+    "تصف التجربة ولا تختبر تدخلًا."
+   ],
+   "scopeNote": "أطفال بعمر 6 إلى 17 سنة.",
+   "readScope": "قُرئت صفحة المقالة.",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "liu-2026",
+   "type": "تحليل منشورات (مسودة غير محكّمة)",
+   "level": "L3",
+   "short": "Liu وآخرون (مسودة)",
+   "cite": "Liu S, Cao L, Lee CT, Shanbhag N, Ma R, Lukoff K. r/ADHD: Community-Based Understandings of Time Management Challenges in Digital Environments. arXiv:2610.12629 (preprint).",
+   "doi": "",
+   "url": "https://arxiv.org/pdf/2610.12629",
+   "design": "تحليل قوالب لمنشورات منتدى r/ADHD (2020–2025) بمساعدة نموذج لغوي ثم قراءة بشرية لعيّنات.",
+   "n": "5,379 منشورًا",
+   "finding": "أكثر ما اشتُكي منه: تجنب المهام عبر الأجهزة (68.9%) ثم الأثر الانفعالي (55.1%). وأكثر ما ذُكر من الحيل الاستعانة بالآخرين (70.4%)، ومنها مرافقة شخص أثناء العمل (body doubling)، وقال بعضهم إن المرافقة عن بُعد ضعف أثرها مع الوقت.",
+   "limits": [
+    "مسودة لم تخضع لتحكيم.",
+    "منشورات منتدى واحد، تصف ما يشتكي منه الناس لا مدى انتشاره ولا فاعلية الحيل.",
+    "دقة التصنيف الآلي لم تُختبر على كل المحاور."
+   ],
+   "scopeNote": "مستخدمو Reddit، أغلبهم بالغون على الأرجح.",
+   "readScope": "قُرئ الجزء الأول من النص (نحو 70%) دون الملاحق.",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "storebo-2019",
+   "type": "مراجعة كوكرين",
+   "level": "L2",
+   "short": "Storebø وآخرون 2019",
+   "cite": "Storebø OJ, Elmose Andersen M, Skoog M, et al. Social skills training for attention deficit hyperactivity disorder (ADHD) in children aged 5 to 18 years. Cochrane Database Syst Rev. 2019;(6):CD008223.",
+   "doi": "10.1002/14651858.CD008223.pub3",
+   "url": "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD008223.pub3/pdf/CDSR/CD008223/CD008223_abstract.pdf",
+   "design": "تحليل تلوي لتجارب معشّاة على تدريب المهارات الاجتماعية.",
+   "n": "25 تجربة، 2,690 طفلًا (5 إلى 17 سنة)",
+   "finding": "أثر صغير غير مهم عمليًا على المهارات الاجتماعية بتقييم المعلمين (SMD 0.11)، وبلا فرق في السلوك العام أو المهارات الانفعالية. لا يمكن القول إنه ينفع أو لا ينفع.",
+   "limits": [
+    "يقين الأدلة منخفض أو منخفض جدًا.",
+    "تدخلات متفاوتة يصعب مقارنتها.",
+    "الأضرار على الأرجح لم تُرصد جيدًا."
+   ],
+   "scopeNote": "5 إلى 17 سنة، والأدلة للمراهقين أضعف.",
+   "readScope": "قُرئ الملخص الرسمي.",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "mikami-2010",
+   "type": "تجربة معشّاة تمهيدية",
+   "level": "L3",
+   "short": "Mikami وآخرون 2010",
+   "cite": "Mikami AY, Lerner MD, Griggs MS, McGrath A, Calhoun CD. Parental influence on children with attention-deficit/hyperactivity disorder: II. Results of a pilot intervention training parents as friendship coaches for children. J Abnorm Child Psychol. 2010;38(6):737-749.",
+   "doi": "",
+   "url": "https://eric.ed.gov/?id=EJ891251",
+   "design": "تدريب الأهل ليكونوا «مدربي صداقة» (8 جلسات) مقابل عدم تدخل.",
+   "n": "62 طفلًا مع ADHD (6 إلى 10 سنوات)",
+   "finding": "تحسنت المهارات وجودة الصداقة بتقييم الأهل، وتحسن القبول وقلّ الرفض بتقييم معلمين لا يعرفون المجموعة. ارتبط التحسن بتغير سلوك الأهل: تيسير أكثر ونقد أقل.",
+   "limits": [
+    "المقارنة بلا تدخل، فلا تعزل أثر الاهتمام نفسه.",
+    "الأهل يعرفون أنهم تلقوا التدريب.",
+    "تجربة تمهيدية صغيرة."
+   ],
+   "scopeNote": "6 إلى 10 سنوات.",
+   "readScope": "قُرئ الملخص (ERIC).",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "mikami-2020",
+   "type": "تجربة معشّاة",
+   "level": "L3",
+   "short": "Mikami وآخرون 2020",
+   "cite": "Mikami AY, Normand S, Hudec KL, et al. Treatment of friendship problems in children with ADHD: Initial results from a randomized clinical trial. J Consult Clin Psychol. 2020;88(10):871-885.",
+   "doi": "10.1037/ccp0000607",
+   "url": "https://prisme.uqo.ca/upload/userfiles/files/Mikami%20et%20al%202020%20JCCP.pdf",
+   "design": "تدريب الأهل على الصداقة مقابل مجموعة دعم وتثقيف للأهل (10 جلسات).",
+   "n": "172 أسرة، أطفال 6 إلى 11 سنة",
+   "finding": "قال أهل مجموعة التدريب إن العدوانية أثناء اللعب قلّت والمهارات تحسنت؛ المعلمون لم يلاحظوا ذلك، ولم تتحسن جودة الصداقة أكثر من المجموعة الأخرى.",
+   "limits": [
+    "لا مجموعة بلا تدخل.",
+    "أسر ميسورة ومتعلمة غالبًا، وأغلب المشاركين أمهات.",
+    "تحليلات المجموعات الفرعية استكشافية."
+   ],
+   "scopeNote": "6 إلى 11 سنة.",
+   "readScope": "قُرئ النص (ملف المؤلفين).",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "spender-2023",
+   "type": "مراجعة منهجية",
+   "level": "L2",
+   "short": "Spender وآخرون 2023",
+   "cite": "Spender K, Chen YR, Wilkes-Gillan S, Parsons L, Cantrill A, Simon M, Garcia A, Cordier R. The friendships of children and youth with attention-deficit hyperactivity disorder: A systematic review. PLoS One. 2023.",
+   "doi": "10.1371/journal.pone.0289539",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0289539",
+   "design": "مراجعة منهجية لصداقات الأطفال والشباب مع ADHD مقارنة بأقرانهم.",
+   "n": "24 دراسة، 1,509 مع ADHD",
+   "finding": "صداقات متبادلة أقل، وأقصر عمرًا في أغلب ما قاسها، وأضعف جودة.",
+   "limits": [
+    "أغلبها دراسات مقطعية وعيّنات صغيرة.",
+    "مقاييس متباينة فلا تحليل تلوي.",
+    "أغلبها من دول ناطقة بالإنجليزية."
+   ],
+   "scopeNote": "أطفال ومراهقون.",
+   "readScope": "قُرئ الجزء الأول من النص (نحو 75%).",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "cuba-2022",
+   "type": "تحليل مسح وطني",
+   "level": "L3",
+   "short": "Cuba Bustinza وآخرون 2022",
+   "cite": "Cuba Bustinza C, Adams RE, Claussen AH, et al. Factors associated with bullying victimization and bullying perpetration in children and adolescents with ADHD: 2016 to 2017 National Survey of Children's Health. J Atten Disord. 2022;26(12):1535-1548.",
+   "doi": "10.1177/10870547221085502",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9378474",
+   "design": "تحليل مقطعي لمسح أسري أمريكي ممثل.",
+   "n": "5,932 طفلًا مع ADHD (6 إلى 17 سنة)",
+   "finding": "46.9% ذكر أهلهم أنهم تعرضوا للتنمر و16.2% أنهم تنمروا. صعوبة تكوين الأصدقاء ارتبطت بالأمرين.",
+   "limits": [
+    "مقطعي: لا يثبت سببًا ولا اتجاهًا.",
+    "تقرير الأهل وحدهم، وبلا تعريف موحد للتنمر.",
+    "السياق أمريكي."
+   ],
+   "scopeNote": "6 إلى 17 سنة.",
+   "readScope": "قُرئ الجزء الأول من المقالة على PMC.",
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "mrug-2012",
+   "type": "دراسة تتبعية",
+   "level": "L3",
+   "short": "Mrug وآخرون 2012",
+   "cite": "Mrug S, Molina BSG, Hoza B, Gerdes AC, Hinshaw SP, Hechtman L, Arnold LE. Peer rejection and friendships in children with attention-deficit/hyperactivity disorder: Contributions to long-term outcomes. 2012 (مخطوطة المؤلف).",
+   "doi": "",
+   "url": "https://epublications.marquette.edu/cgi/viewcontent.cgi?article=1060&context=psych_fac",
+   "design": "متابعة 8 سنوات لأطفال من دراسة MTA.",
+   "n": "300 طفل في التحليل",
+   "finding": "رفض الأقران تنبأ لاحقًا بمشكلات منها الجنوح والقلق وضعف الأداء العام. وجود صديق متبادل لم يتنبأ بنتيجة أفضل ولم يخفف أثر الرفض.",
+   "limits": [
+    "النوع المشترك من ADHD فقط.",
+    "رصدية، وفقد جزء من العيّنة.",
+    "تعريف ضيق للصداقة."
+   ],
+   "scopeNote": "قيس الأقران بعمر نحو 10 سنوات والنتائج في المراهقة.",
+   "readScope": "قُرئت مخطوطة المؤلف.",
+   "checked": "2026-12-22"
   }
  ]
 }

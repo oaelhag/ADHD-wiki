@@ -197,7 +197,8 @@
   "tag": "book",
   "def": "الشعور بالعار يدفع إلى الإخفاء والكذب والانسحاب، ويعطّل طلب المساعدة.",
   "patterns": [
-   "الخزي"
+   "الخزي",
+   "Shame"
   ]
  },
  {
@@ -223,7 +224,9 @@
    "المنفذ",
    "المثلث العائلي",
    "Triangulation",
-   "جبهة أبوية"
+   "جبهة أبوية",
+   "الجبهة الموحدة",
+   "United Front"
   ]
  },
  {
@@ -518,7 +521,8 @@
   "patterns": [
    "التعلق الآمن",
    "secure attachment",
-   "التعلق المكتسب"
+   "التعلق المكتسب",
+   "نظرية التعلق"
   ]
  },
  {
@@ -670,7 +674,8 @@
    "قِصَر نظر زمني",
    "قصر نظر زمني",
    "time blindness",
-   "temporal myopia"
+   "temporal myopia",
+   "إدراك الوقت"
   ]
  },
  {
@@ -5256,10 +5261,191 @@
    "الثقة بقدرتهم"
   ]
  },
-  {"id": "peer-orientation", "ar": "توجّه الأقران", "en": "Peer orientation", "tag": "book", "def": "أن يصير الأقران مرجع الطفل وبوصلته بدل الكبار المتعلق بهم (مفهوم نيوفيلد وماتيه).", "patterns": ["توجّه الأقران", "peer orientation"]},
-  {"id": "collecting", "ar": "جمع الطفل (Collecting)", "en": "Collecting", "tag": "book", "def": "استعادة الاتصال بالطفل بودّ قبل توجيهه، وخصوصًا بعد كل انفصال.", "patterns": ["اجمع أولادك", "(collecting)", "رقصة التعلق"]},
-  {"id": "attachment-village", "ar": "قرية التعلق", "en": "Attachment village", "tag": "book", "def": "شبكة كبار موثوقين يتعلق بهم الطفل ويسندون الوالدين.", "patterns": ["قرية التعلق", "attachment village"]},
-  {"id": "para-method", "ar": "طريقة PARA", "en": "PARA", "tag": "book", "def": "ترتيب المعلومات الرقمية في مشاريع ومجالات وموارد وأرشيف.", "patterns": ["طريقة para", "التعريف بـ para", "projects, areas"]},
-  {"id": "slip-box", "ar": "صندوق البطاقات (Zettelkasten)", "en": "Slip-box", "tag": "book", "def": "ملاحظات قصيرة بكلماتك، مترابطة، تنمو منها الأفكار والكتابة.", "patterns": ["zettelkasten", "slip-box", "صندوق البطاقات"]},
-  {"id": "value-based-fees", "ar": "التسعير على القيمة", "en": "Value-based fees", "tag": "book", "def": "تحديد الأجر بقيمة النتيجة للعميل لا بالساعات.", "patterns": ["التسعير على القيمة", "value-based"]}
+ {
+  "id": "peer-orientation",
+  "ar": "توجّه الأقران",
+  "en": "Peer orientation",
+  "tag": "book",
+  "def": "أن يصير الأقران مرجع الطفل وبوصلته بدل الكبار المتعلق بهم (مفهوم نيوفيلد وماتيه).",
+  "patterns": [
+   "توجّه الأقران",
+   "peer orientation"
+  ]
+ },
+ {
+  "id": "collecting",
+  "ar": "جمع الطفل (Collecting)",
+  "en": "Collecting",
+  "tag": "book",
+  "def": "استعادة الاتصال بالطفل بودّ قبل توجيهه، وخصوصًا بعد كل انفصال.",
+  "patterns": [
+   "اجمع أولادك",
+   "(collecting)",
+   "رقصة التعلق"
+  ]
+ },
+ {
+  "id": "attachment-village",
+  "ar": "قرية التعلق",
+  "en": "Attachment village",
+  "tag": "book",
+  "def": "شبكة كبار موثوقين يتعلق بهم الطفل ويسندون الوالدين.",
+  "patterns": [
+   "قرية التعلق",
+   "attachment village"
+  ]
+ },
+ {
+  "id": "para-method",
+  "ar": "طريقة PARA",
+  "en": "PARA",
+  "tag": "book",
+  "def": "ترتيب المعلومات الرقمية في مشاريع ومجالات وموارد وأرشيف.",
+  "patterns": [
+   "طريقة para",
+   "التعريف بـ para",
+   "projects, areas"
+  ]
+ },
+ {
+  "id": "slip-box",
+  "ar": "صندوق البطاقات (Zettelkasten)",
+  "en": "Slip-box",
+  "tag": "book",
+  "def": "ملاحظات قصيرة بكلماتك، مترابطة، تنمو منها الأفكار والكتابة.",
+  "patterns": [
+   "zettelkasten",
+   "slip-box",
+   "صندوق البطاقات"
+  ]
+ },
+ {
+  "id": "value-based-fees",
+  "ar": "التسعير على القيمة",
+  "en": "Value-based fees",
+  "tag": "book",
+  "def": "تحديد الأجر بقيمة النتيجة للعميل لا بالساعات.",
+  "patterns": [
+   "التسعير على القيمة",
+   "value-based"
+  ]
+ },
+ {
+  "id": "burnout",
+  "ar": "الإنهاك والاحتراق",
+  "en": "Burnout",
+  "tag": "book",
+  "def": "استنزاف طويل للطاقة تحت ضغط لا ينقطع. يأتي في الكتب عن الوالدين ومقدمي الرعاية، وعن العمل والدراسة أيضًا.",
+  "patterns": [
+   "الاحتراق",
+   "إنهاك الوالدين",
+   "Burnout"
+  ]
+ },
+ {
+  "id": "rumination",
+  "ar": "اجترار الأفكار",
+  "en": "Rumination",
+  "tag": "book",
+  "def": "تكرار التفكير في المشكلة أو الموقف دون الوصول إلى خطوة.",
+  "patterns": [
+   "اجترار",
+   "Rumination"
+  ]
+ },
+ {
+  "id": "mindfulness",
+  "ar": "اليقظة الذهنية",
+  "en": "Mindfulness",
+  "tag": "book",
+  "def": "انتباه مقصود للحظة الحاضرة دون حكم عليها.",
+  "patterns": [
+   "اليقظة الذهنية",
+   "يقظة ذهنية",
+   "Mindfulness"
+  ]
+ },
+ {
+  "id": "hyperfocus",
+  "ar": "فرط التركيز",
+  "en": "Hyperfocus",
+  "tag": "book",
+  "def": "انغماس شديد في نشاط جاذب يصعب الخروج منه، حتى مع وجود مهام أهم.",
+  "patterns": [
+   "فرط التركيز",
+   "Hyperfocus"
+  ]
+ },
+ {
+  "id": "comorbidity",
+  "ar": "الحالات المصاحبة",
+  "en": "Comorbidity",
+  "tag": "book",
+  "def": "حالة أو أكثر توجد مع ADHD عند الشخص نفسه. تحديدها من عمل المختص.",
+  "patterns": [
+   "الاضطرابات المصاحبة",
+   "الحالات المصاحبة",
+   "Comorbidity"
+  ]
+ },
+ {
+  "id": "response-inhibition",
+  "ar": "كبح الاستجابة",
+  "en": "Response Inhibition",
+  "tag": "book",
+  "def": "التوقف لحظة قبل الفعل أو الكلام. من الوظائف التنفيذية.",
+  "patterns": [
+   "كبح الاستجابة",
+   "Response Inhibition"
+  ]
+ },
+ {
+  "id": "circadian-rhythm",
+  "ar": "الإيقاع اليومي والنمط الزمني",
+  "en": "Circadian Rhythm / Chronotype",
+  "tag": "book",
+  "def": "ساعة الجسم التي تنظم النوم واليقظة، وميل الشخص إلى السهر أو التبكير.",
+  "patterns": [
+   "الإيقاع اليومي",
+   "النمط الزمني",
+   "Circadian",
+   "Chronotype"
+  ]
+ },
+ {
+  "id": "self-regulation",
+  "ar": "التنظيم الذاتي",
+  "en": "Self-Regulation",
+  "tag": "book",
+  "def": "إدارة الشخص لانتباهه وسلوكه وانفعاله نحو ما يريد.",
+  "patterns": [
+   "التنظيم الذاتي",
+   "Self-Regulation"
+  ]
+ },
+ {
+  "id": "resilience",
+  "ar": "الصمود والتعافي من الشدائد",
+  "en": "Resilience",
+  "tag": "book",
+  "def": "القدرة على الاستمرار أو العودة بعد الضغط، وتسندها العلاقات والبيئة.",
+  "patterns": [
+   "الصمود",
+   "Resilience"
+  ]
+ },
+ {
+  "id": "peer-relations",
+  "ar": "الأقران: الصداقة والرفض والتنمر",
+  "en": "Peer relationships and bullying",
+  "tag": "book",
+  "def": "علاقة الطفل بمن في سنه: تكوين الأصدقاء، والرفض، والتنمر واقعًا عليه أو صادرًا منه.",
+  "patterns": [
+   "تنمر",
+   "رفض الأقران",
+   "المهارات الاجتماعية",
+   "Bullying",
+   "تكوين الصداقات"
+  ]
+ }
 ]

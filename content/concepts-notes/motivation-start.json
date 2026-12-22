@@ -742,6 +742,10 @@
   {
    "id": "aap-adhd-2019",
    "use": "موقف مؤسسة طبية: تدريب الأهل أول علاج لما قبل المدرسة ويوصى به حتى المتوسطة."
+  },
+  {
+   "id": "liu-2026",
+   "use": "تجنب المهام عبر الأجهزة أكثر الشكاوى. مسودة غير محكّمة."
   }
  ],
  "redFlags": [
@@ -832,7 +836,8 @@
   "schewe-super-student",
   "shapiro-adhd-workbook-for-kids",
   "foer-moonwalking-with-einstein",
-  "kleon-steal-like-an-artist"
+  "kleon-steal-like-an-artist",
+  "utley-klebahn-ideaflow"
  ],
  "otherSense": [
   "faraone-wfadhd-consensus-2021",

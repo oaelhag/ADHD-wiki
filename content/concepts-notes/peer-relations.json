@@ -1,0 +1,626 @@
+{
+ "reviewed": "2026-12-22",
+ "scope": {
+  "covers": "صعوبات الطفل مع من في سنه: تكوين الأصدقاء، ورفض الأقران، والتنمر واقعًا عليه أو صادرًا منه، مع التركيز على عمر المدرسة.",
+  "excludes": "لا تقول ما يناسب طفلًا بعينه، ولا تعالج صداقات البالغين أو التنمر في العمل، ولا تشخّص سبب العزلة."
+ },
+ "reviewer": {
+  "status": "pending"
+ },
+ "frames": [
+  {
+   "id": "coach",
+   "ar": "الوالد مدرب صداقة",
+   "desc": "مهارة صغيرة، وتذكير قبلها، ولقاء منظم، ومدح بعده."
+  },
+  {
+   "id": "school",
+   "ar": "خطة مع المدرسة",
+   "desc": "للتنمر: بالغ معروف، وتوثيق، ومتابعة."
+  },
+  {
+   "id": "skills",
+   "ar": "تعليم المهارة",
+   "desc": "أنشطة أو مجموعات أو لعب لتعليم المهارة نفسها."
+  },
+  {
+   "id": "belonging",
+   "ar": "الانتماء والدعم الطويل",
+   "desc": "اهتمام مشترك، وبيت يحمي صورة الطفل عن نفسه."
+  },
+  {
+   "id": "attachment",
+   "ar": "التعلق أولًا",
+   "desc": "علاقة قوية بكبير قبل أي مهارة."
+  }
+ ],
+ "stancesTitle": "كيف تساعد الكتب في مشكلة الأقران",
+ "stancesNote": "التصنيف اجتهاد معدّ الموقع، وقد يظهر الكتاب في أكثر من مقاربة.",
+ "stances": [
+  {
+   "book": "barkley-taking-charge-of-adhd",
+   "ch": "ch13",
+   "stance": "coach",
+   "t": "الوالد «مدرب صداقة»: مهارة أو مهارتان في المرة، تذكير سري قبل اللعب، لقاء منظم في البيت، وتقرير مدرسي يومي. ويحذّر من أن الأثر قد لا يتعدى البيت.",
+   "basis": "خبرة سريرية وبحوث يلخصها المؤلف"
+  },
+  {
+   "book": "saline-what-your-adhd-child-wishes-you-knew",
+   "ch": "ch12",
+   "stance": "coach",
+   "t": "ضعف الذاكرة العاملة والاندفاع يفوّتان الإشارات الاجتماعية. دربوا عليها في البيت وابنوا الصداقة بالتدريج.",
+   "basis": "خبرة سريرية وقصص"
+  },
+  {
+   "book": "saline-what-your-adhd-child-wishes-you-knew",
+   "ch": "ch12",
+   "stance": "school",
+   "t": "التنمر يحتاج خطة مع المدرسة عبر قنواتها، وتسجيل الحوادث، دون التواصل مع أهل المتنمّر.",
+   "basis": "خبرة سريرية"
+  },
+  {
+   "book": "nelsen-positive-discipline-a-to-z",
+   "ch": "ch5",
+   "stance": "school",
+   "t": "شجّعوه على إخبار بالغ، ورفيق، وتواصل مع المدرسة، وشعور بالانتماء.",
+   "basis": "رأي المؤلفين"
+  },
+  {
+   "book": "fonseca-emotional-intensity-gifted",
+   "ch": "ch3",
+   "stance": "school",
+   "t": "التدريب العاطفي، وتمييز التنمر من الخلاف، وقناة إبلاغ آمنة، وتمكين الطفل بدل لومه. السياق: الأطفال الموهوبون.",
+   "basis": "خبرة المؤلفة"
+  },
+  {
+   "book": "shapiro-adhd-workbook-for-kids",
+   "ch": "ch3",
+   "stance": "skills",
+   "t": "أنشطة للطفل: الإنصات، وتصنيف العبارات المؤذية بالألوان، ثم الحديث مع بالغ.",
+   "basis": "كتاب تمارين"
+  },
+  {
+   "book": "lyons-defusing-explosive-adhd",
+   "ch": "ch9",
+   "stance": "skills",
+   "t": "ضعف الوظائف التنفيذية يعطل المهارات الاجتماعية، ومجموعات يديرها مختصون بالنمذجة ولعب الأدوار.",
+   "basis": "خبرة سريرية"
+  },
+  {
+   "book": "webster-stratton-incredible-years",
+   "ch": "ch27",
+   "stance": "skills",
+   "t": "لعب فردي يقوده الطفل ومدح مكثف لبناء المهارات. السياق: 5 إلى 8 سنوات غالبًا.",
+   "basis": "برنامج تدريب أهل"
+  },
+  {
+   "book": "surman-bilkey-fast-minds",
+   "ch": "ch9",
+   "stance": "belonging",
+   "t": "قصة طفل منبوذ تحسنت صداقاته بعد دعم طويل ووجود من يشاركه اهتمامًا.",
+   "basis": "قصة حالة"
+  },
+  {
+   "book": "holderness-adhd-is-awesome",
+   "ch": "ch4",
+   "stance": "belonging",
+   "t": "الأب يساعد طفله ألا يأخذ إساءة المتنمر على أنها حقيقته. لا يغني هذا عن المدرسة.",
+   "basis": "تجربة أسرة"
+  },
+  {
+   "book": "neufeld-mate-hold-on-to-your-kids",
+   "ch": "ch11",
+   "stance": "attachment",
+   "t": "أصل التنمر خلل تعلق، والحل كبير يرعى الطفل ويبوح له. طرح قوي بلا دليل تجريبي.",
+   "basis": "نظرية المؤلفين"
+  },
+  {
+   "book": "siegel-yes-brain",
+   "ch": "ch5",
+   "stance": "belonging",
+   "t": "التعاطف مع من يُقصى بأسئلة وطقوس أسرية قصيرة.",
+   "basis": "رأي المؤلفين"
+  },
+  {
+   "book": "rapee-helping-your-anxious-child",
+   "ch": "ch8",
+   "stance": "skills",
+   "t": "ضعف المهارات الاجتماعية قد يجلب رفضًا أو تنمرًا فيزيد القلق. يُدرَّب الطفل عليها قبل خطوات مواجهة الخوف. السياق: الأطفال القلقون.",
+   "basis": "برنامج علاجي للقلق"
+  }
+ ],
+ "passing": [
+  "barkley-12-principles",
+  "barkley-executive-functions",
+  "barkley-your-defiant-teen",
+  "braaten-bright-kids-who-couldnt-care-less",
+  "brown-smart-but-stuck",
+  "burdick-adhd-non-medication-treatments",
+  "carnegie-how-to-stop-worrying",
+  "faraone-wfadhd-consensus-2021",
+  "greene-explosive-child",
+  "greene-lost-at-school",
+  "guare-dawson-smart-but-scattered-teens",
+  "hampton-adhd-2-social-anxiety",
+  "hendriksen-how-to-be-enough",
+  "kelly-ramundo-you-mean-im-not-lazy-stupid-or-crazy",
+  "maskell-adhd-a-to-z",
+  "neff-germer-msc-for-burnout",
+  "norfolk-waveney-adhd-children-guideline",
+  "oakley-mindshift",
+  "othman-mumtali-bil-faragh",
+  "pink-emery-dirty-laundry",
+  "pollak-self-compassion-for-parents",
+  "ratey-spark",
+  "robertson-being-a-mom-with-adhd",
+  "siegel-power-of-showing-up",
+  "siegel-whole-brain-child",
+  "siegel-yes-brain-workbook"
+ ],
+ "otherSense": [
+  "davis-how-to-keep-house-while-drowning",
+  "stone-difficult-conversations",
+  "siegel-whole-brain-child-workbook",
+  "carnegie-how-to-win-friends",
+  "brown-dare-to-lead"
+ ],
+ "otherSenseNote": "«المتنمّر» هنا صوت داخلي ناقد أو سلوك بين راشدين، لا مشكلة طفل مع أقرانه.",
+ "summary": [
+  {
+   "k": "المشكلة",
+   "t": "كثير من أطفال ADHD عندهم أصدقاء أقل، وصداقات أقصر أو أضعف. هذا متوسط مجموعات، لا حكم على كل طفل.",
+   "refs": [
+    [
+     "barkley-taking-charge-of-adhd",
+     "ch13"
+    ],
+    [
+     "surman-bilkey-fast-minds",
+     "ch9"
+    ]
+   ],
+   "studies": [
+    "spender-2023"
+   ]
+  },
+  {
+   "k": "التنمر",
+   "t": "قد يتعرضون له، وقد يصدر منهم. في مسح أمريكي ذكر أهل نحو النصف أن طفلهم تعرض له.",
+   "refs": [
+    [
+     "barkley-12-principles",
+     "ch3"
+    ],
+    [
+     "faraone-wfadhd-consensus-2021",
+     "ch8"
+    ]
+   ],
+   "studies": [
+    "cuba-2022"
+   ]
+  },
+  {
+   "k": "ما قد يساعد",
+   "t": "تدريب الأهل على «التدريب على الصداقة» أظهر نتائج مشجعة لكن مختلطة.",
+   "refs": [
+    [
+     "barkley-taking-charge-of-adhd",
+     "ch13"
+    ]
+   ],
+   "studies": [
+    "mikami-2010",
+    "mikami-2020"
+   ]
+  },
+  {
+   "k": "ما لا تعتمد عليه وحده",
+   "t": "مجموعات المهارات الاجتماعية: لم يثبت أنها تنفع ولا أنها لا تنفع.",
+   "studies": [
+    "storebo-2019"
+   ]
+  },
+  {
+   "k": "للتنمر",
+   "t": "لا تتركه للطفل وحده: استمع بهدوء، ثم اعمل مع المدرسة.",
+   "refs": [
+    [
+     "saline-what-your-adhd-child-wishes-you-knew",
+     "ch12"
+    ],
+    [
+     "nelsen-positive-discipline-a-to-z",
+     "ch5"
+    ]
+   ]
+  }
+ ],
+ "agree": [
+  {
+   "t": "صديق أو صديقان أهم من الشعبية، كهدف عملي للأسرة.",
+   "refs": [
+    [
+     "barkley-taking-charge-of-adhd",
+     "ch13"
+    ],
+    [
+     "kelly-ramundo-you-mean-im-not-lazy-stupid-or-crazy",
+     "ch2"
+    ]
+   ]
+  },
+  {
+   "t": "التنمر يحتاج بالغًا يتدخل، لا طفلًا يتدبّر وحده.",
+   "refs": [
+    [
+     "saline-what-your-adhd-child-wishes-you-knew",
+     "ch12"
+    ],
+    [
+     "nelsen-positive-discipline-a-to-z",
+     "ch5"
+    ],
+    [
+     "fonseca-emotional-intensity-gifted",
+     "ch3"
+    ]
+   ]
+  },
+  {
+   "t": "المهارة تحتاج تمرينًا في المواقف نفسها، لا محاضرة.",
+   "refs": [
+    [
+     "barkley-taking-charge-of-adhd",
+     "ch13"
+    ],
+    [
+     "saline-what-your-adhd-child-wishes-you-knew",
+     "ch12"
+    ]
+   ]
+  }
+ ],
+ "differ": [
+  {
+   "t": "هل تنفع مجموعات المهارات؟",
+   "why": "لايونز يوصي بها مع مختصين. مراجعة كوكرين لا تجد أساسًا للحكم. وباركلي يرى أن الأثر خارج مكان التدريب محدود.",
+   "refs": [
+    [
+     "lyons-defusing-explosive-adhd",
+     "ch9"
+    ],
+    [
+     "barkley-taking-charge-of-adhd",
+     "ch13"
+    ]
+   ],
+   "studies": [
+    "storebo-2019"
+   ]
+  },
+  {
+   "t": "ما أصل التنمر؟",
+   "why": "نيوفيلد وماتيه: خلل تعلق. غيرهما يركز على المهارات والبيئة المدرسية. لا دليل يحسم.",
+   "refs": [
+    [
+     "neufeld-mate-hold-on-to-your-kids",
+     "ch11"
+    ],
+    [
+     "saline-what-your-adhd-child-wishes-you-knew",
+     "ch12"
+    ]
+   ]
+  },
+  {
+   "t": "«تجاهله» نصيحة أم لا؟",
+   "why": "باركلي يرى أنها كثيرًا ما لا تنجح ويقترح ردًا هادئًا مرحًا، ويستثني التنمر الجارح.",
+   "refs": [
+    [
+     "barkley-taking-charge-of-adhd",
+     "ch13"
+    ]
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "q": "«مجموعة مهارات اجتماعية ستحل المشكلة»",
+   "verdict": "غير ثابت",
+   "confidence": "low",
+   "t": "25 تجربة: أثر صغير غير مهم عمليًا ويقين منخفض. هذا لا يعني أنها تضر.",
+   "studies": [
+    "storebo-2019"
+   ]
+  },
+  {
+   "q": "«الأهل لا يستطيعون شيئًا لأنهم غائبون وقت اللعب»",
+   "verdict": "مبالغة",
+   "confidence": "mid",
+   "t": "تدريب الأهل حسّن بعض السلوكيات في تجربتين، لكن الثانية لم تجد فرقًا في جودة الصداقة ولا في ملاحظة المعلمين.",
+   "refs": [
+    [
+     "barkley-taking-charge-of-adhd",
+     "ch13"
+    ]
+   ],
+   "studies": [
+    "mikami-2010",
+    "mikami-2020"
+   ]
+  },
+  {
+   "q": "«صديق واحد يكفي ليحميه من آثار الرفض»",
+   "verdict": "لم يظهر في دراسة كبيرة",
+   "confidence": "low",
+   "t": "متابعة 8 سنوات لم تجد أن الصديق المتبادل يخفف أثر الرفض. لا يعني أن الصداقة بلا قيمة لحياته اليومية.",
+   "studies": [
+    "mrug-2012"
+   ]
+  },
+  {
+   "q": "«أطفال ADHD أكثر عرضة للتنمر»",
+   "verdict": "مدعوم ارتباطًا",
+   "confidence": "mid",
+   "t": "مسح وطني وإجماع خبراء. لا يثبت أن ADHD وحده هو السبب.",
+   "refs": [
+    [
+     "faraone-wfadhd-consensus-2021",
+     "ch8"
+    ]
+   ],
+   "studies": [
+    "cuba-2022"
+   ]
+  },
+  {
+   "q": "«التنمر اضطراب تعلق»",
+   "verdict": "رأي مؤلف",
+   "confidence": "unrated",
+   "t": "طرح نظري في الكتاب، ولم نقرأ دليلًا يختبره.",
+   "refs": [
+    [
+     "neufeld-mate-hold-on-to-your-kids",
+     "ch11"
+    ]
+   ]
+  }
+ ],
+ "howtoNote": "خطوات من الكتب والدراسات. اختاروا خطوة واحدة في الأسبوع.",
+ "howto": [
+  {
+   "id": "listen",
+   "title": "أولًا: اسمعوا",
+   "steps": [
+    {
+     "t": "اسألوه في وقت هادئ عن صديق ومن يزعجه، بلا استجواب.",
+     "why": "قد لا يخبركم بالتنمر من نفسه.",
+     "level": "do",
+     "refs": [
+      [
+       "saline-what-your-adhd-child-wishes-you-knew",
+       "ch12"
+      ],
+      [
+       "lyons-defusing-explosive-adhd",
+       "ch9"
+      ]
+     ]
+    },
+    {
+     "t": "انتبهوا للانسحاب، وهبوط الدرجات، وألم البطن أو الرأس قبل المدرسة.",
+     "why": "علامات يذكرها الكتاب، ولها أسباب أخرى أيضًا.",
+     "level": "caution",
+     "refs": [
+      [
+       "saline-what-your-adhd-child-wishes-you-knew",
+       "ch12"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coach",
+   "title": "تدريب صغير على الصداقة",
+   "steps": [
+    {
+     "t": "اختاروا مهارة واحدة، مثّلوها معه، وذكّروه سرًا قبل اللعب.",
+     "why": "مهارات كثيرة معًا تضيع.",
+     "level": "do",
+     "refs": [
+      [
+       "barkley-taking-charge-of-adhd",
+       "ch13"
+      ]
+     ]
+    },
+    {
+     "t": "ادعوا طفلًا واحدًا يشاركه اهتمامًا، لنشاط محدد قصير وتحت نظركم.",
+     "why": "البنية تقلل فرص الصدام.",
+     "level": "do",
+     "refs": [
+      [
+       "barkley-taking-charge-of-adhd",
+       "ch13"
+      ],
+      [
+       "surman-bilkey-fast-minds",
+       "ch9"
+      ]
+     ]
+    },
+    {
+     "t": "قللوا النقد أثناء اللعب، وساعدوا بهدوء، وصححوا لاحقًا على انفراد.",
+     "why": "في التجربة التمهيدية ارتبط التحسن بنقد أقل وتيسير أكثر.",
+     "level": "do",
+     "refs": [
+      [
+       "barkley-taking-charge-of-adhd",
+       "ch13"
+      ]
+     ],
+     "studies": [
+      "mikami-2010"
+     ]
+    },
+    {
+     "t": "لا تقارنوه بأخيه ولا تعرضوا جدول النقاط أمام الضيوف.",
+     "why": "يحرجه ويضعف التعاون.",
+     "level": "dont",
+     "refs": [
+      [
+       "barkley-taking-charge-of-adhd",
+       "ch13"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bully",
+   "title": "إن وُجد تنمر",
+   "steps": [
+    {
+     "t": "اهدؤوا، صدّقوا ما يقول، وطمئنوه أنه ليس وحده.",
+     "why": "الهدوء يبقيه يتكلم.",
+     "level": "do",
+     "refs": [
+      [
+       "saline-what-your-adhd-child-wishes-you-knew",
+       "ch12"
+      ]
+     ]
+    },
+    {
+     "t": "تواصلوا مع المدرسة رسميًا، وسجلوا الحوادث، واتفقوا على مكان وشخص يلجأ إليه.",
+     "why": "خطة معروفة أفضل من رد فردي.",
+     "level": "do",
+     "refs": [
+      [
+       "saline-what-your-adhd-child-wishes-you-knew",
+       "ch12"
+      ],
+      [
+       "nelsen-positive-discipline-a-to-z",
+       "ch5"
+      ]
+     ]
+    },
+    {
+     "t": "لا تواجهوا أهل الطفل الآخر بأنفسكم.",
+     "why": "قد يزيد المشكلة.",
+     "level": "dont",
+     "refs": [
+      [
+       "saline-what-your-adhd-child-wishes-you-knew",
+       "ch12"
+      ]
+     ]
+    },
+    {
+     "t": "«تجاهله فقط» لا تكفي غالبًا، خاصة إن كان الأذى جارحًا.",
+     "why": "رأي باركلي.",
+     "level": "disputed",
+     "refs": [
+      [
+       "barkley-taking-charge-of-adhd",
+       "ch13"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "him",
+   "title": "إن كان هو من يؤذي",
+   "steps": [
+    {
+     "t": "أوقفوا الأذى بحزم هادئ، وعواقب مرتبطة بالفعل، دون وصفه بأنه «متنمّر».",
+     "why": "الأذى لا يُتجاهل، والوصف يلتصق به.",
+     "level": "do",
+     "refs": [
+      [
+       "webster-stratton-incredible-years",
+       "ch5"
+      ],
+      [
+       "nelsen-positive-discipline-a-to-z",
+       "ch5"
+      ]
+     ]
+    },
+    {
+     "t": "ابحثوا عمّا وراءه: ضغط، رفض، أو مهارة ناقصة.",
+     "why": "الضغوط قد تزيد العناد. وليس كل سلوك سببه ADHD.",
+     "level": "do",
+     "refs": [
+      [
+       "barkley-your-defiant-teen",
+       "ch4"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "redFlags": [
+  "أي كلام عن إيذاء النفس أو عدم الرغبة في العيش: اطلبوا مختصًا أو الطوارئ فورًا.",
+  "إيذاء جسدي، أو سلاح، أو تهديد.",
+  "رفض المدرسة، أو تغير مفاجئ في النوم أو الأكل أو المزاج.",
+  "تنمر مستمر رغم إبلاغ المدرسة."
+ ],
+ "redFlagsNote": "هذه أسباب لمراجعة مختص، ولا تنتظروا خطوات البيت.",
+ "gaps": [
+  "لم نقرأ دراسات على أطفال عرب أو على عمر 11 تحديدًا.",
+  "لم نقرأ مراجعة تدخلات المدرسة ضد التنمر، ولا دراسات عن التنمر الإلكتروني عند أطفال ADHD.",
+  "دراسة Mikami 2010 قُرئ ملخصها فقط.",
+  "لم نقرأ دراسات عن برنامج PEERS.",
+  "ربط الكتب العابرة بالمفهوم آلي، ولم يُراجع كل موضع."
+ ],
+ "tools": [
+  [
+   "barkley-taking-charge-of-adhd",
+   11
+  ]
+ ],
+ "related": [
+  "emotion-regulation",
+  "rejection-sensitivity",
+  "school-collaboration",
+  "peer-orientation",
+  "validation",
+  "self-efficacy"
+ ],
+ "evidence": [
+  {
+   "id": "spender-2023",
+   "use": "صداقات أقل وأضعف في المتوسط."
+  },
+  {
+   "id": "cuba-2022",
+   "use": "معدلات التنمر وما ارتبط به."
+  },
+  {
+   "id": "french-2024",
+   "use": "خمس مراجعات كلها تشير إلى أداء أضعف مع الأقران."
+  },
+  {
+   "id": "storebo-2019",
+   "use": "حدود تدريب المهارات الاجتماعية."
+  },
+  {
+   "id": "mikami-2010",
+   "use": "نتيجة مشجعة لتدريب الأهل."
+  },
+  {
+   "id": "mikami-2020",
+   "use": "نتيجة أقوى تصميمًا وأكثر تحفظًا."
+  },
+  {
+   "id": "mrug-2012",
+   "use": "رفض الأقران مؤشر يستحق الانتباه مبكرًا."
+  }
+ ]
+}
