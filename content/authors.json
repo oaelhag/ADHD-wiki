@@ -732,5 +732,19 @@
     "books": [
       "kirkpatrick-four-levels"
     ]
+  },
+  {
+    "id": "rida",
+    "ar": "أكرم رضا",
+    "books": [
+      "rida-bulugh-bila-khajal"
+    ]
+  },
+  {
+    "id": "natterson",
+    "ar": "كارا ناترسون",
+    "books": [
+      "natterson-decoding-boys"
+    ]
   }
 ]

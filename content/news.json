@@ -1,6 +1,25 @@
 [
   {
     "date": "2026-12-22",
+    "title": "كتابان عن البلوغ",
+    "note": "«بلوغ بلا خجل» (أكرم رضا) و«Decoding Boys» (Natterson): متى يبدأ البلوغ، وكيف يتكلم الأهل عنه، والشاشة وصورة الجسم. 4 مفاهيم جديدة.",
+    "books": [
+      "rida-bulugh-bila-khajal",
+      "natterson-decoding-boys"
+    ],
+    "links": [
+      [
+        "#/book/rida-bulugh-bila-khajal",
+        "بلوغ بلا خجل"
+      ],
+      [
+        "#/book/natterson-decoding-boys",
+        "Decoding Boys"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-22",
     "title": "دراسة تنسيق الوالدين",
     "note": "دراسة جديدة عن تنسيق الوالدين، ومنه حين يعيش أحدهما بعيدًا. بانتظار مراجعة مختص.",
     "books": []

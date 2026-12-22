@@ -1684,6 +1684,31 @@
         "الانضباط",
         "الشاشات"
       ]
+    },
+    "rida-bulugh-bila-khajal": {
+      "cats": [
+        "parenting",
+        "communication"
+      ],
+      "tags": [
+        "البلوغ",
+        "التربية الجنسية",
+        "تربية إسلامية",
+        "حوار"
+      ]
+    },
+    "natterson-decoding-boys": {
+      "cats": [
+        "parenting",
+        "communication"
+      ],
+      "tags": [
+        "البلوغ",
+        "الأولاد",
+        "دماغ المراهق",
+        "الشاشات",
+        "حوار"
+      ]
     }
   }
 }
