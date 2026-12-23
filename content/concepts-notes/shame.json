@@ -1,5 +1,5 @@
 {
- "reviewed": "2026-12-22",
+ "reviewed": "2026-12-23",
  "scope": {
   "covers": "الخزي وتقدير الذات عند طفل أو بالغ مع ADHD، وما يفعله الأهل.",
   "excludes": "لا يشخّص اكتئابًا أو قلقًا، ولا يعالج الصدمة."
@@ -38,6 +38,20 @@
    "stance": "talk",
    "t": "الخزي «أنا سيئ» والذنب «فعلت سيئًا». يقوى بالصمت ويضعف بالتعاطف.",
    "basis": "أبحاث المؤلفة، في سياق القيادة والبالغين"
+  },
+  {
+   "book": "brown-daring-greatly",
+   "ch": "ch3",
+   "stance": "talk",
+   "t": "الخزي يقوى بالصمت. أربعة عناصر للمرونة: اعرف مثيراتك، وافحص الرسالة، وتواصل مع شخص آمن، وسمِّ ما تشعر به.",
+   "basis": "بحث نوعي للمؤلفة (مقابلات) وقصص"
+  },
+  {
+   "book": "brown-daring-greatly",
+   "ch": "ch7",
+   "stance": "worth",
+   "t": "قيمة الطفل لا تكون على الطاولة. غيّر السلوك، وصف الفعل لا الشخص، ولا تربط القبول بالإنجاز.",
+   "basis": "مقابلات المؤلفة وقصص من بيتها، لا تجارب"
   },
   {
    "book": "kelly-ramundo-you-mean-im-not-lazy-stupid-or-crazy",
@@ -205,6 +219,10 @@
     [
      "mate-scattered-minds",
      "ch25"
+    ],
+    [
+     "brown-daring-greatly",
+     "ch7"
     ]
    ],
    "studies": [
@@ -227,6 +245,10 @@
     [
      "burdick-adhd-non-medication-treatments",
      "ch5"
+    ],
+    [
+     "brown-daring-greatly",
+     "ch7"
     ]
    ]
   },
@@ -260,6 +282,10 @@
     [
      "brown-dare-to-lead",
      "ch4"
+    ],
+    [
+     "brown-daring-greatly",
+     "ch3"
     ]
    ]
   },
@@ -325,6 +351,10 @@
       [
        "brown-dare-to-lead",
        "ch4"
+      ],
+      [
+       "brown-daring-greatly",
+       "ch7"
       ]
      ]
     },
@@ -392,6 +422,17 @@
      "studies": [
       "haines-schutte-2023"
      ]
+    },
+    {
+     "t": "حين يدخل الطفل، أظهروا الفرح برؤيته قبل أي ملاحظة.",
+     "why": "تقول براون إن أول نظرة قد تصل إلى الطفل نقدًا. هذه نصيحة خبرة، لم تُختبر.",
+     "level": "do",
+     "refs": [
+      [
+       "brown-daring-greatly",
+       "ch7"
+      ]
+     ]
     }
    ]
   },
@@ -426,6 +467,10 @@
       [
        "kelly-ramundo-you-mean-im-not-lazy-stupid-or-crazy",
        "ch10"
+      ],
+      [
+       "brown-daring-greatly",
+       "ch3"
       ]
      ]
     }
@@ -468,6 +513,14 @@
   ],
   [
    "burdick-adhd-non-medication-treatments",
+   5
+  ],
+  [
+   "brown-daring-greatly",
+   1
+  ],
+  [
+   "brown-daring-greatly",
    5
   ]
  ],
