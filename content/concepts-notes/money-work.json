@@ -1,0 +1,512 @@
+{
+ "reviewed": "2026-12-23",
+ "scope": {
+  "covers": "المال والعمل عند البالغين المصابين بـADHD، وأثرهما على البيت.",
+  "excludes": "ليست استشارة مالية أو قانونية. وقوانين العمل والتسهيلات تختلف من بلد لآخر."
+ },
+ "reviewer": {
+  "status": "pending"
+ },
+ "frames": [
+  {
+   "id": "friction",
+   "ar": "أتمتة واحتكاك",
+   "desc": "دفع تلقائي، وعوائق قبل الشراء."
+  },
+  {
+   "id": "partner",
+   "ar": "مع شريك أو مراقب",
+   "desc": "شخص آخر يشارك في القرار أو المتابعة."
+  },
+  {
+   "id": "fit",
+   "ar": "ملاءمة العمل",
+   "desc": "نوع العمل والبيئة والناس."
+  },
+  {
+   "id": "disclose",
+   "ar": "الإفصاح والتسهيلات",
+   "desc": "ماذا نقول لصاحب العمل ومتى."
+  }
+ ],
+ "stancesTitle": "كيف تتناول الكتب المال والعمل",
+ "stancesNote": "التصنيف اجتهاد معدّ الموقع. وقد يظهر الكتاب في أكثر من إطار.",
+ "stances": [
+  {
+   "book": "sarkis-klein-add-and-your-money",
+   "ch": "ch6",
+   "stance": "friction",
+   "t": "ميزانية بسيطة يمكن إدارتها، تبدأ بالدخل ثم الثابت ثم المرن.",
+   "basis": "خبرة المؤلفين"
+  },
+  {
+   "book": "safren-mastering-adult-adhd",
+   "ch": "ch7",
+   "stance": "friction",
+   "t": "ادفع الفواتير الثابتة آليًا، وعالج الورقة مرة واحدة.",
+   "basis": "برنامج علاجي معرفي سلوكي للبالغين"
+  },
+  {
+   "book": "maskell-adhd-a-to-z",
+   "ch": "ch6",
+   "stance": "friction",
+   "t": "زد الاحتكاك قبل الشراء وقلله بعده، واحذر الاشتراكات.",
+   "basis": "خبرة المؤلفة، ودراسات تنقلها"
+  },
+  {
+   "book": "barkley-taking-charge-of-adult-adhd",
+   "ch": "ch26",
+   "stance": "partner",
+   "t": "صديق تراسله قبل الشراء، وقد يدير شخص موثوق المال مؤقتًا، مع ادخار تلقائي.",
+   "basis": "خبرة المؤلف السريرية"
+  },
+  {
+   "book": "sarkis-klein-add-and-your-money",
+   "ch": "ch1",
+   "stance": "partner",
+   "t": "اجتماع مالي أسبوعي 15 دقيقة، بحقائق لا اتهامات، ولا إخفاء.",
+   "basis": "خبرة المؤلفين"
+  },
+  {
+   "book": "pink-emery-dirty-laundry",
+   "ch": "ch6",
+   "stance": "partner",
+   "t": "فتح الرسائل مع شريك، وحساب مشترك للفواتير، واستشارة قبل الشراء الكبير.",
+   "basis": "تجربة شخصية للمؤلفَين"
+  },
+  {
+   "book": "barkley-taking-charge-of-adult-adhd",
+   "ch": "ch25",
+   "stance": "fit",
+   "t": "النجاح من نوع العمل والبيئة والناس معًا.",
+   "basis": "خبرة المؤلف السريرية"
+  },
+  {
+   "book": "puryear-your-life-can-be-better",
+   "ch": "ch48",
+   "stance": "fit",
+   "t": "استثمر القوة والتف على الضعف، واجمع البنية والتنوع.",
+   "basis": "سيرة المؤلف وخبرته"
+  },
+  {
+   "book": "maskell-adhd-a-to-z",
+   "ch": "ch10",
+   "stance": "disclose",
+   "t": "عدة أوقات ممكنة للإفصاح، واكتب التسهيلات في بريد. السياق بريطاني.",
+   "basis": "خبرة المؤلفة وقانون بريطاني"
+  },
+  {
+   "book": "barkley-taking-charge-of-adult-adhd",
+   "ch": "ch25",
+   "stance": "disclose",
+   "t": "الإفصاح ضروري لطلب تسهيلات قانونية، وإلا فهو اختيارك.",
+   "basis": "خبرة المؤلف وقانون أمريكي"
+  },
+  {
+   "book": "gottman-seven-principles-marriage",
+   "ch": "ch10",
+   "stance": "partner",
+   "t": "جرد النفقات، ثم أساسيات كل طرف، ثم خطة المستقبل معًا.",
+   "basis": "أبحاث المؤلف على الأزواج، لا ADHD"
+  },
+  {
+   "book": "sayers-coming-back-together",
+   "ch": "ch4",
+   "stance": "partner",
+   "t": "اجتماع أسبوعي للمواعيد والفواتير والمهام، بلا لوم.",
+   "basis": "خبرة المؤلفة"
+  },
+  {
+   "book": "cheshire-merseyside-adult-adhd-info-pack",
+   "ch": "ch12",
+   "stance": "friction",
+   "t": "ادفعوا الفواتير تلقائيًا أو بتذكير.",
+   "basis": "نشرة صحية بريطانية"
+  },
+  {
+   "book": "medigold-adhd-factsheet",
+   "ch": "ch5",
+   "stance": "fit",
+   "t": "مكان هادئ، ومواعيد مرحلية، وتعليمات واضحة، وزميل مساند.",
+   "basis": "نشرة صحة مهنية، دون دراسات مذكورة"
+  },
+  {
+   "book": "ramsay-once-i-get-started",
+   "ch": "ch12",
+   "stance": "disclose",
+   "t": "تسهيلات محددة وطلب مساعدة محدد. ويقول إن أبحاث العمل قليلة.",
+   "basis": "خبرة المؤلف السريرية"
+  }
+ ],
+ "summary": [
+  {
+   "k": "الواقع",
+   "t": "البالغون المصابون يواجهون في المتوسط صعوبات مالية ومهنية أكثر.",
+   "studies": [
+    "beauchaine-2020",
+    "christiansen-2021"
+   ]
+  },
+  {
+   "k": "ليست كسلًا",
+   "t": "نسيان الفاتورة والشراء الاندفاعي ليسا بالضرورة إهمالًا أو قلة حب.",
+   "refs": [
+    [
+     "sarkis-klein-add-and-your-money",
+     "ch1"
+    ]
+   ]
+  },
+  {
+   "k": "ما يساعد المال",
+   "t": "أتمتة، وعوائق قبل الشراء، وشخص موثوق. وأغلبه خبرة لا تجارب.",
+   "refs": [
+    [
+     "safren-mastering-adult-adhd",
+     "ch7"
+    ],
+    [
+     "barkley-taking-charge-of-adult-adhd",
+     "ch26"
+    ]
+   ]
+  },
+  {
+   "k": "ما يساعد العمل",
+   "t": "العلاج المعرفي السلوكي حسّن مهارات متصلة بالعمل. أما تدخلات مكان العمل فلم تُختبر.",
+   "studies": [
+    "lauder-2024",
+    "lauder-2022"
+   ]
+  },
+  {
+   "k": "تنبيه",
+   "t": "الضائقة المالية الشديدة قد ترتبط باليأس. اطلبوا المساعدة مبكرًا.",
+   "studies": [
+    "beauchaine-2020"
+   ]
+  }
+ ],
+ "agree": [
+  {
+   "t": "لا تعتمد على الذاكرة: اجعل الدفع والتذكير خارج رأسك.",
+   "refs": [
+    [
+     "sarkis-klein-add-and-your-money",
+     "ch6"
+    ],
+    [
+     "safren-mastering-adult-adhd",
+     "ch7"
+    ],
+    [
+     "maskell-adhd-a-to-z",
+     "ch6"
+    ],
+    [
+     "barkley-taking-charge-of-adult-adhd",
+     "ch26"
+    ]
+   ]
+  },
+  {
+   "t": "وجود شخص آخر يعين، إن كان موثوقًا ودون إذلال.",
+   "refs": [
+    [
+     "sarkis-klein-add-and-your-money",
+     "ch1"
+    ],
+    [
+     "barkley-taking-charge-of-adult-adhd",
+     "ch26"
+    ],
+    [
+     "pink-emery-dirty-laundry",
+     "ch6"
+    ]
+   ]
+  },
+  {
+   "t": "قروض يوم الراتب تُتجنب.",
+   "refs": [
+    [
+     "barkley-taking-charge-of-adult-adhd",
+     "ch26"
+    ],
+    [
+     "sarkis-klein-add-and-your-money",
+     "ch8"
+    ]
+   ]
+  }
+ ],
+ "differ": [
+  {
+   "t": "من يدير المال؟",
+   "refs": [
+    [
+     "barkley-taking-charge-of-adult-adhd",
+     "ch26"
+    ],
+    [
+     "sarkis-klein-add-and-your-money",
+     "ch1"
+    ]
+   ],
+   "why": "Barkley: قد يديره شخص موثوق مؤقتًا. Sarkis وKlein: اجتماع مشترك وحرية في فصل الحسابات. القرار للزوجين، ولا يصلح التسليم إن وُجدت سيطرة أو إساءة."
+  },
+  {
+   "t": "هل نفصح في العمل؟",
+   "refs": [
+    [
+     "barkley-taking-charge-of-adult-adhd",
+     "ch25"
+    ],
+    [
+     "maskell-adhd-a-to-z",
+     "ch10"
+    ]
+   ],
+   "why": "الإفصاح يفتح التسهيلات حيث يحميها القانون، وقد يعرّض للوصمة حيث لا حماية. اعرفوا قانون بلدكم أولًا.",
+   "studies": [
+    "lauder-2022"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "q": "«المشكلة المالية سببها قلة المسؤولية»",
+   "verdict": "تبسيط",
+   "confidence": "mid",
+   "t": "الأعراض مرتبطة بصعوبات مالية حتى بعد ضبط الدخل والتعليم، والأثر غالبًا متواضع.",
+   "studies": [
+    "beauchaine-2017"
+   ]
+  },
+  {
+   "q": "«هناك وظائف محددة تناسب ADHD»",
+   "verdict": "رأي لا دليل",
+   "confidence": "mid",
+   "t": "قوائم الوظائف في الكتب من الخبرة. الملاءمة فردية.",
+   "studies": [
+    "christiansen-2021"
+   ]
+  },
+  {
+   "q": "«يكفي علاج الأعراض ليستقر العمل»",
+   "verdict": "لم يثبت",
+   "confidence": "low",
+   "t": "لم تُقس نتائج العمل الحقيقية كفاية.",
+   "studies": [
+    "lauder-2022"
+   ]
+  }
+ ],
+ "howtoNote": "اختاروا خطوة واحدة هذا الأسبوع.",
+ "howto": [
+  {
+   "id": "money",
+   "title": "المال",
+   "steps": [
+    {
+     "t": "اجعلوا الفواتير الثابتة تُدفع آليًا، مع تنبيه لانخفاض الرصيد.",
+     "why": "يقلل النسيان.",
+     "level": "do",
+     "refs": [
+      [
+       "safren-mastering-adult-adhd",
+       "ch7"
+      ]
+     ]
+    },
+    {
+     "t": "قاعدة انتظار قبل أي شراء غير مخطط، أو رسالة لشخص موثوق.",
+     "why": "يضع فاصلًا قبل الاندفاع. مدة الانتظار تختارونها. استنتاج.",
+     "level": "do",
+     "refs": [
+      [
+       "barkley-taking-charge-of-adult-adhd",
+       "ch26"
+      ],
+      [
+       "maskell-adhd-a-to-z",
+       "ch6"
+      ]
+     ]
+    },
+    {
+     "t": "موعد أسبوعي قصير للمال، بلا لوم.",
+     "why": "يمنع التراكم والإخفاء.",
+     "level": "do",
+     "refs": [
+      [
+       "sarkis-klein-add-and-your-money",
+       "ch1"
+      ]
+     ]
+    },
+    {
+     "t": "لا تأخذوا قرضًا لتغطية قرض دون استشارة.",
+     "why": "الخطأ هنا مكلف. استنتاج.",
+     "level": "caution",
+     "refs": [
+      [
+       "sarkis-klein-add-and-your-money",
+       "ch8"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "job",
+   "title": "العمل",
+   "steps": [
+    {
+     "t": "اكتبوا أصعب موقفين في العمل، وحلًا واحدًا لكل منهما.",
+     "why": "خطة صغيرة قابلة للتجربة.",
+     "level": "do",
+     "refs": [
+      [
+       "maskell-adhd-a-to-z",
+       "ch10"
+      ]
+     ]
+    },
+    {
+     "t": "قلّلوا المقاطعات: أوقات للبريد، وسماعات.",
+     "why": "يحمي التركيز.",
+     "level": "do",
+     "refs": [
+      [
+       "barkley-taking-charge-of-adult-adhd",
+       "ch25"
+      ]
+     ]
+    },
+    {
+     "t": "قبل الإفصاح اعرفوا الحماية القانونية.",
+     "why": "الإفصاح لا يُسترد.",
+     "level": "caution",
+     "refs": [
+      [
+       "barkley-taking-charge-of-adult-adhd",
+       "ch25"
+      ],
+      [
+       "maskell-adhd-a-to-z",
+       "ch10"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "title": "مع الطفل",
+   "steps": [
+    {
+     "t": "علّموه المال بالتجربة: ادخار صغير يراه.",
+     "why": "الفهم يأتي بالممارسة.",
+     "level": "do",
+     "refs": [
+      [
+       "sarkis-klein-add-and-your-money",
+       "ch10"
+      ]
+     ]
+    },
+    {
+     "t": "لا تحمّلوه همّ الديون.",
+     "why": "شاركوه بقدر عمره. استنتاج.",
+     "level": "dont",
+     "refs": [
+      [
+       "sarkis-klein-add-and-your-money",
+       "ch10"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "redFlags": [
+  "يأس، أو أفكار بإيذاء النفس، مع ضائقة مالية: اطلبوا مساعدة عاجلة الآن.",
+  "قمار، أو ديون مخفية تكبر.",
+  "شريك يتحكم في المال كله ويمنع الآخر من حاجاته."
+ ],
+ "redFlagsNote": "الديون المتراكمة تحتاج مستشارًا ماليًا أو جهة مساعدة، لا لومًا.",
+ "choose": [
+  "ما الفاتورة التي تُنسى غالبًا؟",
+  "من تثقون به قبل شراء كبير؟",
+  "ما أكثر موقف يتعثر في العمل؟"
+ ],
+ "gaps": [
+  "لا تجارب قرأناها على أنظمة المال المنزلية.",
+  "لا دراسات لتدخلات داخل أماكن العمل.",
+  "الأمثلة القانونية أمريكية وبريطانية، ولا دراسة عربية.",
+  "لم نقرأ دراسات عن العمل في ظروف قاهرة أو غير مستقرة."
+ ],
+ "tools": [],
+ "passing": [
+  "ashley-long-distance-dad",
+  "barkley-executive-functions",
+  "barkley-your-defiant-teen",
+  "brown-dare-to-lead",
+  "carnegie-how-to-stop-worrying",
+  "davis-how-to-keep-house-while-drowning",
+  "guare-guare-dawson-smart-but-scattered-stalled",
+  "hamdani-self-care-for-adhd",
+  "hanson-mother-nurture",
+  "hari-stolen-focus",
+  "hendriksen-how-to-be-enough",
+  "johnston-sullivan-parental-incarceration",
+  "keane-art-of-deliberate-success",
+  "kelly-ramundo-you-mean-im-not-lazy-stupid-or-crazy",
+  "mccabe-how-to-adhd",
+  "morgan-parenting-children-adhd-workbook",
+  "neff-germer-msc-for-burnout",
+  "paul-order-from-chaos",
+  "rodsky-fair-play"
+ ],
+ "passingNote": "ذكر عابر للمال أو العمل ضمن موضوع آخر.",
+ "related": [
+  "executive-functions",
+  "burnout",
+  "stigma"
+ ],
+ "evidence": [
+  {
+   "id": "beauchaine-2020",
+   "use": "التعثر المالي والخطر."
+  },
+  {
+   "id": "beauchaine-2017",
+   "use": "السلوك المالي."
+  },
+  {
+   "id": "christiansen-2021",
+   "use": "العمل على المدى البعيد."
+  },
+  {
+   "id": "lauder-2024",
+   "use": "ما يحسن مهارات العمل."
+  },
+  {
+   "id": "lauder-2022",
+   "use": "غياب تدخلات مكان العمل."
+  }
+ ],
+ "otherSense": [
+  "carnegie-how-to-win-friends",
+  "foer-moonwalking-with-einstein",
+  "heath-made-to-stick",
+  "heath-switch",
+  "kaufman-personal-mba",
+  "kracklauer-12-week-mba",
+  "weiss-million-dollar-consulting",
+  "othman-mumtali-bil-faragh",
+  "siegel-yes-brain"
+ ],
+ "otherSenseNote": "الكلمة هنا في سياق الأعمال أو أمثلة عامة، لا أثر ADHD على المال والعمل."
+}

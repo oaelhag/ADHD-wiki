@@ -4580,6 +4580,100 @@
    "scopeNote": "أمهات وأبناء في كندا.",
    "readScope": "الملخص فقط.",
    "checked": "2026-12-23"
+  },
+  {
+   "id": "beauchaine-2020",
+   "type": "دراسة سجلات",
+   "level": "L3",
+   "short": "Beauchaine وزملاؤه 2020",
+   "cite": "Beauchaine TP, Ben-David I, Bos M. ADHD, financial distress, and suicide in adulthood: a population study. Sci Adv. 2020;6(40):eaba1551.",
+   "doi": "10.1126/sciadv.aba1551",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7527218/",
+   "design": "سجلات سويدية وبيانات ائتمان.",
+   "n": "189,267 لبيانات الائتمان، منهم 1,970 لديهم ADHD.",
+   "finding": "البالغون المشخصون تعثروا في السداد أكثر، وارتبطت الضائقة الشديدة بخطر انتحار أعلى.",
+   "limits": [
+    "رصدية. لا تثبت أن الدَّين هو السبب.",
+    "من السويد وقد لا تعمم."
+   ],
+   "scopeNote": "بالغون في السويد.",
+   "readScope": "صفحة المقال عبر أداة تلخيص.",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "beauchaine-2017",
+   "type": "دراسة مقطعية",
+   "level": "L3",
+   "short": "Beauchaine وزملاؤه 2017",
+   "cite": "Beauchaine TP, Ben-David I, Sela A. Attention-deficit/hyperactivity disorder, delay discounting, and risky financial behaviors. PLoS ONE. 2017;12(5):e0176933.",
+   "doi": "10.1371/journal.pone.0176933",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5421775/",
+   "design": "استبيان إلكتروني.",
+   "n": "544 بالغًا أمريكيًا.",
+   "finding": "أعراض ADHD ارتبطت بتأخر الدفع والديون وكثرة تغيير العمل، والأثر غالبًا متواضع.",
+   "limits": [
+    "تقرير ذاتي وعينة غير ممثلة."
+   ],
+   "scopeNote": "عينة عامة، أعراض لا تشخيص.",
+   "readScope": "صفحة المقال عبر أداة تلخيص.",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "christiansen-2021",
+   "type": "مراجعة منهجية",
+   "level": "L2",
+   "short": "Christiansen وزملاؤها 2021",
+   "cite": "Christiansen MS, Labriola M, Kirkeskov L, Lund T. The impact of childhood diagnosed ADHD versus controls without ADHD diagnoses on later labour market attachment: a systematic review of longitudinal studies. Child Adolesc Psychiatry Ment Health. 2021;15:34.",
+   "doi": "10.1186/s13034-021-00386-2",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8220843/",
+   "design": "مراجعة دراسات تتبعية.",
+   "n": "6 دراسات.",
+   "finding": "ADHD في الطفولة ارتبط بارتباط أضعف بسوق العمل لاحقًا.",
+   "limits": [
+    "قيّم المؤلفون قوة الأدلة بأنها ضعيفة.",
+    "أغلب العينات ذكور."
+   ],
+   "scopeNote": "من شُخصوا أطفالًا.",
+   "readScope": "صفحة المقال عبر أداة تلخيص.",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "lauder-2022",
+   "type": "مراجعة منهجية",
+   "level": "L2",
+   "short": "Lauder وزملاؤها 2022",
+   "cite": "Lauder K, McDowall A, Tenenbaum HR. A systematic review of interventions to support adults with ADHD at work. Front Psychol. 2022;13:893469.",
+   "doi": "10.3389/fpsyg.2022.893469",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9443814/",
+   "design": "مراجعة منهجية واقعية.",
+   "n": "143 دراسة.",
+   "finding": "لم تجد دراسة جربت تدخلًا داخل مكان عمل حقيقي. والإفصاح حاجز أمام طلب الدعم.",
+   "limits": [
+    "أغلب الدراسات دوائية.",
+    "لم تشمل الأدبيات غير المنشورة."
+   ],
+   "scopeNote": "بالغون.",
+   "readScope": "قرئ نحو ثلثي الصفحة عبر أداة تلخيص.",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "lauder-2024",
+   "type": "تحليل تلوي",
+   "level": "L2",
+   "short": "Lauder وزملاؤها 2024",
+   "cite": "Lauder K, McDowall A, Tenenbaum HR. A meta-analysis of pharmacological and psychosocial interventions aiming to improve work-relevant outcomes for adults with ADHD. Neurodiversity. 2024;2.",
+   "doi": "",
+   "url": "https://eprints.bbk.ac.uk/id/eprint/54382/",
+   "design": "تحليل تلوي لدراسات مضبوطة.",
+   "n": "23 دراسة، 3835 مشاركًا.",
+   "finding": "التدخلات النفسية الاجتماعية حسنت مقاييس متصلة بالعمل (d=0.56)، وأقواها العلاج المعرفي السلوكي.",
+   "limits": [
+    "تباين بين الدراسات.",
+    "المقاييس «متصلة بالعمل» كتنظيم الوقت، لا الاحتفاظ بالوظيفة."
+   ],
+   "scopeNote": "بالغون.",
+   "readScope": "الملخص فقط.",
+   "checked": "2026-12-23"
   }
  ]
 }
