@@ -1758,6 +1758,31 @@
         "المشاعر",
         "العقاب"
       ]
+    },
+    "rida-murahaqa-bila-azma-1": {
+      "cats": [
+        "parenting",
+        "emotions"
+      ],
+      "tags": [
+        "المراهقة",
+        "الانفعالات",
+        "تربية إسلامية",
+        "حوار"
+      ]
+    },
+    "rida-murahaqa-bila-azma-2": {
+      "cats": [
+        "parenting",
+        "communication",
+        "education"
+      ],
+      "tags": [
+        "المراهقة",
+        "أساليب التربية",
+        "تربية إسلامية",
+        "الدراسة"
+      ]
     }
   }
 }
