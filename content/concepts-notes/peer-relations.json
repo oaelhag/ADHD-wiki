@@ -1,5 +1,5 @@
 {
- "reviewed": "2026-12-22",
+ "reviewed": "2026-12-23",
  "scope": {
   "covers": "صعوبات الطفل مع من في سنه: تكوين الأصدقاء، ورفض الأقران، والتنمر واقعًا عليه أو صادرًا منه، مع التركيز على عمر المدرسة.",
   "excludes": "لا تقول ما يناسب طفلًا بعينه، ولا تعالج صداقات البالغين أو التنمر في العمل، ولا تشخّص سبب العزلة."
@@ -148,6 +148,20 @@
    "stance": "belonging",
    "t": "ابنوا «قرية» من كبار موثوقين، وادخلوا في صداقاته: سلّموا على أصحابه وتعرفوا على أهلهم.",
    "basis": "رأي المؤلفين وتجربتهم"
+  },
+  {
+   "book": "laugeson-science-of-making-friends",
+   "ch": "ch2",
+   "stance": "coach",
+   "t": "الأهل مدربون اجتماعيون: مصدر أصدقاء من اهتمام المراهق، ثم قواعد المحادثة والدخول واللقاءات، مع تصحيح سري. ودافعه شرط.",
+   "basis": "برنامج PEERS للمؤلفة، وأغلب العينات من طيف التوحد"
+  },
+  {
+   "book": "taylor-survival-guide-kids-adhd",
+   "ch": "ch7",
+   "stance": "skills",
+   "t": "مهارات يتعلمها الطفل بنفسه: مدح وسؤال وإنصات ومشاركة ورسائل «أنا».",
+   "basis": "خبرة المؤلف العيادية وقصة تعليمية"
   }
  ],
  "passing": [
@@ -176,7 +190,8 @@
   "robertson-being-a-mom-with-adhd",
   "siegel-power-of-showing-up",
   "siegel-whole-brain-child",
-  "siegel-yes-brain-workbook"
+  "siegel-yes-brain-workbook",
+  "rutherford-nickerson-defiant-child"
  ],
  "otherSense": [
   "davis-how-to-keep-house-while-drowning",

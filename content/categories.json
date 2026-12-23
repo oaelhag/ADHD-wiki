@@ -1709,6 +1709,55 @@
         "الشاشات",
         "حوار"
       ]
+    },
+    "taylor-survival-guide-kids-adhd": {
+      "cats": [
+        "adhd",
+        "education",
+        "emotions"
+      ],
+      "tags": [
+        "كتاب للطفل",
+        "الروتين",
+        "المدرسة",
+        "الصداقة"
+      ]
+    },
+    "laugeson-science-of-making-friends": {
+      "cats": [
+        "communication",
+        "parenting"
+      ],
+      "tags": [
+        "الصداقة",
+        "المهارات الاجتماعية",
+        "التنمر",
+        "المراهقة"
+      ]
+    },
+    "rutherford-nickerson-defiant-child": {
+      "cats": [
+        "parenting",
+        "adhd"
+      ],
+      "tags": [
+        "العناد",
+        "القواعد",
+        "المكافآت",
+        "المدرسة"
+      ]
+    },
+    "rosenberg-teaching-children-compassionately": {
+      "cats": [
+        "communication",
+        "education"
+      ],
+      "tags": [
+        "التواصل اللاعنفي",
+        "المعلمون",
+        "المشاعر",
+        "العقاب"
+      ]
     }
   }
 }

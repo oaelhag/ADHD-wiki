@@ -5516,5 +5516,27 @@
    "صورة الجسد",
    "body image"
   ]
+ },
+ {
+  "id": "social-coaching",
+  "ar": "المدرب الاجتماعي",
+  "en": "Social Coaching",
+  "tag": "book",
+  "patterns": [
+   "مدرب اجتماعي",
+   "مدرب صداقة",
+   "social coach"
+  ],
+  "def": "الوالد يشرح المهارة الاجتماعية ويدرّب عليها ويصحّح على انفراد."
+ },
+ {
+  "id": "get-togethers",
+  "ar": "لقاءات الأصدقاء المرتبة",
+  "en": "Get-togethers",
+  "tag": "book",
+  "patterns": [
+   "get-together"
+  ],
+  "def": "لقاء قصير مخطط حول نشاط مشترك لبناء صداقة."
  }
 ]

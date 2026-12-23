@@ -1,5 +1,5 @@
 {
- "reviewed": "2026-12-22",
+ "reviewed": "2026-12-23",
  "scope": {
   "covers": "أطفال ومراهقون وبالغون مع ADHD أو بدونه. المقروء: 12 كتابًا لها موقف في المفهوم، و7 مصادر أولية خارج الكتب (4 دراسات ومراجعتان وإرشادان رسميان).",
   "excludes": "لا يتناول الأمان الرقمي (المحتوى الضار، التحرش، الابتزاز)، ولا القمار الإلكتروني، ولا يعطي جدولًا زمنيًا ملزمًا. ولا يغني عن تقييم مختص إن كان الطفل أو المراهق يعاني من الاستعمال القهري."
@@ -776,7 +776,8 @@
   "siegel-yes-brain-workbook",
   "siegel-yes-brain",
   "othman-mumtali-bil-faragh",
-  "utley-klebahn-ideaflow"
+  "utley-klebahn-ideaflow",
+  "taylor-survival-guide-kids-adhd"
  ],
  "otherSense": [
   "ashley-long-distance-dad",

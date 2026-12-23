@@ -140,7 +140,8 @@
     "id": "rosenberg",
     "ar": "روزنبرغ",
     "books": [
-      "rosenberg-nonviolent-communication"
+      "rosenberg-nonviolent-communication",
+      "rosenberg-teaching-children-compassionately"
     ]
   },
   {
@@ -745,6 +746,27 @@
     "ar": "كارا ناترسون",
     "books": [
       "natterson-decoding-boys"
+    ]
+  },
+  {
+    "id": "taylor",
+    "ar": "جون تايلور",
+    "books": [
+      "taylor-survival-guide-kids-adhd"
+    ]
+  },
+  {
+    "id": "laugeson",
+    "ar": "إليزابيث لوغسون",
+    "books": [
+      "laugeson-science-of-making-friends"
+    ]
+  },
+  {
+    "id": "rutherford",
+    "ar": "رذرفورد ونيكرسون",
+    "books": [
+      "rutherford-nickerson-defiant-child"
     ]
   }
 ]

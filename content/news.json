@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-23",
+    "title": "أربعة كتب جديدة",
+    "note": "دليل النجاة للأطفال (Taylor)، وعلم تكوين الصداقات (Laugeson)، والطفل المتحدّي (Rutherford وNickerson)، وتعليم الأطفال برحمة (Rosenberg). ودُمجت مواقفها في دراسات المفاهيم، ومنها المكافآت والعزل والأقران.",
+    "books": [
+      "taylor-survival-guide-kids-adhd",
+      "laugeson-science-of-making-friends",
+      "rutherford-nickerson-defiant-child",
+      "rosenberg-teaching-children-compassionately"
+    ],
+    "links": [
+      [
+        "#/book/taylor-survival-guide-kids-adhd",
+        "دليل النجاة"
+      ],
+      [
+        "#/book/laugeson-science-of-making-friends",
+        "تكوين الصداقات"
+      ],
+      [
+        "#/book/rutherford-nickerson-defiant-child",
+        "الطفل المتحدّي"
+      ],
+      [
+        "#/book/rosenberg-teaching-children-compassionately",
+        "تعليم برحمة"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-22",
     "title": "دراسة الخزي وتقدير الذات",
     "note": "دراسة جديدة عن الخزي وتقدير الذات عند الأبناء والآباء. بانتظار مراجعة مختص.",
