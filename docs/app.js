@@ -83,7 +83,7 @@
         <a class="door" href="#/toolkit"><b>${nt}</b><span>الأدوات</span><small>خطوات وقوائم تحقق تجرّبها وتضع عليها علامة.</small></a>
         <a class="door" href="#/concepts"><b>${D.concepts.length}</b><span>المفاهيم</span><small>مصطلح بمصطلح، وأين يظهر في الكتب.</small></a>
         <a class="door" href="#/concepts?study=1"><b>${D.concepts.filter(c => c.notes).length}</b><span>دراسات المفاهيم</span><small>ملفات تقارن الكتب في مفهوم واحد: الشاشات، والعند، والعزل، والمكافآت.</small></a>
-        <a class="door" href="#/guide"><b>PDF</b><span>الدليل الكامل</span><small>${GUIDE.pages} صفحة للقراءة هنا أو التنزيل.</small></a>
+        <a class="door" href="#/guides"><b>${D.guides.length + 1}</b><span>الأدلة</span><small>أدلة مبسطة للأم، ودليل كامل ${GUIDE.pages} صفحة.</small></a>
         <a class="door" href="#/audience"><b>${D.audiences.length}</b><span>حسب من تكون؟</span><small>بالغ مصاب، أب أو أم، معلم، أو تحدٍّ خاص.</small></a>
       </section>
       ${newsBox()}
@@ -566,6 +566,13 @@
       ['الجزء 7: الخريطة والأمان', [[20, 'خرائط المشكلات والحلول', 130], [21, 'الخلافات بين الكتب مع وزن الأدلة', 134], [22, 'العمل مع المختص: ورقة التحضير', 138], [23, 'متى تطلب مساعدة عاجلة', 142], [24, 'المتوقع والمشاعر: بلا وعود', 146]]]
     ],
     extra: [['بطاقات «روشتة سريعة» (14 موقفًا)', 149], ['خريطة نقاط الألم', 153], ['صفحة الأمل', 154], ['الملاحق (أ–و): للوالد المصاب، للوالد البعيد، للوالد المرهق، المصادر والفجوات، فهرس الأدوات، للطفل مع بالغ', 156], ['الأوراق القابلة للطباعة (9 أوراق)', 194]] };
+  function guidesList() {
+    return `<h1>الأدلة</h1>
+      <p class="lead">${D.guides.length + 1} أدلة عملية بلغة بسيطة. ابدأ بالأقرب لما يشغلك.</p>
+      ${D.guides.map(g => `<section class="card"><h2>${esc(g.title)}</h2><p>${esc(g.desc)}</p><p><a class="btn" href="${esc(g.url)}">افتح الدليل</a></p></section>`).join('')}
+      <section class="card"><h2>الدليل الكامل: النسخة العامة</h2><p>${GUIDE.pages} صفحة (PDF) لأسرة طفل بين 6 و12 سنة.</p><p><a class="btn" href="#/guide">افتح الدليل</a></p></section>`;
+  }
+
   function guide() {
     const url = GUIDE.file;
     const pg = n => `${url}#page=${n}`;
@@ -697,6 +704,7 @@
     else if (a === 'audience') html = audience(b);
     else if (a === 'search') html = search(params);
     else if (a === 'guide') html = guide();
+    else if (a === 'guides') html = guidesList();
     else if (a === 'sources') html = sources();
     else if (a === 'source') { html = source(b); nav = 'sources'; }
     else if (a === 'about') html = about();
@@ -707,7 +715,7 @@
     $app.classList.toggle('wide', !!(window.__views[a] && window.__views[a].wide));
     const h1 = $app.querySelector('h1'); if (h1) title = h1.textContent + ' | ADHD Wiki';
     document.title = title;
-    document.querySelectorAll('#nav a').forEach(l => l.toggleAttribute('aria-current', l.dataset.nav === (nav === 'book' ? 'library' : nav)));
+    document.querySelectorAll('#nav a').forEach(l => l.toggleAttribute('aria-current', l.dataset.nav === (nav === 'book' ? 'library' : nav === 'guide' ? 'guides' : nav)));
     document.querySelectorAll('#nav a[aria-current]').forEach(l => l.setAttribute('aria-current', 'page'));
     const cur = document.querySelector('#nav a[aria-current]'); if (cur) cur.scrollIntoView({ inline: 'center', block: 'nearest' });
     if (a === 'toolkit' && b) { const el = document.getElementById(b); if (el) { el.scrollIntoView({ block: 'center' }); return; } }

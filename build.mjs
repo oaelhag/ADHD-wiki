@@ -335,6 +335,7 @@ const data = {
   news: fs.existsSync(path.join(ROOT, 'content/news.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'content/news.json'), 'utf8')) : [],
   books: books.map(stub),
   categories: CATS.categories,
+  guides: JSON.parse(fs.readFileSync(path.join(ROOT, 'content/guides.json'), 'utf8')).map(g => { if (!fs.existsSync(path.join(ROOT, 'docs', g.url))) throw new Error('دليل غير موجود: ' + g.url); return g; }),
   studies: REG.studies, evidenceLevels: REG.levels, sourcesNote: REG.note || '',
   concepts, audienceLists
 };
