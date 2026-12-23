@@ -52,6 +52,8 @@
     }
   ],
   "books": {
+    "kazdin-everyday-parenting-toolkit": {"cats": ["parenting"], "tags": ["المدح", "العقاب", "السلوك", "تدريب الوالدين"]},
+    "brown-make-it-stick": {"cats": ["education", "adult-skills"], "tags": ["التعلم", "الذاكرة", "المذاكرة", "الاسترجاع"]},
     "barkley-12-principles": {
       "cats": [
         "adhd",

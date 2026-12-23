@@ -771,5 +771,7 @@
     "books": [
       "rutherford-nickerson-defiant-child"
     ]
-  }
+  },
+  {"id": "kazdin", "ar": "كازدين", "books": ["kazdin-everyday-parenting-toolkit"]},
+  {"id": "brown-roediger-mcdaniel", "ar": "براون ورودغر وماكدانييل", "books": ["brown-make-it-stick"]}
 ]
