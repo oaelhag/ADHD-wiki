@@ -4295,6 +4295,120 @@
    "scopeNote": "بالغون راجعوا عيادة.",
    "readScope": "الملخص فقط.",
    "checked": "2026-12-23"
+  },
+  {
+   "id": "robichaud-2025",
+   "type": "دراسة ارتباطية وتجربة بمواقف متخيلة",
+   "level": "L3",
+   "short": "Robichaud وزملاؤه 2025",
+   "cite": "Robichaud J-M, Mageau GA, Kil H, McLaughlin C, Comeau N, Schumann K. Parental apologies as a potential determinant of adolescents' basic psychological needs satisfaction and frustration. J Exp Child Psychol. 2025;254:106204.",
+   "doi": "10.1016/j.jecp.2025.106204",
+   "url": "https://selfdeterminationtheory.org/wp-content/uploads/2025/02/2025_RobichaudMageauEtal_Apologies.pdf",
+   "design": "استبيانات عن اعتذارات الوالد، وتذكّر موقف مؤذٍ، وتجربة بأربعة أنواع اعتذار متخيلة.",
+   "n": "347 مراهقًا، متوسط العمر 16.5.",
+   "finding": "الاعتذار المركّز على أذى المراهق وبلا دفاع ارتبط بإشباع أعلى لحاجاته. وفي التجربة لم يختلف الاعتذار الدفاعي عن عدم الاعتذار.",
+   "limits": [
+    "مراهقون أكبر من 11 سنة، لا عينة ADHD.",
+    "الاعتذارات في التجربة متخيلة، والروابط العامة ضعيفة."
+   ],
+   "scopeNote": "مراهقون كنديون ناطقون بالفرنسية.",
+   "readScope": "أجزاء الدراسة عبر أداة جلب تلخّص الصفحة.",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "wang-kenny-2013",
+   "type": "دراسة طولية",
+   "level": "L3",
+   "short": "Wang وKenny 2013",
+   "cite": "Wang M-T, Kenny S. Longitudinal links between fathers' and mothers' harsh verbal discipline and adolescents' conduct problems and depressive symptoms. Child Development. 2014;85(3):908-923.",
+   "doi": "10.1111/cdev.12143",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3875601",
+   "design": "قياسان بفارق سنة (13 ثم 14)، بنماذج تتبع الاتجاهين.",
+   "n": "976 ثم 873 أسرة بوالدين.",
+   "finding": "التأنيب اللفظي القاسي تنبأ بزيادة المشكلات السلوكية والاكتئاب. والسلوك نفسه تنبأ بزيادة القسوة. والدفء لم يخفف الارتباط.",
+   "limits": [
+    "ارتباط طولي لا يثبت السببية.",
+    "لم تقس الاعتذار ولا الإصلاح."
+   ],
+   "scopeNote": "أعمار 13–14، أسر بوالدين، ليست عينة ADHD.",
+   "readScope": "الصفحة عبر أداة جلب تلخّصها.",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "cummings-1991",
+   "type": "تجربة بمشاهد مصوّرة",
+   "level": "L3",
+   "short": "Cummings وزملاؤه 1991",
+   "cite": "Cummings EM, Ballard M, El-Sheikh M, Lake M. Resolution and children's responses to interadult anger. Developmental Psychology. 1991;27(3):462-470.",
+   "doi": "10.1037/0012-1649.27.3.462",
+   "url": "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_journals_614323471",
+   "design": "مشاهد خلاف بين كبار تنتهي بحل أو حل جزئي أو بلا حل.",
+   "n": "98 من عمر 5 إلى 19.",
+   "finding": "ردود الأطفال السلبية تناسبت مع درجة بقاء الخلاف بلا حل.",
+   "limits": [
+    "خلافات بين كبار في مشاهد، لا في بيت الطفل.",
+    "المقروء الملخص فقط."
+   ],
+   "scopeNote": "خلاف بين راشدين، لا بين الوالد والطفل.",
+   "readScope": "الملخص فقط.",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "cummings-1993",
+   "type": "تجربة بمشاهد مصوّرة",
+   "level": "L3",
+   "short": "Cummings وزملاؤه 1993",
+   "cite": "Cummings EM, Simpson KS, Wilson A. Children's responses to interadult anger as a function of information about resolution. Developmental Psychology. 1993;29(6):978-985.",
+   "doi": "",
+   "url": "https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/33544255",
+   "design": "مشاهد خلاف تُحل أمام الطفل أو خلف باب، أو يُخبر بالحل لاحقًا.",
+   "n": "أطفال 5–6 و9–10 سنوات.",
+   "finding": "الحل خلف الباب خفف أثر الخلاف. وكذلك إخبار الطفل بالحل بعد ذلك.",
+   "limits": [
+    "مشاهد تجريبية لا خلافات الأسرة.",
+    "المقروء جزء من الملخص."
+   ],
+   "scopeNote": "خلاف بين راشدين.",
+   "readScope": "الملخص فقط، وبعضه مقطوع.",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "kemp-2016",
+   "type": "دراسة طولية بالملاحظة",
+   "level": "L3",
+   "short": "Kemp وزملاؤه 2016",
+   "cite": "Kemp CJ, Lunkenheimer E, Albrecht EC, Chen D. Can we fix this? Parent-child repair processes and preschoolers' regulatory skills. Family Relations. 2016;65(4):576-590.",
+   "doi": "10.1111/fare.12213",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5298208",
+   "design": "ترميز تفاعل الأم والطفل ثانية بثانية، ثم تقييم المعلم بعد أربعة أشهر.",
+   "n": "96 أمًا وطفلًا بعمر نحو 3 سنوات ونصف.",
+   "finding": "الإصلاح أثناء مهمة صعبة ارتبط بتنظيم انفعال أفضل عند المعلم. ولم يظهر ذلك في اللعب الحر.",
+   "limits": [
+    "أطفال صغار، وعينة ميسورة.",
+    "الإصلاح هنا عودة للانسجام أثناء مهمة، لا اعتذار."
+   ],
+   "scopeNote": "ما قبل المدرسة.",
+   "readScope": "الصفحة عبر أداة جلب تلخّصها.",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "ruckstaetter-2017",
+   "type": "دراسة مسحية",
+   "level": "L3",
+   "short": "Ruckstaetter وزملاؤه 2017",
+   "cite": "Ruckstaetter J, Sells J, Newmeyer MD, Zink D. Parental apologies, empathy, shame, guilt, and attachment: A path analysis. Journal of Counseling & Development. 2017;95(4):389-400.",
+   "doi": "10.1002/jcad.12154",
+   "url": "https://katalog.lib.cas.cz/KNAV/EdsRecord/edsair,edsair.doi...........e1a59a5f5ed1e621b43b8a92ed6671da",
+   "design": "استبيان للوالدين وتحليل مسار.",
+   "n": "327 والدًا ووالدة.",
+   "finding": "الميل للاعتذار ارتبط بتعلّق أكثر أمانًا. والخزي الانسحابي أعاق الاعتذار.",
+   "limits": [
+    "كل القياسات من الوالد نفسه، في وقت واحد.",
+    "المقروء الملخص فقط."
+   ],
+   "scopeNote": "والدون بالغون.",
+   "readScope": "الملخص فقط.",
+   "checked": "2026-12-23"
   }
  ]
 }

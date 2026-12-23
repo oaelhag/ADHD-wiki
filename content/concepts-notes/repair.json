@@ -1,0 +1,627 @@
+{
+ "reviewed": "2026-12-23",
+ "scope": {
+  "covers": "العودة بعد الانفجار أو الخلاف: بين الوالد والطفل، وإصلاح الطفل لما أفسده، وبين الوالدين.",
+  "excludes": "لا يغطي العنف أو الإساءة. ذلك يحتاج مختصًا وحماية."
+ },
+ "reviewer": {
+  "status": "pending"
+ },
+ "frames": [
+  {
+   "id": "parent",
+   "ar": "الوالد يبدأ بالعودة",
+   "desc": "تهدئة، ثم اعتراف واستماع واعتذار."
+  },
+  {
+   "id": "child",
+   "ar": "الطفل يصلح ما أفسده",
+   "desc": "فعل يعوّض بدل العقاب أو «آسف» المفروضة."
+  },
+  {
+   "id": "couple",
+   "ar": "بين الراشدين",
+   "desc": "محاولات إصلاح ومعالجة جرح قديم."
+  },
+  {
+   "id": "self",
+   "ar": "الرحمة بالنفس أولًا",
+   "desc": "تخفيف الخزي حتى يصير الاعتذار ممكنًا."
+  }
+ ],
+ "stancesTitle": "كيف تتناول الكتب الإصلاح",
+ "stancesNote": "التصنيف اجتهاد معدّ الموقع. وقد يصلح الكتاب لأكثر من إطار.",
+ "stances": [
+  {
+   "book": "siegel-parenting-from-the-inside-out",
+   "ch": "ch8",
+   "stance": "parent",
+   "t": "القطيعة حتمية، وإصلاحها مسؤولية الوالد. إن رُفضت المحاولة أعدها لاحقًا.",
+   "basis": "نظرية التعلق وقصص، وبعض الادعاءات نظري"
+  },
+  {
+   "book": "siegel-power-of-showing-up",
+   "ch": "ch3",
+   "stance": "parent",
+   "t": "الغضب يحدث للجميع. اعتذر وأصلح، فيصير الخطأ درسًا. القسوة الشديدة شيء آخر.",
+   "basis": "خبرة المؤلفين وأبحاث التعلق"
+  },
+  {
+   "book": "siegel-no-drama-discipline",
+   "ch": "conclusion",
+   "stance": "parent",
+   "t": "يمكن دائمًا إعادة التواصل: اعتذار أو إقرار أو فكاهة.",
+   "basis": "خبرة سريرية وقصص المؤلفين"
+  },
+  {
+   "book": "bryson-way-of-play",
+   "ch": "ch4",
+   "stance": "parent",
+   "t": "هدّئ ثم أصلح، واعتذر إن أخطأت.",
+   "basis": "خبرة المؤلفتين"
+  },
+  {
+   "book": "robertson-being-a-mom-with-adhd",
+   "ch": "ch6",
+   "stance": "parent",
+   "t": "خمس خطوات: تهدئة الجسد، ثم اعتراف، ثم استماع، ثم مسؤولية، ثم تقدير.",
+   "basis": "خبرة المؤلفة، أم لديها ADHD"
+  },
+  {
+   "book": "bertin-mindful-parenting-adhd",
+   "ch": "ch5",
+   "stance": "parent",
+   "t": "أصلح التواصل بعد الحوار الصعب واعتذر، دون جلد للذات.",
+   "basis": "خبرة طبيب أطفال تطوري"
+  },
+  {
+   "book": "lyons-defusing-explosive-adhd",
+   "ch": "ch0",
+   "stance": "parent",
+   "t": "الأهل قدوة. إن فقدت أعصابك فاعتذر.",
+   "basis": "خبرة المؤلفة السريرية"
+  },
+  {
+   "book": "brown-daring-greatly",
+   "ch": "ch5",
+   "stance": "parent",
+   "t": "ليس المطلوب الكمال بل الإصلاح حين نخطئ.",
+   "basis": "بحث نوعي للمؤلفة وقصص"
+  },
+  {
+   "book": "nelsen-positive-discipline-a-to-z",
+   "ch": "ch1",
+   "stance": "parent",
+   "t": "ثلاث خطوات: اعترف، ثم صالح بالاعتذار، ثم حلوا المشكلة معًا.",
+   "basis": "منهج المؤلفة (أدلر) وخبرتها"
+  },
+  {
+   "book": "ashley-long-distance-dad",
+   "ch": "ch2",
+   "stance": "parent",
+   "t": "في البعد: إن نسيت موعدًا فاعتذر بسرعة، والوعد المنفَّذ أهم من الهدايا.",
+   "basis": "خبرة المؤلفة مع آباء بعيدين، دون دراسة مقارنة"
+  },
+  {
+   "book": "faber-mazlish-how-to-talk-so-kids-will-listen",
+   "ch": "ch3",
+   "stance": "child",
+   "t": "صف ما حدث واطلب الإصلاح. «آسف» المتكررة ليست هي الاعتذار.",
+   "basis": "خبرة ورش المؤلفتين"
+  },
+  {
+   "book": "faber-mazlish-how-to-talk-so-teens-will-listen",
+   "ch": "ch3",
+   "stance": "child",
+   "t": "حمّل المراهق مسؤولية إصلاح ما أفسده بدل الحرمان.",
+   "basis": "خبرة وقصص"
+  },
+  {
+   "book": "siegel-whole-brain-child",
+   "ch": "ch6",
+   "stance": "child",
+   "t": "الاعتذار بداية. ثم فعل يصلح بعد أن يرى أثر ما فعل.",
+   "basis": "رأي المؤلفين ومثال مقترح"
+  },
+  {
+   "book": "gottman-seven-principles-marriage",
+   "ch": "ch9",
+   "stance": "couple",
+   "t": "أي كلمة أو حركة توقف التصعيد إصلاح. ونجاحه يعتمد على الصداقة بينكما.",
+   "basis": "أبحاث المؤلف على الأزواج، والأرقام ادعاؤه"
+  },
+  {
+   "book": "johnson-hold-me-tight",
+   "ch": "ch8",
+   "stance": "couple",
+   "t": "الجرح القديم يحتاج اعتذارًا واضحًا، لا «آسف» سريعة.",
+   "basis": "العلاج المرتكز على الانفعال (EFT) وحالات"
+  },
+  {
+   "book": "hanson-mother-nurture",
+   "ch": "ch6",
+   "stance": "couple",
+   "t": "الإصلاح المستمر ضروري، وغالبًا ممكن إن حاول الطرفان.",
+   "basis": "خبرة المؤلفين"
+  },
+  {
+   "book": "neff-germer-msc-for-burnout",
+   "ch": "ch4",
+   "stance": "self",
+   "t": "الرحمة بالنفس تقلل العار لا الذنب، فيسهل الاعتذار.",
+   "basis": "برنامج المؤلفين وأبحاث الرحمة بالذات"
+  },
+  {
+   "book": "siegel-parenting-from-the-inside-out",
+   "ch": "ch7",
+   "stance": "self",
+   "t": "خجل الوالد يمنع الإصلاح. «ليس ذنبك لكنه مسؤوليتك» يفتح الباب.",
+   "basis": "نظرية المؤلفين وحالة علاجية"
+  },
+  {
+   "book": "webster-stratton-incredible-years",
+   "ch": "ch6",
+   "stance": "parent",
+   "t": "بعد العواقب أصلحوا العلاقة ولا تحتفظوا بالضغينة.",
+   "basis": "برنامج تدريب الوالدين للمؤلفة"
+  },
+  {
+   "book": "siegel-yes-brain-workbook",
+   "ch": "ch3",
+   "stance": "parent",
+   "t": "الإصلاح بعد الخلاف خطوة ضمن تقوية الأمان، مع وقت فردي.",
+   "basis": "تمارين المؤلفين"
+  },
+  {
+   "book": "brown-dare-to-lead",
+   "ch": "ch4",
+   "stance": "self",
+   "t": "اعتذار ثم محاولة جديدة، دون خزي. السياق للقيادة.",
+   "basis": "أبحاث المؤلفة على البالغين"
+  },
+  {
+   "book": "hendriksen-how-to-be-enough",
+   "ch": "ch10",
+   "stance": "self",
+   "t": "مسامحة الذات تأتي مع تحمل المسؤولية والإصلاح.",
+   "basis": "خبرة المؤلفة وأبحاث تنقلها"
+  }
+ ],
+ "summary": [
+  {
+   "k": "ما هو",
+   "t": "عودة بعد الانفجار: اعتراف واستماع واعتذار وفعل يصلح.",
+   "refs": [
+    [
+     "siegel-parenting-from-the-inside-out",
+     "ch8"
+    ],
+    [
+     "robertson-being-a-mom-with-adhd",
+     "ch6"
+    ]
+   ]
+  },
+  {
+   "k": "لماذا",
+   "t": "الخطأ سيقع. المهم ألا يبقى الخلاف معلقًا.",
+   "refs": [
+    [
+     "siegel-power-of-showing-up",
+     "ch3"
+    ],
+    [
+     "siegel-no-drama-discipline",
+     "conclusion"
+    ]
+   ]
+  },
+  {
+   "k": "الاعتذار",
+   "t": "الاعتذار الدفاعي («آسف لكنك...») لم يكن أفضل من الصمت في تجربة على مراهقين.",
+   "studies": [
+    "robichaud-2025"
+   ]
+  },
+  {
+   "k": "حدوده",
+   "t": "الإصلاح لا يلغي أثر الصراخ المتكرر. والدفء وحده لم يخففه.",
+   "studies": [
+    "wang-kenny-2013"
+   ]
+  },
+  {
+   "k": "الدليل",
+   "t": "لم نجد دراسة للإصلاح عند أطفال ADHD تحديدًا. الأدلة من أطفال آخرين."
+  }
+ ],
+ "agree": [
+  {
+   "t": "الوالد يهدأ أولًا ثم يعود.",
+   "refs": [
+    [
+     "siegel-parenting-from-the-inside-out",
+     "ch8"
+    ],
+    [
+     "robertson-being-a-mom-with-adhd",
+     "ch6"
+    ],
+    [
+     "bryson-way-of-play",
+     "ch4"
+    ]
+   ]
+  },
+  {
+   "t": "الإصلاح لا يعني التنازل عن الحد.",
+   "refs": [
+    [
+     "siegel-parenting-from-the-inside-out",
+     "ch8"
+    ],
+    [
+     "siegel-power-of-showing-up",
+     "ch3"
+    ]
+   ]
+  },
+  {
+   "t": "الإساءة أو القسوة الشديدة لا يكفي معها اعتذار، وتحتاج مساعدة.",
+   "refs": [
+    [
+     "siegel-power-of-showing-up",
+     "ch3"
+    ],
+    [
+     "siegel-parenting-from-the-inside-out",
+     "ch8"
+    ]
+   ]
+  }
+ ],
+ "differ": [
+  {
+   "t": "هل نطلب من الطفل أن يعتذر؟",
+   "refs": [
+    [
+     "siegel-no-drama-discipline",
+     "conclusion"
+    ],
+    [
+     "siegel-no-drama-discipline",
+     "ch5"
+    ],
+    [
+     "faber-mazlish-how-to-talk-so-kids-will-listen",
+     "ch3"
+    ],
+    [
+     "siegel-whole-brain-child",
+     "ch6"
+    ]
+   ],
+   "why": "No-Drama Discipline: لا تجبره على اعتذار غير صادق، وقد يعتذر الأهل معه. فابر ومازليش: الأهم فعل يصلح لا كلمة «آسف». Whole-Brain Child: الاعتذار بداية ثم إصلاح."
+  },
+  {
+   "t": "هل تشرح للطفل ما أثار غضبك؟",
+   "refs": [
+    [
+     "siegel-parenting-from-the-inside-out",
+     "ch8"
+    ],
+    [
+     "siegel-no-drama-discipline",
+     "conclusion"
+    ]
+   ],
+   "why": "سيجل: سمِّ ما أثاره من قضاياك وقل إن ذلك ليس منه. والخطر أن يتحول الشرح إلى تبرير. تجربة المراهقين تشير إلى أن الدفاع في الاعتذار يضعفه.",
+   "studies": [
+    "robichaud-2025"
+   ]
+  },
+  {
+   "t": "هل الإصلاح مهارة أم مناخ؟",
+   "refs": [
+    [
+     "gottman-seven-principles-marriage",
+     "ch9"
+    ],
+    [
+     "johnson-hold-me-tight",
+     "ch8"
+    ]
+   ],
+   "why": "غوتمان: نجاح المحاولة يعتمد على رصيد الود أكثر من صياغتها. جونسون: للجرح العميق خطوات محددة واعتذار كامل."
+  }
+ ],
+ "claims": [
+  {
+   "q": "«إن اعتذرتُ لابني سقطت هيبتي»",
+   "verdict": "لا دليل عليه",
+   "confidence": "low",
+   "t": "ميل الوالد للاعتذار ارتبط بتعلق أكثر أمانًا، في استبيان واحد. لم تُقس الهيبة.",
+   "studies": [
+    "ruckstaetter-2017"
+   ]
+  },
+  {
+   "q": "«أنا حنون، فلا يضره صراخي»",
+   "verdict": "لا",
+   "confidence": "mid",
+   "t": "الدفء لم يخفف ارتباط القسوة اللفظية بمشكلات المراهق.",
+   "studies": [
+    "wang-kenny-2013"
+   ]
+  },
+  {
+   "q": "«أي اعتذار يكفي»",
+   "verdict": "لا",
+   "confidence": "mid",
+   "t": "الدفاعي منه لم يختلف عن عدم الاعتذار، في مواقف متخيلة.",
+   "studies": [
+    "robichaud-2025"
+   ]
+  },
+  {
+   "q": "«تصالحنا بعيدًا عنه، فلا شأن له»",
+   "verdict": "أخبروه",
+   "confidence": "mid",
+   "t": "معرفة الطفل بأن خلاف الكبار انحل خففت أثره، ولو لم يشهد الحل.",
+   "studies": [
+    "cummings-1993",
+    "cummings-1991"
+   ]
+  }
+ ],
+ "howtoNote": "ابدأوا بخطوة واحدة. النسيان والعودة للغضب متوقعان، فأعيدوا المحاولة.",
+ "howto": [
+  {
+   "id": "after",
+   "title": "بعد أن صرختَ",
+   "steps": [
+    {
+     "t": "هدّئ جسدك أولًا: ماء أو مشي أو تنفس.",
+     "why": "لا يُصلح أحد وهو في ذروة الغضب.",
+     "level": "do",
+     "refs": [
+      [
+       "siegel-parenting-from-the-inside-out",
+       "ch8"
+      ],
+      [
+       "robertson-being-a-mom-with-adhd",
+       "ch6"
+      ]
+     ]
+    },
+    {
+     "t": "سمِّ فعلك: «صرختُ، وهذا أخافك».",
+     "why": "الاعتراف بالأثر جزء من الاعتذار.",
+     "level": "do",
+     "refs": [
+      [
+       "robertson-being-a-mom-with-adhd",
+       "ch6"
+      ]
+     ],
+     "studies": [
+      "robichaud-2025"
+     ]
+    },
+    {
+     "t": "اسمع رده دون دفاع، وكرر ما فهمت.",
+     "why": "يشعر أنه سُمع.",
+     "level": "do",
+     "refs": [
+      [
+       "siegel-parenting-from-the-inside-out",
+       "ch8"
+      ],
+      [
+       "robertson-being-a-mom-with-adhd",
+       "ch6"
+      ]
+     ]
+    },
+    {
+     "t": "لا تقل «آسف لكنك استفززتني».",
+     "why": "الدفاع يفرغ الاعتذار.",
+     "level": "dont",
+     "studies": [
+      "robichaud-2025"
+     ]
+    },
+    {
+     "t": "إن رفض، اتركه وعد لاحقًا.",
+     "why": "الإصلاح مسؤولية الوالد.",
+     "level": "do",
+     "refs": [
+      [
+       "siegel-parenting-from-the-inside-out",
+       "ch8"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "child",
+   "title": "حين يكسر الطفل شيئًا أو يؤذي",
+   "steps": [
+    {
+     "t": "انتظروا حتى يهدأ.",
+     "why": "التعلم لا يحدث أثناء النوبة.",
+     "level": "do",
+     "refs": [
+      [
+       "siegel-whole-brain-child",
+       "ch6"
+      ]
+     ]
+    },
+    {
+     "t": "اسألوا: «ماذا يمكن أن نفعل لنصلحه؟»",
+     "why": "يتعلم المسؤولية دون خزي.",
+     "level": "do",
+     "refs": [
+      [
+       "faber-mazlish-how-to-talk-so-kids-will-listen",
+       "ch3"
+      ],
+      [
+       "siegel-no-drama-discipline",
+       "ch5"
+      ]
+     ]
+    },
+    {
+     "t": "لا تنتزعوا «آسف» بالقوة.",
+     "why": "قد تصير كلمة للهروب.",
+     "level": "dont",
+     "refs": [
+      [
+       "faber-mazlish-how-to-talk-so-kids-will-listen",
+       "ch3"
+      ],
+      [
+       "siegel-no-drama-discipline",
+       "ch5"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "parents",
+   "title": "بين الوالدين",
+   "steps": [
+    {
+     "t": "اتفقا على كلمة توقف: «نرجع بعد قليل»، وارجعا فعلًا.",
+     "why": "الوقفة بلا عودة تُبقي الخلاف معلقًا.",
+     "level": "do",
+     "refs": [
+      [
+       "gottman-seven-principles-marriage",
+       "ch9"
+      ]
+     ]
+    },
+    {
+     "t": "إن شهد الطفل الخلاف، أخبروه أنه انحل، بلا تفاصيل.",
+     "why": "خفف ذلك أثر الخلاف في التجارب.",
+     "level": "do",
+     "studies": [
+      "cummings-1993"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "remote",
+   "title": "في المكالمات",
+   "steps": [
+    {
+     "t": "إن فاتك موعد، اعتذر وحدد الموعد التالي ثم التزم به.",
+     "why": "الثقة تُبنى بالوعد المنفَّذ.",
+     "level": "do",
+     "refs": [
+      [
+       "ashley-long-distance-dad",
+       "ch2"
+      ]
+     ]
+    },
+    {
+     "t": "إن انتهت المكالمة بغضب، أرسل رسالة قصيرة هادئة دون محاسبة.",
+     "why": "تُبقي الباب مفتوحًا. استنتاج لم يُختبر.",
+     "level": "caution",
+     "refs": [
+      [
+       "siegel-parenting-from-the-inside-out",
+       "ch8"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "redFlags": [
+  "ضرب أو تهديد أو خوف مستمر في البيت.",
+  "الطفل يقول إنه سيئ أو يتمنى ألا يكون موجودًا: طوارئ أو مختص حالًا.",
+  "الانفجارات تتكرر ولا ينفع معها الإصلاح."
+ ],
+ "redFlagsNote": "الاعتذار لا يكفي هنا. اطلبوا مختصًا.",
+ "choose": [
+  "من يحتاج إلى العودة أولًا: أنت أم هو؟",
+  "هل أنت هادئ بما يكفي الآن؟",
+  "ما الفعل الواحد الذي يصلح هذا الموقف؟"
+ ],
+ "gaps": [
+  "لم نجد دراسة تختبر الإصلاح عند أسر أطفال ADHD.",
+  "لا دراسة قرأناها عن الإصلاح عن بُعد بالمكالمات.",
+  "أغلب المصادر قُرئت ملخصاتها أو عبر أداة تلخيص."
+ ],
+ "tools": [
+  [
+   "siegel-parenting-from-the-inside-out",
+   1
+  ],
+  [
+   "robertson-being-a-mom-with-adhd",
+   8
+  ],
+  [
+   "siegel-power-of-showing-up",
+   3
+  ],
+  [
+   "siegel-whole-brain-child",
+   15
+  ],
+  [
+   "gottman-seven-principles-marriage",
+   10
+  ]
+ ],
+ "passing": [
+  "stone-difficult-conversations"
+ ],
+ "passingNote": "يذكر أن اتهام النية يصعّب إصلاح العلاقة بين البالغين.",
+ "related": [
+  "validation",
+  "co-regulation",
+  "shame",
+  "united-front"
+ ],
+ "evidence": [
+  {
+   "id": "robichaud-2025",
+   "use": "ما الذي يجعل اعتذار الوالد مفيدًا."
+  },
+  {
+   "id": "wang-kenny-2013",
+   "use": "حدود الدفء مع القسوة اللفظية."
+  },
+  {
+   "id": "cummings-1993",
+   "use": "إخبار الطفل بحل الخلاف."
+  },
+  {
+   "id": "cummings-1991",
+   "use": "أثر بقاء الخلاف."
+  },
+  {
+   "id": "kemp-2016",
+   "use": "الإصلاح المبكر وتنظيم الانفعال."
+  },
+  {
+   "id": "ruckstaetter-2017",
+   "use": "الاعتذار والتعلق."
+  }
+ ],
+ "otherSense": [
+  "othman-mumtali-bil-faragh"
+ ],
+ "otherSenseNote": "المقصود إصلاح علاقة الإنسان بنفسه في سياق الإدمان."
+}
