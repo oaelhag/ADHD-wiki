@@ -1,0 +1,714 @@
+{
+ "reviewed": "2026-12-23",
+ "scope": {
+  "covers": "ضعف الإحساس بمرور الوقت وتقدير المدة والتأخر، عند أطفال وبالغين مع ADHD، وما يساعد.",
+  "excludes": "لا يشخّص، ولا يعالج النوم أو التسويف بالتفصيل (لهما صفحات أخرى)، ولا يقرر دواءً."
+ },
+ "reviewer": {
+  "status": "pending"
+ },
+ "summary": [
+  {
+   "k": "ما هو",
+   "t": "صعوبة في الإحساس بمرور الوقت وتقدير كم يستغرق الشيء. يصير العالم «الآن» و«ليس الآن».",
+   "refs": [
+    [
+     "barkley-taking-charge-of-adult-adhd",
+     "ch6"
+    ],
+    [
+     "mccabe-how-to-adhd",
+     "ch6"
+    ],
+    [
+     "mate-scattered-minds",
+     "ch5"
+    ]
+   ]
+  },
+  {
+   "k": "هل هو حقيقي",
+   "t": "في المختبر: أطفال ADHD أقل دقة في المتوسط، بفرق متوسط الحجم. ليس كل طفل كذلك.",
+   "studies": [
+    "zheng-2022",
+    "marx-2022"
+   ]
+  },
+  {
+   "k": "ما يساعد",
+   "t": "اجعلوا الوقت مرئيًا في مكان المهمة: مؤقت يُرى، وساعة عقارب، وتقويم ظاهر.",
+   "refs": [
+    [
+     "barkley-12-principles",
+     "ch8"
+    ],
+    [
+     "brown-focus-adhd-productivity",
+     "ch9"
+    ]
+   ],
+   "studies": [
+    "wennberg-2018"
+   ]
+  },
+  {
+   "k": "مهارة تُمرَّن",
+   "t": "خمّنوا المدة، ثم قيسوها، وصححوا التخمين دون لوم.",
+   "refs": [
+    [
+     "mccabe-how-to-adhd",
+     "ch6"
+    ],
+    [
+     "dawson-guare-smart-but-scattered",
+     "ch18"
+    ]
+   ]
+  },
+  {
+   "k": "العلاقة",
+   "t": "التأخر قد يبدو قلة احترام. فرّقوا بين الشخص والمشكلة، ثم اتفقوا على حل.",
+   "refs": [
+    [
+     "pink-emery-dirty-laundry",
+     "ch2"
+    ],
+    [
+     "guare-dawson-smart-but-scattered-teens",
+     "ch17"
+    ]
+   ]
+  }
+ ],
+ "frames": [
+  {
+   "id": "perception",
+   "ar": "إحساس أضعف بالزمن",
+   "desc": "المشكلة في «رؤية» المستقبل والمدة، لا في المعرفة أو النية."
+  },
+  {
+   "id": "external",
+   "ar": "أخرجوا الوقت إلى الخارج",
+   "desc": "مؤقتات وساعات وتقاويم تحمل ما لا يحمله الإحساس الداخلي."
+  },
+  {
+   "id": "skill",
+   "ar": "مهارة تُتعلَّم",
+   "desc": "تخمين وقياس وتخطيط للخلف ومفكرة."
+  },
+  {
+   "id": "relation",
+   "ar": "افهموه قبل أن تتهموه",
+   "desc": "كيف نتكلم عن التأخر دون كسر العلاقة."
+  }
+ ],
+ "stancesTitle": "كيف تقارب الكتب مشكلة الوقت",
+ "stancesNote": "التصنيف اجتهاد معدّ الموقع. كثير من الكتب تجمع أكثر من مقاربة. «عمى الوقت» تعبير وصفي، وليس تشخيصًا مستقلًا.",
+ "stances": [
+  {
+   "book": "barkley-executive-functions",
+   "ch": "ch9",
+   "stance": "perception",
+   "t": "قِصَر نظر زمني يأتي من ضعف التصور الذهني للمستقبل.",
+   "basis": "نموذج المؤلف النظري"
+  },
+  {
+   "book": "barkley-taking-charge-of-adhd",
+   "ch": "ch2",
+   "stance": "perception",
+   "t": "الطفل يعيش في «الآن»، فيتأخر تعلمه من العواقب. ويقترح زيادة العواقب القريبة.",
+   "basis": "نظرية المؤلف، ويذكر أن العلماء يختلفون"
+  },
+  {
+   "book": "barkley-taking-charge-of-adult-adhd",
+   "ch": "ch6",
+   "stance": "perception",
+   "t": "يصف ADHD بأنه شكل من عمى الوقت، ومشكلة أداء لا معرفة.",
+   "basis": "تقارير ذاتية وخبرة سريرية"
+  },
+  {
+   "book": "mate-scattered-minds",
+   "ch": "ch5",
+   "stance": "perception",
+   "t": "«الآن» و«ليس الآن»، ويربطه بنمو التنظيم الذاتي. ربطه بالبيئة رأي محل خلاف.",
+   "basis": "خبرة المؤلف وتشبيهات"
+  },
+  {
+   "book": "webster-stratton-incredible-years",
+   "ch": "ch18",
+   "stance": "perception",
+   "t": "تقول إن أغلب من دون العاشرة لا يخططون لضعف إدراك مرور الوقت، فلا تتوقعوا كالكبار.",
+   "basis": "ادعاء بلا مرجع في الكتاب، وليس عن ADHD"
+  },
+  {
+   "book": "barkley-12-principles",
+   "ch": "ch8",
+   "stance": "external",
+   "t": "اجعلوا الزمن حقيقيًا: حد زمني لكل مهمة، ومؤقت يبقى أمام عينيه، وتقويم للمشاريع.",
+   "basis": "خبرة سريرية ونموذج المؤلف"
+  },
+  {
+   "book": "brown-focus-adhd-productivity",
+   "ch": "ch9",
+   "stance": "external",
+   "t": "مؤقت يُظهر الباقي، وساعة في كل غرفة، وهامش مضاعف، وأكثر من أداة.",
+   "basis": "اقتراحات عملية دون قصة أو دراسة مفصلة"
+  },
+  {
+   "book": "davis-how-to-keep-house-while-drowning",
+   "ch": "ch10",
+   "stance": "external",
+   "t": "مؤقت مرئي 5–15 دقيقة يتيح التوقف أو الاستمرار، بلا ضغط أخلاقي.",
+   "basis": "خبرة المؤلفة"
+  },
+  {
+   "book": "saline-what-your-adhd-child-wishes-you-knew",
+   "ch": "ch5",
+   "stance": "external",
+   "t": "مؤقت مرئي بعدّ تنازلي ضمن خطة يشارك فيها الطفل.",
+   "basis": "خبرة سريرية وقصص"
+  },
+  {
+   "book": "guillebeau-time-anxiety",
+   "ch": "ch3",
+   "stance": "external",
+   "t": "اجعل الوقت مرئيًا ومحسوسًا. ويربط عمى الوقت بقلق الوقت.",
+   "basis": "ادعاء المؤلف"
+  },
+  {
+   "book": "hamdani-self-care-for-adhd",
+   "ch": "ch5",
+   "stance": "external",
+   "t": "اعرف ما يسرق وقتك، واستعمل مؤقتًا مرئيًا أو ألبوم موسيقى.",
+   "basis": "خبرة المؤلفة"
+  },
+  {
+   "book": "guare-guare-dawson-smart-but-scattered-stalled",
+   "ch": "ch4",
+   "stance": "external",
+   "t": "إدراك الوقت لن يتغير كثيرًا، لكن الأدوات كثيرة.",
+   "basis": "خبرة المؤلفين مع الشباب"
+  },
+  {
+   "book": "mccabe-how-to-adhd",
+   "ch": "ch6",
+   "stance": "skill",
+   "t": "«حكمة الوقت»: اعرف كم تستغرق الأشياء معك أنت، وخطط للخلف، ولا تجعل الجدول سجنًا.",
+   "basis": "تجربة المؤلفة وأبحاث تنقلها"
+  },
+  {
+   "book": "dawson-guare-smart-but-scattered",
+   "ch": "ch18",
+   "stance": "skill",
+   "t": "إدارة الوقت مهارة تنفيذية: تحدثوا عن المدد، وقيسوا، ودعوا الطفل يجمع بياناته.",
+   "basis": "خبرة سريرية وقصص"
+  },
+  {
+   "book": "guare-dawson-smart-but-scattered-teens",
+   "ch": "ch17",
+   "stance": "skill",
+   "t": "المراهق الضعيف في الوقت يقلل المدة غالبًا. تعلّم متدرج مع هامش احتياطي.",
+   "basis": "خبرة المؤلفين، ونسبة «99%» ادعاء"
+  },
+  {
+   "book": "ramsay-once-i-get-started",
+   "ch": "ch8",
+   "stance": "skill",
+   "t": "المفكرة «آلة زمن» تجعل الوقت مرئيًا. للبالغين.",
+   "basis": "خبرة سريرية"
+  },
+  {
+   "book": "williams-procrastination-playbook",
+   "ch": "ch4",
+   "stance": "skill",
+   "t": "سمِّ نوع تسويفك؛ منه ما يأتي من تقدير خاطئ للوقت.",
+   "basis": "خبرة المؤلفة"
+  },
+  {
+   "book": "harper-30-day-executive-functioning-adults",
+   "ch": "ch10",
+   "stance": "skill",
+   "t": "تمارين يومية لإدارة الوقت للبالغين.",
+   "basis": "ينقل مصادر دون تفصيلها"
+  },
+  {
+   "book": "surman-bilkey-fast-minds",
+   "ch": "ch4",
+   "stance": "skill",
+   "t": "صحّح تقدير الوقت، واحذف ما لا يتسع، وفضّل فترات مرنة.",
+   "basis": "خبرة سريرية"
+  },
+  {
+   "book": "maskell-adhd-a-to-z",
+   "ch": "ch20",
+   "stance": "skill",
+   "t": "سجّل المدة الفعلية أيامًا، وأعطِ نفسك وقتًا أطول.",
+   "basis": "ملخص مصادر"
+  },
+  {
+   "book": "kelly-ramundo-you-mean-im-not-lazy-stupid-or-crazy",
+   "ch": "ch2",
+   "stance": "skill",
+   "t": "«طغيان الزمن»: قوائم أطول من المعقول ووقت مقدَّر أقل من اللازم.",
+   "basis": "خبرة المؤلفتين"
+  },
+  {
+   "book": "pink-emery-dirty-laundry",
+   "ch": "ch2",
+   "stance": "relation",
+   "t": "التأخر ليس قلة حب. القبول ثم هامش وتذكير لطيف، وشريك لا ينتظر الفشل.",
+   "basis": "قصة زوجين، حالة واحدة"
+  }
+ ],
+ "passing": [
+  "ahrens-smart-notes",
+  "bertin-mindful-parenting-adhd",
+  "brown-dare-to-lead",
+  "burdick-adhd-non-medication-treatments",
+  "cheshire-merseyside-adult-adhd-info-pack",
+  "greene-explosive-child",
+  "greene-lost-at-school",
+  "hallowell-ratey-adhd-2",
+  "holderness-adhd-is-awesome",
+  "lyons-defusing-explosive-adhd",
+  "palagyi-inattentive-adhd-workbook-adults",
+  "paul-order-from-chaos",
+  "puryear-your-life-can-be-better",
+  "shapiro-adhd-workbook-for-kids"
+ ],
+ "otherSense": [
+  "rodsky-fair-play",
+  "milliken-playdhd"
+ ],
+ "otherSenseNote": "«تقدير الوقت» هنا بمعنى احترام وقت كل طرف، و«فقدان الإحساس بالوقت» بمعنى الاستغراق الممتع في اللعب.",
+ "agree": [
+  {
+   "t": "التذكير الداخلي لا يكفي. ضعوا الوقت خارج الرأس وقرب المهمة.",
+   "refs": [
+    [
+     "barkley-12-principles",
+     "ch8"
+    ],
+    [
+     "mccabe-how-to-adhd",
+     "ch6"
+    ],
+    [
+     "guillebeau-time-anxiety",
+     "ch3"
+    ],
+    [
+     "ramsay-once-i-get-started",
+     "ch8"
+    ]
+   ]
+  },
+  {
+   "t": "التأخر ليس دليلًا على الإهمال أو قلة الحب.",
+   "refs": [
+    [
+     "pink-emery-dirty-laundry",
+     "ch2"
+    ],
+    [
+     "mccabe-how-to-adhd",
+     "ch6"
+    ],
+    [
+     "barkley-taking-charge-of-adhd",
+     "ch2"
+    ]
+   ]
+  },
+  {
+   "t": "أضيفوا هامشًا، لأن التقدير المبدئي غالبًا غير دقيق.",
+   "refs": [
+    [
+     "brown-focus-adhd-productivity",
+     "ch9"
+    ],
+    [
+     "guare-dawson-smart-but-scattered-teens",
+     "ch17"
+    ],
+    [
+     "pink-emery-dirty-laundry",
+     "ch2"
+    ]
+   ]
+  }
+ ],
+ "differ": [
+  {
+   "t": "يقلّل المدة أم يبالغ فيها؟",
+   "why": "باركلي يقول إن الزمن يبدو للطفل أبطأ. ومؤلفو «ذكي لكن مشتت» للمراهقين يقولون إنه يقلل تقدير المدة غالبًا. السؤالان مختلفان: إحساس المدة وهي تمر، وتخطيط مهمة قادمة (استنتاج).",
+   "refs": [
+    [
+     "barkley-12-principles",
+     "ch8"
+    ],
+    [
+     "guare-dawson-smart-but-scattered-teens",
+     "ch17"
+    ]
+   ],
+   "studies": [
+    "zheng-2022"
+   ]
+  },
+  {
+   "t": "هل تكفي المنبهات؟",
+   "why": "كتب كثيرة تجعل المؤقت والمنبه أداة أساسية. روكس في «الغسيل المتسخ» ترى المنبهات حلًا مؤقتًا، ومكابي تحذر من الإفراط في الجداول.",
+   "refs": [
+    [
+     "barkley-12-principles",
+     "ch8"
+    ],
+    [
+     "pink-emery-dirty-laundry",
+     "ch2"
+    ],
+    [
+     "mccabe-how-to-adhd",
+     "ch6"
+    ]
+   ]
+  },
+  {
+   "t": "هل يتحسن الإحساس نفسه؟",
+   "why": "دليل الشباب المتعثرين يرى أنه لن يتغير كثيرًا. وتجربة صغيرة على أطفال 9–15 وجدت تحسنًا متواضعًا مع التدريب والأدوات.",
+   "refs": [
+    [
+     "guare-guare-dawson-smart-but-scattered-stalled",
+     "ch4"
+    ]
+   ],
+   "studies": [
+    "wennberg-2018"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "q": "«عمى الوقت مجرد عذر»",
+   "verdict": "لا، لكنه لا يفسر كل تأخر",
+   "confidence": "mid",
+   "t": "الفروق ظاهرة في دراسات كثيرة. لكن التأخر له أسباب أخرى: قلق، نوم، تجنب، زحمة.",
+   "studies": [
+    "zheng-2022",
+    "marx-2022"
+   ]
+  },
+  {
+   "q": "«هو لا يشعر بالوقت أصلًا»",
+   "verdict": "مبالغة",
+   "confidence": "mid",
+   "t": "الفرق في المتوسط متوسط الحجم، وليس غيابًا تامًا.",
+   "studies": [
+    "zheng-2022"
+   ]
+  },
+  {
+   "q": "«سيكبر ويختفي»",
+   "verdict": "قد يقل، ولا يضمن",
+   "confidence": "low",
+   "t": "الفجوة أصغر عند الأكبر سنًا. وعند البالغين النتائج متباينة.",
+   "studies": [
+    "zheng-2022",
+    "mette-2023"
+   ]
+  },
+  {
+   "q": "«اشتروا مؤقتًا وتنتهي المشكلة»",
+   "verdict": "لا يثبت",
+   "confidence": "mid",
+   "t": "التجربة المتاحة جمعت أدوات وتعليمًا وتمارين أسابيع، لا مؤقتًا وحده.",
+   "studies": [
+    "wennberg-2018"
+   ]
+  }
+ ],
+ "howtoNote": "اختاروا أداة واحدة ومهمة واحدة، وجربوها أسبوعين.",
+ "howto": [
+  {
+   "id": "see",
+   "title": "اجعلوا الوقت مرئيًا",
+   "steps": [
+    {
+     "t": "ضعوا مؤقتًا يُظهر الوقت الباقي أمام عينيه أثناء المهمة.",
+     "why": "المؤقت المخفي لا يعين الإحساس.",
+     "level": "do",
+     "refs": [
+      [
+       "barkley-12-principles",
+       "ch8"
+      ]
+     ],
+     "studies": [
+      "wennberg-2018"
+     ]
+    },
+    {
+     "t": "علقوا تقويمًا كبيرًا وجدول اليوم في مكان يمر به.",
+     "why": "المستقبل يصير شيئًا يُرى.",
+     "level": "do",
+     "refs": [
+      [
+       "dawson-guare-smart-but-scattered",
+       "ch18"
+      ],
+      [
+       "barkley-12-principles",
+       "ch8"
+      ]
+     ]
+    },
+    {
+     "t": "نبهوا قبل الانتقال (مثل 10 ثم 5 دقائق).",
+     "why": "الانتقال المفاجئ يصعب على كثيرين.",
+     "level": "do",
+     "refs": [
+      [
+       "bertin-mindful-parenting-adhd",
+       "ch4"
+      ],
+      [
+       "webster-stratton-incredible-years",
+       "ch18"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "learn",
+   "title": "مرّنوا التقدير",
+   "steps": [
+    {
+     "t": "اسألوه: «كم دقيقة تتوقع؟» ثم قيسوا معًا، دون محاسبة على الخطأ.",
+     "why": "التخمين والقياس يعطيانه بياناته هو.",
+     "level": "do",
+     "refs": [
+      [
+       "mccabe-how-to-adhd",
+       "ch6"
+      ],
+      [
+       "dawson-guare-smart-but-scattered",
+       "ch18"
+      ]
+     ]
+    },
+    {
+     "t": "خططوا للخلف من الموعد، وأضيفوا التحضير والطريق وهامشًا.",
+     "why": "الخطوات المنسية هي ما يسبب التأخر.",
+     "level": "do",
+     "refs": [
+      [
+       "mccabe-how-to-adhd",
+       "ch6"
+      ],
+      [
+       "guare-dawson-smart-but-scattered-teens",
+       "ch17"
+      ]
+     ]
+    },
+    {
+     "t": "لا تضاعفوا كل وقت آليًا.",
+     "why": "قد يضيع إحساس الاستعجال. وقت عازل بعده نشاط قابل للاقتطاع قد يكون أنفع.",
+     "level": "disputed",
+     "refs": [
+      [
+       "mccabe-how-to-adhd",
+       "ch6"
+      ],
+      [
+       "brown-focus-adhd-productivity",
+       "ch9"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talk",
+   "title": "الكلام عن التأخر",
+   "steps": [
+    {
+     "t": "ناقشوا التأخر بعد أن تهدأ العجلة، لا أثناءها.",
+     "why": "وقت الضغط يزيد التوتر والتأخر.",
+     "level": "do",
+     "refs": [
+      [
+       "pink-emery-dirty-laundry",
+       "ch2"
+      ]
+     ]
+    },
+    {
+     "t": "لا تغرقوه بأوراق التذكير، حتى مزاحًا.",
+     "why": "قد يقرؤها إهانة.",
+     "level": "dont",
+     "refs": [
+      [
+       "guare-dawson-smart-but-scattered-teens",
+       "ch17"
+      ]
+     ]
+    },
+    {
+     "t": "لا تضعوا له مهلة خفية لتنتظروا فشله.",
+     "why": "يصير الوقت اختبارًا للحب.",
+     "level": "dont",
+     "refs": [
+      [
+       "pink-emery-dirty-laundry",
+       "ch2"
+      ]
+     ]
+    },
+    {
+     "t": "إن قدّمتم ساعة أجهزته، فلا تجعلوها خدعة سرية (استنتاج).",
+     "why": "الكتاب يقترحه ليتصرف كأنها الوقت الحقيقي، لا لخداعه.",
+     "level": "caution",
+     "refs": [
+      [
+       "guare-dawson-smart-but-scattered-teens",
+       "ch17"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adult",
+   "title": "للوالد أو البالغ الذي عنده الصعوبة نفسها",
+   "steps": [
+    {
+     "t": "قل الحقيقة: «الوقت هرب مني»، ثم أعطِ رقمًا أدق.",
+     "why": "الرقم المتفائل يكسر الثقة.",
+     "level": "do",
+     "refs": [
+      [
+       "pink-emery-dirty-laundry",
+       "ch2"
+      ]
+     ]
+    },
+    {
+     "t": "اكتب الالتزامات في مفكرة أو تقويم واحد فور قبولها.",
+     "why": "الذاكرة وحدها لا تحمل الموعد.",
+     "level": "do",
+     "refs": [
+      [
+       "ramsay-once-i-get-started",
+       "ch8"
+      ]
+     ]
+    },
+    {
+     "t": "فكر في برنامج منظم لمهارات الوقت والتنظيم مع مختص.",
+     "why": "دراسة على 88 بالغًا وجدت تحسنًا في أعراض الانتباه.",
+     "level": "do",
+     "studies": [
+      "solanto-2010"
+     ]
+    }
+   ]
+  }
+ ],
+ "redFlags": [
+  "ارتباك مفاجئ في الوقت أو المكان، أو فترات شرود لا يتذكرها: طبيب حالًا.",
+  "تأخر مزمن يصاحبه رفض مدرسة أو ذعر أو نوم مقلوب.",
+  "صعوبة تعطل الدراسة أو العمل رغم تجربة الأدوات أسابيع."
+ ],
+ "redFlagsNote": "هذه تحتاج مختصًا، لا مؤقتًا إضافيًا.",
+ "choose": [
+  "هل الصعوبة في معرفة كم مر من الوقت، أم في البدء رغم معرفة الوقت؟",
+  "هل يحدث التأخر في موقف واحد أم في كل شيء؟",
+  "هل جُرّبت أداة واحدة بثبات أسبوعين، أم أدوات كثيرة أيامًا؟"
+ ],
+ "gaps": [
+  "لم نقرأ دراسة تربط إدراك الوقت المخبري بالتأخر اليومي مباشرة.",
+  "لم نقرأ تجربة تختبر المؤقت المرئي وحده.",
+  "لم نقرأ دراسات على أطفال عرب.",
+  "تحليل مهارات التنظيم ودراسة البالغين قُرئ ملخصهما فقط.",
+  "الكتب العابرة صُنفت من ملخصاتها."
+ ],
+ "tools": [
+  [
+   "barkley-12-principles",
+   10
+  ],
+  [
+   "barkley-taking-charge-of-adhd",
+   3
+  ],
+  [
+   "mccabe-how-to-adhd",
+   8
+  ],
+  [
+   "pink-emery-dirty-laundry",
+   6
+  ],
+  [
+   "pink-emery-dirty-laundry",
+   7
+  ],
+  [
+   "brown-focus-adhd-productivity",
+   7
+  ],
+  [
+   "brown-focus-adhd-productivity",
+   8
+  ],
+  [
+   "barkley-taking-charge-of-adult-adhd",
+   7
+  ],
+  [
+   "ramsay-once-i-get-started",
+   9
+  ]
+ ],
+ "related": [
+  "externalize",
+  "time-anxiety",
+  "time-blocking",
+  "motivation-start",
+  "executive-functions"
+ ],
+ "evidence": [
+  {
+   "id": "zheng-2022",
+   "use": "حجم الفرق عند الأطفال والمراهقين."
+  },
+  {
+   "id": "marx-2022",
+   "use": "الفرق عبر أنواع المهام والأعمار."
+  },
+  {
+   "id": "mette-2023",
+   "use": "تباين النتائج عند البالغين."
+  },
+  {
+   "id": "wennberg-2018",
+   "use": "أثر أدوات الوقت والتدريب، أعمار 9–15."
+  },
+  {
+   "id": "bikic-2017",
+   "use": "تدريب مهارات التنظيم."
+  },
+  {
+   "id": "solanto-2010",
+   "use": "تدريب المهارات للبالغين."
+  },
+  {
+   "id": "jackson-mackillop-2016",
+   "use": "تفضيل المكافأة القريبة، وهو قريب من «قصر النظر» وليس هو."
+  }
+ ]
+}

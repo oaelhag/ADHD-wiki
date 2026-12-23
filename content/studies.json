@@ -4177,6 +4177,124 @@
    "scopeNote": "أطفال تابعتهم الدراسة ثلاث سنوات.",
    "readScope": "قُرئ البيان الصحفي لـ APA لا الدراسة.",
    "checked": "2026-12-22"
+  },
+  {
+   "id": "zheng-2022",
+   "type": "تحليل تلوي",
+   "level": "L2",
+   "short": "Zheng وزملاؤه 2022",
+   "cite": "Zheng Q, Wang X, Chiu KY, Shum KKM. Time Perception Deficits in Children and Adolescents with ADHD: A Meta-analysis. Journal of Attention Disorders. 2022;26(2):267-281.",
+   "doi": "10.1177/1087054720978557",
+   "url": "https://hub.hku.hk/bitstream/10722/309307/1/content.pdf?accept=1",
+   "design": "تحليل تلوي لدراسات تقارن إدراك الوقت عند أطفال ومراهقين مع ADHD وبدونه.",
+   "n": "27 دراسة: 1620 مع ADHD و1249 دونه، أعمار 6–19.",
+   "finding": "من لديهم ADHD أقل دقة (g=0.46) وأكثر تذبذبًا (g=0.66) في المتوسط، ويميلون للمبالغة في تقدير المدة. الفجوة أصغر عند الأكبر سنًا.",
+   "limits": [
+    "أغلب المشاركين ذكور في مجموعة ADHD.",
+    "لم يُحلَّل حسب نوع ADHD ولا أثر الدواء.",
+    "مهام مخبرية لا تقيس التأخر اليومي مباشرة."
+   ],
+   "scopeNote": "يدعم وجود فرق متوسط الحجم بين المجموعات، لا حكمًا على طفل بعينه.",
+   "readScope": "نسخة المؤلفين كاملة.",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "marx-2022",
+   "type": "تحليل تلوي",
+   "level": "L2",
+   "short": "Marx وزملاؤه 2022",
+   "cite": "Marx I, Cortese S, Koelch MG, Hacker T. Meta-analysis: Altered Perceptual Timing Abilities in Attention-Deficit/Hyperactivity Disorder. Journal of the American Academy of Child and Adolescent Psychiatry. 2022.",
+   "doi": "10.1016/j.jaac.2021.12.004",
+   "url": "https://eprints.soton.ac.uk/456003",
+   "design": "تحليل تلوي لمهام تمييز المدة وتقديرها وإنتاجها وإعادة إنتاجها.",
+   "n": "55 دراسة، أطفال ومراهقون وبالغون.",
+   "finding": "فروق في أغلب المهام مع ADHD. دقة إعادة الإنتاج لم تختلف اختلافًا دالًا.",
+   "limits": [
+    "المدد من أجزاء الثانية إلى ثوانٍ قليلة، لا ساعات يوم.",
+    "قليل من الدراسات ذكر عِرق المشاركين.",
+    "قُرئت نسخة مقبولة ناقصة بعض الأرقام."
+   ],
+   "scopeNote": "يدعم فرقًا في التوقيت القصير عبر الأعمار.",
+   "readScope": "النسخة المقبولة من المستودع، وبعض القيم غير ظاهرة فيها.",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "mette-2023",
+   "type": "مراجعة سردية",
+   "level": "L4",
+   "short": "Mette 2023",
+   "cite": "Mette C. Time Perception in Adult ADHD: Findings from a Decade—A Review. International Journal of Environmental Research and Public Health. 2023;20(4):3098.",
+   "doi": "10.3390/ijerph20043098",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9962130/",
+   "design": "مراجعة سردية لدراسات البالغين في عشر سنوات.",
+   "n": "9 دراسات من 535 نصًّا فُحص.",
+   "finding": "بعض الدراسات وجدت ضعفًا في تقدير الوقت أو إعادة إنتاجه، وبعضها لم يجد فرقًا.",
+   "limits": [
+    "دراسات قليلة وعينات صغيرة وطرق مختلفة.",
+    "لا أداة موحدة معتمدة لقياس إدراك الوقت.",
+    "مراجعة سردية لا تجمع الأرقام."
+   ],
+   "scopeNote": "البالغون فقط. الصورة عندهم أقل استقرارًا.",
+   "readScope": "أول ثلثي النص على PMC.",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "wennberg-2018",
+   "type": "تجربة عشوائية",
+   "level": "L3",
+   "short": "Wennberg وزملاؤه 2018",
+   "cite": "Wennberg B, Janeslätt G, Kjellberg A, Gustafsson PA. Effectiveness of time-related interventions in children with ADHD aged 9–15 years: a randomized controlled study. European Child & Adolescent Psychiatry. 2018;27(3):329-342.",
+   "doi": "10.1007/s00787-017-1052-5",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5852175",
+   "design": "تجربة عشوائية في السويد: تعليم للأهل للمجموعتين، وزادت مجموعة التدخل أدوات وقت وتنظيم بيئة وتمارين حوالي 12 أسبوعًا.",
+   "n": "46 طفلًا، حُلّل 38، أعمار 9–15، كلهم على علاج دوائي ثابت.",
+   "finding": "تحسنت قدرة معالجة الوقت (d=0.38) وإدارة الوقت بتقدير الأهل (d=1.0). تقدير الطفل لنفسه لم يتحسن تحسنًا دالًا.",
+   "limits": [
+    "عينة صغيرة، وتحليل من أكملوا فقط.",
+    "الأهل شاركوا وقيّموا دون تعمية.",
+    "لا يعزل أثر كل أداة."
+   ],
+   "scopeNote": "أطفال على دواء ولديهم صعوبة وقت يومية. لا تُعمَّم على من لا يتناوله.",
+   "readScope": "أغلب النص على PMC (أول 100 ألف حرف).",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "bikic-2017",
+   "type": "تحليل تلوي",
+   "level": "L2",
+   "short": "Bikic وزملاؤها 2017",
+   "cite": "Bikic A, Reichow B, McCauley SA, Ibrahim K, Sukhodolsky DG. Meta-analysis of organizational skills interventions for children and adolescents with ADHD. Clinical Psychology Review. 2017;52:108-123.",
+   "doi": "10.1016/j.cpr.2016.12.004",
+   "url": "https://www.pubmed.gov/28088557/",
+   "design": "تحليل تلوي لتجارب عشوائية في تدريب مهارات التنظيم، ومنها إدارة الوقت.",
+   "n": "12 دراسة، 1054 طفلًا.",
+   "finding": "تحسن التنظيم بتقدير الأهل (g=0.83) والمعلمين (g=0.54).",
+   "limits": [
+    "يقيس مهارات التنظيم عمومًا لا إدراك الوقت وحده.",
+    "تقدير الأهل قد يتأثر بمعرفتهم بالعلاج."
+   ],
+   "scopeNote": "أطفال ومراهقون مع ADHD في برامج منظمة.",
+   "readScope": "الملخص فقط.",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "solanto-2010",
+   "type": "تجربة عشوائية",
+   "level": "L3",
+   "short": "Solanto وزملاؤها 2010",
+   "cite": "Solanto MV, et al. Efficacy of meta-cognitive therapy for adult ADHD. American Journal of Psychiatry. 2010;167(8):958-968.",
+   "doi": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20231319/",
+   "design": "تجربة عشوائية: علاج جماعي لمهارات الوقت والتنظيم والتخطيط مقابل علاج داعم، 12 أسبوعًا.",
+   "n": "88 بالغًا.",
+   "finding": "تحسن أعراض قلة الانتباه أكثر مع تدريب المهارات (نسبة أرجحية الاستجابة 5.41).",
+   "limits": [
+    "المقيس أعراض ADHD لا إدراك الوقت.",
+    "المقروء الملخص فقط."
+   ],
+   "scopeNote": "بالغون راجعوا عيادة.",
+   "readScope": "الملخص فقط.",
+   "checked": "2026-12-23"
   }
  ]
 }
