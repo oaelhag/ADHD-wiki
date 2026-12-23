@@ -4409,6 +4409,82 @@
    "scopeNote": "والدون بالغون.",
    "readScope": "الملخص فقط.",
    "checked": "2026-12-23"
+  },
+  {
+   "id": "mueller-2012",
+   "type": "مراجعة",
+   "level": "L4",
+   "short": "Mueller وزملاؤها 2012",
+   "cite": "Mueller AK, Fuermaier ABM, Koerts J, Tucha L. Stigma in attention deficit hyperactivity disorder. ADHD Atten Def Hyp Disord. 2012;4(3):101-114.",
+   "doi": "10.1007/s12402-012-0085-3",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3430836",
+   "design": "مراجعة سردية لأبحاث الوصمة عند الأطفال والبالغين والأسر والمعلمين.",
+   "n": "دراسات متعددة.",
+   "finding": "الأقران يحكمون سلبًا على من تظهر عليه أعراض ADHD. ووصمة الأسرة ارتبطت بالضيق. وبعض أشكال الإفصاح لم تزد الرفض.",
+   "limits": [
+    "مراجعة سردية، وأغلب دراساتها ارتباطية أو بمواقف متخيلة.",
+    "أقدم من عشر سنوات."
+   ],
+   "scopeNote": "عينات غربية في الغالب.",
+   "readScope": "الصفحة عبر أداة جلب تلخّصها.",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "lebowitz-2016",
+   "type": "مراجعة",
+   "level": "L4",
+   "short": "Lebowitz 2016",
+   "cite": "Lebowitz MS. Stigmatization of ADHD: a developmental review. J Atten Disord. 2016;20(3):199-205.",
+   "doi": "",
+   "url": "https://pesquisa.bvsalud.org/brasil/resource/pt/mdl-23407279",
+   "design": "مراجعة للدراسات بحسب عمر الواصم والموصوم.",
+   "n": "دراسات متعددة.",
+   "finding": "من تظهر عليه أعراض ADHD، في كل الأعمار، يتلقى وصمة كبيرة.",
+   "limits": [
+    "مراجعة قصيرة.",
+    "المقروء الملخص فقط."
+   ],
+   "scopeNote": "كل الأعمار.",
+   "readScope": "الملخص فقط.",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "ausraite-2022",
+   "type": "مراجعة منهجية",
+   "level": "L2",
+   "short": "Aušraitė وŽardeckaitė-Matulaitienė 2022",
+   "cite": "Aušraitė M, Žardeckaitė-Matulaitienė K. The relationship between psychosocial factors and affiliate stigma in parents of children with ADHD: systematic literature review. Psichologija. 2022;67:34-46.",
+   "doi": "10.15388/Psichol.2022.57",
+   "url": "https://www.redalyc.org/journal/6929/692974064002/692974064002.pdf",
+   "design": "مراجعة منهجية لدراسات كمية 2008–2022.",
+   "n": "7 دراسات.",
+   "finding": "وصمة الوالدين بالتبعية ارتبطت باكتئاب وقلق أعلى، وبسلبية أكثر تجاه الطفل.",
+   "limits": [
+    "سبع دراسات فقط.",
+    "ارتباطية، والمقروء الملخص."
+   ],
+   "scopeNote": "والدو أطفال ADHD.",
+   "readScope": "الملخص فقط.",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "khan-riyadh-2025",
+   "type": "مسح",
+   "level": "L3",
+   "short": "Khan وزملاؤه 2025 (الرياض)",
+   "cite": "Khan S, Al Qahtani AY, Aburas AK, et al. Evaluation of general public awareness, knowledge, and attitude towards ADHD in the Riyadh region of Saudi Arabia. Cureus. 2025;17(9):e91607.",
+   "doi": "10.7759/cureus.91607",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12495999/",
+   "design": "استبيان إلكتروني.",
+   "n": "573 بالغًا.",
+   "finding": "المعرفة ضعيفة عند نحو النصف. والاتجاهات محايدة في الغالب، مع تردد في الدمج المدرسي.",
+   "limits": [
+    "منطقة واحدة، وعينة إلكترونية.",
+    "يقيس الاتجاهات لا تجربة الأسر."
+   ],
+   "scopeNote": "بالغون في الرياض.",
+   "readScope": "الصفحة عبر أداة جلب تلخّصها.",
+   "checked": "2026-12-23"
   }
  ]
 }

@@ -1,0 +1,531 @@
+{
+ "reviewed": "2026-12-23",
+ "scope": {
+  "covers": "الوصمة حول ADHD: كلام الناس، وما يصدقه الطفل عن نفسه، وما يلحق الأسرة، ومتى نخبر المدرسة.",
+  "excludes": "لا يقدّم رأيًا قانونيًا في التمييز أو الإفصاح. ولا يناقش قرار الدواء."
+ },
+ "reviewer": {
+  "status": "pending"
+ },
+ "frames": [
+  {
+   "id": "knowledge",
+   "ar": "المعرفة تصحح",
+   "desc": "فهم ADHD والرد على الأفكار الخاطئة."
+  },
+  {
+   "id": "words",
+   "ar": "الكلام الواصم",
+   "desc": "الألقاب قد تصنع ما تصف."
+  },
+  {
+   "id": "school",
+   "ar": "الإفصاح والمدرسة",
+   "desc": "متى نخبر، ولمن، ومقابل أي دعم."
+  },
+  {
+   "id": "family",
+   "ar": "وصمة الأسرة",
+   "desc": "ما يلحق الأهل، وكثير منها من أبحاث السجن."
+  }
+ ],
+ "stancesTitle": "كيف تتناول الكتب الوصمة",
+ "stancesNote": "التصنيف اجتهاد معدّ الموقع. وكتب غياب الوالد موضوعها السجن، فنقلها لغيره بالتشابه فقط.",
+ "stances": [
+  {
+   "book": "faraone-wfadhd-consensus-2021",
+   "ch": "ch13",
+   "stance": "knowledge",
+   "t": "الوصم شائع عند الأسرة والأقران والمعلمين والأطباء والمصابين. وما نعرفه عنه قليل.",
+   "basis": "بيان إجماع دولي"
+  },
+  {
+   "book": "holderness-adhd-is-awesome",
+   "ch": "ch7",
+   "stance": "knowledge",
+   "t": "التشخيص وصف لا نقد. وأعراض ADHD ليست اختيارًا.",
+   "basis": "خبرة المؤلفين ومقابلات"
+  },
+  {
+   "book": "lyons-defusing-explosive-adhd",
+   "ch": "ch6",
+   "stance": "knowledge",
+   "t": "تعلّم عن الاضطراب، وتدرّب، وشارك المدرسة.",
+   "basis": "خبرة المؤلفة السريرية"
+  },
+  {
+   "book": "mccabe-how-to-adhd",
+   "ch": "ch11",
+   "stance": "words",
+   "t": "الطفل يحمل ألقابًا أصلًا («كسول»، «فوضوي»). والاسم الصحيح قد يفتح الفهم.",
+   "basis": "رأي المؤلفة وتجربتها، وقصص"
+  },
+  {
+   "book": "rosenberg-teaching-children-compassionately",
+   "ch": "ch7",
+   "stance": "words",
+   "t": "الوصم («كسول»، «غبي») عنف، ويصنع ما يصف.",
+   "basis": "منهج المؤلف (التواصل اللاعنيف)"
+  },
+  {
+   "book": "nelsen-positive-discipline-a-to-z",
+   "ch": "ch2",
+   "stance": "words",
+   "t": "احذر الوصم والنبوءة التي تحقق نفسها. الأطفال مختلفون.",
+   "basis": "منهج المؤلفة"
+  },
+  {
+   "book": "greene-lost-at-school",
+   "ch": "ch7",
+   "stance": "words",
+   "t": "إن نال كل طفل حلّ المشكلات معًا، لم يصر وصمة على «السيئ».",
+   "basis": "خبرة المؤلف في المدارس"
+  },
+  {
+   "book": "burdick-adhd-non-medication-treatments",
+   "ch": "ch22",
+   "stance": "school",
+   "t": "التسهيل ليس غشًا. يشبه نظارة لمن لا يرى السبورة.",
+   "basis": "خبرة المؤلفة وتشبيه"
+  },
+  {
+   "book": "mccabe-how-to-adhd",
+   "ch": "ch2",
+   "stance": "school",
+   "t": "كثيرون لا يفصحون خوفًا من التمييز.",
+   "basis": "تجربة المؤلفة ومصادر تنقلها"
+  },
+  {
+   "book": "webster-stratton-incredible-years",
+   "ch": "ch15",
+   "stance": "school",
+   "t": "أطلع المعلم على ما ينجح، ولا تخف من الوصم.",
+   "basis": "خبرة المؤلفة"
+  },
+  {
+   "book": "johnston-sullivan-parental-incarceration",
+   "ch": "ch4",
+   "stance": "family",
+   "t": "خوف الكبار من الوصمة ينتقل للطفل. بعض المعلمين حكم مسبقًا، وبعضهم أنقذ.",
+   "basis": "مقابلات وشهادات، عن سجن الوالدين"
+  },
+  {
+   "book": "arditti-parental-incarceration-and-the-family",
+   "ch": "ch2",
+   "stance": "family",
+   "t": "الوصمة تعزل الأسرة. ولا دراسات تقيس كيف تضعف الأبوة.",
+   "basis": "مراجعة بحثية عن سجن الوالدين"
+  },
+  {
+   "book": "braaten-bright-kids-who-couldnt-care-less",
+   "ch": "ch9",
+   "stance": "school",
+   "t": "حالة: أهل لم يشاركوا المدرسة النتائج خوف الوصمة، فتأخر التحسن.",
+   "basis": "حالة سريرية واحدة"
+  },
+  {
+   "book": "maskell-adhd-a-to-z",
+   "ch": "ch13",
+   "stance": "knowledge",
+   "t": "تشبيه بالمرض الجسدي كالذراع المكسورة، لتخفيف الوصمة.",
+   "basis": "رأي المؤلفة"
+  },
+  {
+   "book": "palagyi-inattentive-adhd-workbook-adults",
+   "ch": "ch1",
+   "stance": "knowledge",
+   "t": "سوء الفهم والوصمة يزيدان العار.",
+   "basis": "خبرة المؤلفة"
+  },
+  {
+   "book": "ramsay-once-i-get-started",
+   "ch": "ch2",
+   "stance": "knowledge",
+   "t": "بعد التشخيص توقع شكوك الآخرين، واحذر العلاجات غير المدعومة.",
+   "basis": "خبرة المؤلف السريرية"
+  },
+  {
+   "book": "webster-stratton-herbert-troubled-families",
+   "ch": "ch6",
+   "stance": "family",
+   "t": "استمر وصم الأهل والجيران رغم تحسن الأسرة.",
+   "basis": "مقابلات مع أسر"
+  }
+ ],
+ "summary": [
+  {
+   "k": "ما هي",
+   "t": "حكم مسبق من الناس، وقد يصدقه الشخص عن نفسه، ويمتد إلى أهله.",
+   "studies": [
+    "mueller-2012"
+   ]
+  },
+  {
+   "k": "هل هي موجودة",
+   "t": "نعم. من تظهر عليه أعراض ADHD يتلقى وصمة، في كل الأعمار.",
+   "studies": [
+    "lebowitz-2016"
+   ],
+   "refs": [
+    [
+     "faraone-wfadhd-consensus-2021",
+     "ch13"
+    ]
+   ]
+  },
+  {
+   "k": "أثرها",
+   "t": "الوصمة الذاتية ارتبطت بتقدير ذات أقل عند اليافع، ووصمة الأهل بضيق أكبر.",
+   "studies": [
+    "jelinkova-2024",
+    "ausraite-2022"
+   ]
+  },
+  {
+   "k": "ما يساعد",
+   "t": "فهم ADHD، وترك الألقاب، ووصف الفعل، وإخبار من يستطيع المساعدة.",
+   "refs": [
+    [
+     "lyons-defusing-explosive-adhd",
+     "ch6"
+    ],
+    [
+     "mccabe-how-to-adhd",
+     "ch11"
+    ]
+   ]
+  },
+  {
+   "k": "حدود",
+   "t": "لم نقرأ تدخلًا مجرّبًا يقلل وصمة ADHD. والدراسات العربية التي قرأناها تقيس اتجاهات الناس فقط.",
+   "studies": [
+    "khan-riyadh-2025"
+   ]
+  }
+ ],
+ "agree": [
+  {
+   "t": "الألقاب تضر. صفوا الفعل والحاجة.",
+   "refs": [
+    [
+     "rosenberg-teaching-children-compassionately",
+     "ch7"
+    ],
+    [
+     "nelsen-positive-discipline-a-to-z",
+     "ch2"
+    ],
+    [
+     "mccabe-how-to-adhd",
+     "ch11"
+    ]
+   ]
+  },
+  {
+   "t": "ما يعرفه الكبار وما يخافونه يصل إلى الطفل.",
+   "refs": [
+    [
+     "johnston-sullivan-parental-incarceration",
+     "ch4"
+    ],
+    [
+     "lyons-defusing-explosive-adhd",
+     "ch6"
+    ]
+   ]
+  },
+  {
+   "t": "المدرسة قد تضر وقد تنقذ، بحسب فهم المعلم.",
+   "refs": [
+    [
+     "johnston-sullivan-parental-incarceration",
+     "ch4"
+    ],
+    [
+     "burdick-adhd-non-medication-treatments",
+     "ch22"
+    ],
+    [
+     "webster-stratton-incredible-years",
+     "ch15"
+    ]
+   ]
+  }
+ ],
+ "differ": [
+  {
+   "t": "هل التشخيص باسمه يصم أم يحمي؟",
+   "refs": [
+    [
+     "mccabe-how-to-adhd",
+     "ch11"
+    ],
+    [
+     "holderness-adhd-is-awesome",
+     "ch7"
+    ],
+    [
+     "nelsen-positive-discipline-a-to-z",
+     "ch2"
+    ],
+    [
+     "rosenberg-teaching-children-compassionately",
+     "ch7"
+    ]
+   ],
+   "why": "McCabe وHolderness: الاسم الصحيح أرحم من «كسول». Nelsen وRosenberg يحذران من التصنيف الذي يصير هوية."
+  },
+  {
+   "t": "هل نخبر المدرسة؟",
+   "refs": [
+    [
+     "burdick-adhd-non-medication-treatments",
+     "ch22"
+    ],
+    [
+     "webster-stratton-incredible-years",
+     "ch15"
+    ],
+    [
+     "mccabe-how-to-adhd",
+     "ch2"
+    ]
+   ],
+   "why": "Burdick وWebster-Stratton يشجعان على المشاركة لنيل الدعم. McCabe (للبالغين) تذكر خوف التمييز. القرار بحسب البيئة.",
+   "studies": [
+    "mueller-2012"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "q": "«إن لم نسمّه لم يوصم»",
+   "verdict": "لا يثبت",
+   "confidence": "low",
+   "t": "الأعراض نفسها تجلب الحكم، لا الاسم وحده. وتسمية الطفل بالمشاغب أضرت بتقييم أقرانه له.",
+   "studies": [
+    "mueller-2012",
+    "lebowitz-2016"
+   ]
+  },
+  {
+   "q": "«كل طفل لديه ADHD يشعر بالعار»",
+   "verdict": "لا",
+   "confidence": "mid",
+   "t": "في دراسة صغيرة كانت الوصمة الذاتية منخفضة في المتوسط، وتفاوتت.",
+   "studies": [
+    "jelinkova-2024"
+   ]
+  },
+  {
+   "q": "«نظرة الناس لا تؤثر على تربيتنا»",
+   "verdict": "قد تؤثر",
+   "confidence": "mid",
+   "t": "وصمة الأهل ارتبطت بسلبية أكثر تجاه الطفل. والاتجاه غير محسوم.",
+   "studies": [
+    "ausraite-2022"
+   ]
+  }
+ ],
+ "howtoNote": "خطوة واحدة تكفي للبداية.",
+ "howto": [
+  {
+   "id": "home",
+   "title": "في البيت",
+   "steps": [
+    {
+     "t": "اشرحوا له بكلمات بسيطة: «دماغك يعمل بطريقة تحتاج أدوات».",
+     "why": "الفهم يزاحم «أنا كسول».",
+     "level": "do",
+     "refs": [
+      [
+       "holderness-adhd-is-awesome",
+       "ch7"
+      ],
+      [
+       "mccabe-how-to-adhd",
+       "ch11"
+      ]
+     ]
+    },
+    {
+     "t": "لا تستعملوا لقبًا، ولو مزاحًا.",
+     "why": "اللقب قد يصير هوية.",
+     "level": "dont",
+     "refs": [
+      [
+       "rosenberg-teaching-children-compassionately",
+       "ch7"
+      ],
+      [
+       "nelsen-positive-discipline-a-to-z",
+       "ch2"
+      ]
+     ]
+    },
+    {
+     "t": "اسألوه: «هل قال لك أحد شيئًا ضايقك؟» واسمعوا قبل الرد.",
+     "why": "ما لا يُقال يبقى وحده معه. استنتاج من نصيحة الانفتاح.",
+     "level": "caution",
+     "refs": [
+      [
+       "johnston-sullivan-parental-incarceration",
+       "ch4"
+      ]
+     ]
+    },
+    {
+     "t": "جهّزوا معه جملة قصيرة يرد بها، ولا تلزموه بها.",
+     "why": "يمنحه خيارًا. استنتاج لم يُختبر.",
+     "level": "caution",
+     "refs": [
+      [
+       "lyons-defusing-explosive-adhd",
+       "ch6"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "others",
+   "title": "مع الناس والمدرسة",
+   "steps": [
+    {
+     "t": "أخبروا من يستطيع المساعدة، بقدر ما يحتاج ليساعد.",
+     "why": "الإفصاح المحدود بمن يرى الأثر لم يضر في بعض الدراسات.",
+     "level": "do",
+     "refs": [
+      [
+       "burdick-adhd-non-medication-treatments",
+       "ch22"
+      ],
+      [
+       "webster-stratton-incredible-years",
+       "ch15"
+      ]
+     ],
+     "studies": [
+      "mueller-2012"
+     ]
+    },
+    {
+     "t": "اذكروا ما ينجح معه، لا التشخيص وحده.",
+     "why": "يتحول الكلام من حكم إلى خطة.",
+     "level": "do",
+     "refs": [
+      [
+       "webster-stratton-incredible-years",
+       "ch15"
+      ]
+     ]
+    },
+    {
+     "t": "شاوروه قبل إخبار أقاربه أو أصدقائه.",
+     "why": "خبره يخصه. استنتاج.",
+     "level": "caution",
+     "refs": [
+      [
+       "mccabe-how-to-adhd",
+       "ch2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "self",
+   "title": "لكم أنتم",
+   "steps": [
+    {
+     "t": "لا تأخذوا كل تعليق حكمًا على تربيتكم.",
+     "why": "لوم الأهل جزء معروف من الوصمة.",
+     "level": "do",
+     "studies": [
+      "mueller-2012"
+     ]
+    },
+    {
+     "t": "ابحثوا عن شخص أو مجموعة تفهم.",
+     "why": "العزلة تكبر الوصمة.",
+     "level": "do",
+     "refs": [
+      [
+       "lyons-defusing-explosive-adhd",
+       "ch6"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "redFlags": [
+  "يرفض المدرسة أو ينسحب لأن أحدًا يعيّره.",
+  "تنمر أو عنف: تدخلوا مع المدرسة حالًا.",
+  "يقول إنه سيئ أو يتمنى ألا يكون موجودًا: طوارئ أو مختص."
+ ],
+ "redFlagsNote": "هنا لا يكفي الحديث في البيت.",
+ "choose": [
+  "من يحتاج أن يعرف؟ ولماذا؟",
+  "ما الكلمة التي يسمعها طفلكم عن نفسه أكثر؟",
+  "هل الخوف من كلام الناس يمنع طلب مساعدة؟"
+ ],
+ "gaps": [
+  "لم نقرأ تدخلًا مجرّبًا يقلل وصمة ADHD عند الأطفال أو أسرهم.",
+  "لم نقرأ دراسة عربية عن تجربة الأسر مع الوصمة.",
+  "لا مصدر قرأناه عن توقيت إخبار الطفل بتشخيصه."
+ ],
+ "tools": [
+  [
+   "rosenberg-teaching-children-compassionately",
+   13
+  ]
+ ],
+ "passing": [
+  "boss-loss-trauma-resilience",
+  "faber-mazlish-how-to-talk-so-kids-will-listen",
+  "guare-guare-dawson-smart-but-scattered-stalled",
+  "hiscock-sciberras-sleep-and-adhd",
+  "mate-scattered-minds",
+  "nagoski-burnout",
+  "orlov-adhd-effect-on-marriage",
+  "pink-emery-dirty-laundry",
+  "rosenberg-nonviolent-communication",
+  "safren-mastering-adult-adhd",
+  "sayers-coming-back-together"
+ ],
+ "passingNote": "جملة أو إشارة عن الوصمة دون موقف مستقل، وبعضها في سياق البالغين.",
+ "related": [
+  "shame",
+  "peer-relations",
+  "school-collaboration",
+  "role-labels"
+ ],
+ "evidence": [
+  {
+   "id": "mueller-2012",
+   "use": "صورة عامة وأثر الإفصاح."
+  },
+  {
+   "id": "lebowitz-2016",
+   "use": "انتشار الوصمة عبر الأعمار."
+  },
+  {
+   "id": "ausraite-2022",
+   "use": "وصمة الوالدين."
+  },
+  {
+   "id": "jelinkova-2024",
+   "use": "الوصمة الذاتية وتقدير الذات."
+  },
+  {
+   "id": "khan-riyadh-2025",
+   "use": "اتجاهات عامة في منطقة عربية."
+  }
+ ],
+ "otherSense": [
+  "heath-switch",
+  "lembke-dopamine-nation"
+ ],
+ "otherSenseNote": "وصمة في سياق التغيير الاجتماعي أو نظرية الجماعات، لا ADHD ولا الأسرة."
+}
