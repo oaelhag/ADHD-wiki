@@ -4485,6 +4485,101 @@
    "scopeNote": "بالغون في الرياض.",
    "readScope": "الصفحة عبر أداة جلب تلخّصها.",
    "checked": "2026-12-23"
+  },
+  {
+   "id": "orm-2021",
+   "type": "مراجعة استطلاعية",
+   "level": "L2",
+   "short": "Orm وFjermestad 2021",
+   "cite": "Orm S, Fjermestad K. A scoping review of psychosocial adjustment in siblings of children with attention-deficit/hyperactivity disorder. Advances in Neurodevelopmental Disorders. 2021.",
+   "doi": "10.1007/s41252-021-00222-w",
+   "url": "https://hcplive.com/view/siblings-adhd-children-psychosocial-challenges",
+   "design": "مراجعة استطلاعية للدراسات.",
+   "n": "15 دراسة، 3729 أخًا دون 18.",
+   "finding": "إخوة أطفال ADHD أقل تكيفًا في المتوسط من غيرهم، مع خلاف أسري أكثر.",
+   "limits": [
+    "ارتباطية. قد يشترك الإخوة في الوراثة والضغط.",
+    "قرأنا خبرًا صحفيًا طبيًا عنها، لا المراجعة نفسها."
+   ],
+   "scopeNote": "أشقاء أطفال ADHD.",
+   "readScope": "تقرير عن المراجعة فقط.",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "buist-2013",
+   "type": "تحليل تلوي",
+   "level": "L2",
+   "short": "Buist وزملاؤها 2013",
+   "cite": "Buist KL, Deković M, Prinzie P. Sibling relationship quality and psychopathology of children and adolescents: a meta-analysis. Clin Psychol Rev. 2013;33(1):97-106.",
+   "doi": "10.1016/j.cpr.2012.10.007",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23159327/",
+   "design": "تحليل تلوي لعلاقة الإخوة بالمشكلات.",
+   "n": "34 دراسة، 12257 طفلًا ويافعًا.",
+   "finding": "دفء أكثر وخلاف أقل ومعاملة أقل تمييزًا ارتبطت بمشكلات أقل. والخلاف أقوى ارتباطًا.",
+   "limits": [
+    "ارتباط لا سببية.",
+    "ليس خاصًا بـADHD."
+   ],
+   "scopeNote": "عموم الأطفال.",
+   "readScope": "الملخص فقط.",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "eradus-2024",
+   "type": "تحليل تلوي",
+   "level": "L2",
+   "short": "Eradus وزملاؤها 2024",
+   "cite": "Eradus M, Leijten P, Melendez-Torres GJ, Foo XQ, Oliver BR. Parental differential warmth, hostility, and sibling differences in internalizing and externalizing behavior problems: a meta-analysis. J Fam Psychol. 2024.",
+   "doi": "",
+   "url": "https://dare.uva.nl/id/12ba5a7d-67da-4b08-8c1b-9efa138e196f",
+   "design": "تحليل تلوي لمعاملة الوالدين المختلفة.",
+   "n": "عينات متعددة.",
+   "finding": "من ينال قسوة أكثر من أخيه تظهر عنده مشكلات أكثر، والأثر صغير. والقسوة أقوى من نقص الدفء.",
+   "limits": [
+    "الاتجاه غير محسوم: سلوك الطفل قد يجلب القسوة.",
+    "المقروء الملخص فقط."
+   ],
+   "scopeNote": "عموم الأسر.",
+   "readScope": "الملخص فقط.",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "leijten-2021",
+   "type": "تحليل تلوي",
+   "level": "L2",
+   "short": "Leijten وMelendez-Torres 2021",
+   "cite": "Leijten P, Melendez-Torres GJ. Parenting programs to improve sibling interactions: a meta-analysis. J Fam Psychol. 2021;35(5):703-708.",
+   "doi": "",
+   "url": "https://dare.uva.nl/id/c8edfa13-bf42-4c18-9649-e7be070b8c68",
+   "design": "تحليل تلوي لتجارب عشوائية لبرامج الوالدين.",
+   "n": "تجارب قليلة.",
+   "finding": "برامج الوالدين حسنت تفاعل الإخوة (d=0.85). ولم يتبين تفوق إدارة السلوك أو الوساطة.",
+   "limits": [
+    "تقديرات غير دقيقة ومتباينة.",
+    "المقروء الملخص ومقدمته."
+   ],
+   "scopeNote": "عموم الأطفال.",
+   "readScope": "الملخص فقط.",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "siddiqui-ross-2004",
+   "type": "تجربة",
+   "level": "L3",
+   "short": "Siddiqui وRoss 2004",
+   "cite": "Siddiqui A, Ross H. Mediation as a method of parent intervention in children's disputes. J Fam Psychol. 2004;18(1):147-159.",
+   "doi": "10.1037/0893-3200.18.1.147",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14992617/",
+   "design": "تدريب أمهات على التوسط مقابل مجموعة ضابطة.",
+   "n": "أطفال 5–8 سنوات.",
+   "finding": "الوساطة استعملت في البيت، والأطفال ناقشوا ودوافعهم ومشاعرهم أكثر، خصوصًا الأصغر.",
+   "limits": [
+    "قصيرة المدى، وأعمار 5–8.",
+    "ليست على ADHD."
+   ],
+   "scopeNote": "أمهات وأبناء في كندا.",
+   "readScope": "الملخص فقط.",
+   "checked": "2026-12-23"
   }
  ]
 }

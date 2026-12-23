@@ -1,0 +1,542 @@
+{
+ "reviewed": "2026-12-23",
+ "scope": {
+  "covers": "الشجار بين الإخوة، والعدل بينهم، وحق الأخ الآخر، حين يكون أحدهم لديه ADHD أو سلوك صعب.",
+  "excludes": "لا يغطي العنف الشديد أو الإيذاء بين الإخوة. ذلك يحتاج مختصًا وحماية."
+ },
+ "reviewer": {
+  "status": "pending"
+ },
+ "frames": [
+  {
+   "id": "conflict",
+   "ar": "إدارة الشجار",
+   "desc": "متى نتجاهل، ومتى نفصل، ومتى نتوسط."
+  },
+  {
+   "id": "fair",
+   "ar": "العدل لا المساواة",
+   "desc": "كل طفل بحسب حاجته، مع وقت منفرد."
+  },
+  {
+   "id": "sibling",
+   "ar": "الأخ الآخر",
+   "desc": "رؤيته وحمايته."
+  },
+  {
+   "id": "care",
+   "ar": "لا تجعلوه راعيًا",
+   "desc": "الأكبر أخ لا والد."
+  }
+ ],
+ "stancesTitle": "كيف تتناول الكتب الإخوة",
+ "stancesNote": "التصنيف اجتهاد معدّ الموقع. وقد يظهر الكتاب في أكثر من إطار.",
+ "stances": [
+  {
+   "book": "webster-stratton-incredible-years",
+   "ch": "ch19",
+   "stance": "conflict",
+   "t": "الشجار البسيط طبيعي، فتجاهله. علّم حل الخلاف وقت الهدوء. ولا ضرب أبدًا.",
+   "basis": "خبرة المؤلفة وبرنامجها"
+  },
+  {
+   "book": "nelsen-positive-discipline-a-to-z",
+   "ch": "ch5",
+   "stance": "conflict",
+   "t": "لا تنحز. فصل مؤقت للطرفين، أو اتركهم يحلون.",
+   "basis": "منهج المؤلفة"
+  },
+  {
+   "book": "dawson-guare-smart-but-scattered",
+   "ch": "ch11",
+   "stance": "conflict",
+   "t": "مساحة خاصة ووقت منظم مع الإخوة، ومعاقبة المستفز أيضًا، ونقاط على أوقات الهدوء.",
+   "basis": "حالة واحدة، تحتاج متابعة دائمة"
+  },
+  {
+   "book": "siegel-whole-brain-child",
+   "ch": "ch6",
+   "stance": "conflict",
+   "t": "زيدوا المرح المشترك، واستعملوا الشجار لتعليم التفاوض.",
+   "basis": "رأي المؤلفين، وادعاء بحثي بلا مرجع"
+  },
+  {
+   "book": "greene-explosive-child",
+   "ch": "ch10",
+   "stance": "fair",
+   "t": "العدل لا يعني المساواة. قد يحتاج الطفل الصعب وقتًا أكثر مؤقتًا، دون أن يمشي الإخوة على قشر بيض.",
+   "basis": "خبرة المؤلف السريرية"
+  },
+  {
+   "book": "rutherford-nickerson-defiant-child",
+   "ch": "ch16",
+   "stance": "sibling",
+   "t": "الأخ الهادئ يُنسى. أعطوه وقتًا ومكافأة، ولا تصفوا أخاه بالسيئ.",
+   "basis": "خبرة المؤلفين، دون دليل مذكور"
+  },
+  {
+   "book": "harvey-penzo-parenting-intense-emotions",
+   "ch": "ch10",
+   "stance": "sibling",
+   "t": "الإخوة قد يشعرون أنهم غير مرئيين. يحتاجون تصديقًا ووقتًا وشرحًا وخطة أمان.",
+   "basis": "خبرة المؤلفتين"
+  },
+  {
+   "book": "lyons-defusing-explosive-adhd",
+   "ch": "ch1",
+   "stance": "sibling",
+   "t": "اشرحوا للإخوة ما يحدث كي لا يشعروا بالإهمال.",
+   "basis": "خبرة المؤلفة"
+  },
+  {
+   "book": "barkley-taking-charge-of-adhd",
+   "ch": "ch5",
+   "stance": "sibling",
+   "t": "توقعوا صراعًا وغيرة أكثر، وقد يكون أحد الإخوة مصابًا أيضًا.",
+   "basis": "أبحاث يلخصها المؤلف"
+  },
+  {
+   "book": "barkley-your-defiant-teen",
+   "ch": "ch6",
+   "stance": "care",
+   "t": "لا تجعلوا الابن الأكبر شريكًا في تربية إخوته.",
+   "basis": "خبرة المؤلفين السريرية"
+  },
+  {
+   "book": "boss-loss-trauma-resilience",
+   "ch": "ch6",
+   "stance": "care",
+   "t": "لا تجعلوا الطفل «رجل البيت» ولا البنت «أم» إخوتها. الوالد يستند إلى الكبار.",
+   "basis": "خبرة المؤلفة في الفقد والغياب"
+  },
+  {
+   "book": "johnston-sullivan-parental-incarceration",
+   "ch": "ch1",
+   "stance": "care",
+   "t": "بعض الأبناء صاروا يرعون إخوتهم. وحافظوا على الإخوة معًا.",
+   "basis": "مقابلات، عن سجن الوالدين"
+  },
+  {
+   "book": "taylor-survival-guide-kids-adhd",
+   "ch": "ch5",
+   "stance": "conflict",
+   "t": "يعلّم الطفل نفسه طلبًا من ثلاث خطوات مع إخوته.",
+   "basis": "دليل للأطفال من خبرة المؤلف"
+  },
+  {
+   "book": "siegel-whole-brain-child-workbook",
+   "ch": "ch6",
+   "stance": "conflict",
+   "t": "أجّل تصحيح أحدهما حتى تنفرد به وتهدأ.",
+   "basis": "مثال للمؤلفين"
+  },
+  {
+   "book": "morgan-parenting-children-adhd-workbook",
+   "ch": "ch2",
+   "stance": "sibling",
+   "t": "اشرحوا ADHD للإخوة ليصيروا من الفريق.",
+   "basis": "خبرة المؤلفة"
+  },
+  {
+   "book": "rida-murahaqa-bila-azma-1",
+   "ch": "ch6",
+   "stance": "fair",
+   "t": "اعدلوا بين الإخوة، وأظهروا الحب.",
+   "basis": "توجيه تربوي للمؤلف"
+  },
+  {
+   "book": "rida-murahaqa-bila-azma-2",
+   "ch": "ch4",
+   "stance": "fair",
+   "t": "القدرات تختلف، فلا تقارنوه بإخوته.",
+   "basis": "توجيه تربوي للمؤلف"
+  }
+ ],
+ "summary": [
+  {
+   "k": "الواقع",
+   "t": "الشجار طبيعي. وفي أسر ADHD قد يكثر، والأخ الآخر قد يتأذى.",
+   "studies": [
+    "orm-2021"
+   ],
+   "refs": [
+    [
+     "webster-stratton-incredible-years",
+     "ch19"
+    ],
+    [
+     "barkley-taking-charge-of-adhd",
+     "ch5"
+    ]
+   ]
+  },
+  {
+   "k": "لماذا يهم",
+   "t": "الخلاف بين الإخوة ارتبط بمشكلات أكثر، والدفء بأقل.",
+   "studies": [
+    "buist-2013"
+   ]
+  },
+  {
+   "k": "العدل",
+   "t": "لكل طفل حاجته. لكن القسوة الأكثر على أحدهم ارتبطت بمشكلات عنده.",
+   "studies": [
+    "eradus-2024"
+   ],
+   "refs": [
+    [
+     "greene-explosive-child",
+     "ch10"
+    ]
+   ]
+  },
+  {
+   "k": "ما يساعد",
+   "t": "وقت منفرد، وقاعدة ضد الضرب، والتوسط وقت الحاجة.",
+   "studies": [
+    "leijten-2021"
+   ],
+   "refs": [
+    [
+     "webster-stratton-incredible-years",
+     "ch19"
+    ],
+    [
+     "rutherford-nickerson-defiant-child",
+     "ch16"
+    ]
+   ]
+  },
+  {
+   "k": "حدود",
+   "t": "لم نقرأ برنامجًا للإخوة مجربًا على أسر ADHD."
+  }
+ ],
+ "agree": [
+  {
+   "t": "الأخ الآخر يحتاج وقتًا خاصًا به.",
+   "refs": [
+    [
+     "webster-stratton-incredible-years",
+     "ch19"
+    ],
+    [
+     "rutherford-nickerson-defiant-child",
+     "ch16"
+    ],
+    [
+     "harvey-penzo-parenting-intense-emotions",
+     "ch10"
+    ]
+   ]
+  },
+  {
+   "t": "لا ضرب ولا أذى، مهما كان السبب.",
+   "refs": [
+    [
+     "webster-stratton-incredible-years",
+     "ch19"
+    ],
+    [
+     "greene-explosive-child",
+     "ch10"
+    ],
+    [
+     "harvey-penzo-parenting-intense-emotions",
+     "ch10"
+    ]
+   ]
+  },
+  {
+   "t": "لا مقارنة ولا لقب «السيئ».",
+   "refs": [
+    [
+     "webster-stratton-incredible-years",
+     "ch19"
+    ],
+    [
+     "rutherford-nickerson-defiant-child",
+     "ch16"
+    ],
+    [
+     "nelsen-positive-discipline-a-to-z",
+     "ch5"
+    ]
+   ]
+  }
+ ],
+ "differ": [
+  {
+   "t": "هل نتدخل في الشجار؟",
+   "refs": [
+    [
+     "webster-stratton-incredible-years",
+     "ch19"
+    ],
+    [
+     "nelsen-positive-discipline-a-to-z",
+     "ch5"
+    ],
+    [
+     "dawson-guare-smart-but-scattered",
+     "ch11"
+    ],
+    [
+     "siegel-whole-brain-child",
+     "ch6"
+    ]
+   ],
+   "why": "Webster-Stratton وNelsen: تجاهلوا البسيط واتركوهم يحلون. Dawson: متابعة ونقاط. Siegel: استعملوه للتعليم. والعمر وشدة الأذى يغيران الجواب.",
+   "studies": [
+    "siddiqui-ross-2004",
+    "leijten-2021"
+   ]
+  },
+  {
+   "t": "هل نعاقب الاثنين أم المعتدي؟",
+   "refs": [
+    [
+     "webster-stratton-incredible-years",
+     "ch19"
+    ],
+    [
+     "dawson-guare-smart-but-scattered",
+     "ch11"
+    ]
+   ],
+   "why": "Webster-Stratton: مهلة للطرفين دون تحقيق، لأن «الضحية» قد تستفز. Dawson: عاقبوا المستفز أيضًا، ولا تقبلوا رواية لم تروها. ومن يتعرض لأذى متكرر يحتاج حماية لا مساواة."
+  }
+ ],
+ "claims": [
+  {
+   "q": "«يجب أن نعاملهم بالتساوي تمامًا»",
+   "verdict": "العدل غير المساواة",
+   "confidence": "mid",
+   "t": "الحاجات تختلف. المشكلة حين يختلف مقدار القسوة.",
+   "studies": [
+    "eradus-2024"
+   ]
+  },
+  {
+   "q": "«شجارهم عادي فلا يضر»",
+   "verdict": "ليس دائمًا",
+   "confidence": "mid",
+   "t": "كثرة الخلاف ارتبطت بمشكلات سلوكية وانفعالية.",
+   "studies": [
+    "buist-2013"
+   ]
+  },
+  {
+   "q": "«إخوة طفل ADHD بخير ما داموا هادئين»",
+   "verdict": "اسألوهم",
+   "confidence": "mid",
+   "t": "في المتوسط عندهم ضيق أكثر، وقد لا يظهر.",
+   "studies": [
+    "orm-2021"
+   ]
+  }
+ ],
+ "howtoNote": "اختاروا خطوة واحدة لهذا الأسبوع.",
+ "howto": [
+  {
+   "id": "calm",
+   "title": "وقت الهدوء",
+   "steps": [
+    {
+     "t": "اتفقوا على قاعدة واحدة: لا ضرب ولا إهانة.",
+     "why": "حد واضح للجميع.",
+     "level": "do",
+     "refs": [
+      [
+       "webster-stratton-incredible-years",
+       "ch19"
+      ],
+      [
+       "rutherford-nickerson-defiant-child",
+       "ch16"
+      ]
+     ]
+    },
+    {
+     "t": "درّبوهم على الحل: ما المشكلة؟ ماذا نقترح؟",
+     "why": "التعليم لا ينجح أثناء الشجار.",
+     "level": "do",
+     "refs": [
+      [
+       "webster-stratton-incredible-years",
+       "ch19"
+      ]
+     ]
+    },
+    {
+     "t": "خصصوا وقتًا قصيرًا منفردًا لكل طفل، وثبتوا موعده.",
+     "why": "يُري كل واحد أنه مرئي.",
+     "level": "do",
+     "refs": [
+      [
+       "webster-stratton-incredible-years",
+       "ch19"
+      ],
+      [
+       "harvey-penzo-parenting-intense-emotions",
+       "ch10"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fight",
+   "title": "أثناء الشجار",
+   "steps": [
+    {
+     "t": "الشجار البسيط: قولوا «أثق أنكم تحلونه» وراقبوا.",
+     "why": "فرصة للتعلم.",
+     "level": "do",
+     "refs": [
+      [
+       "webster-stratton-incredible-years",
+       "ch19"
+      ],
+      [
+       "nelsen-positive-discipline-a-to-z",
+       "ch5"
+      ]
+     ]
+    },
+    {
+     "t": "إن احتد: توسطوا، كل واحد يقول ما يريد وما يشعر.",
+     "why": "ساعدت الوساطة أطفالًا 5–8.",
+     "level": "do",
+     "studies": [
+      "siddiqui-ross-2004"
+     ]
+    },
+    {
+     "t": "إن وقع ضرب: افصلوا أولًا.",
+     "why": "السلامة قبل العدل.",
+     "level": "do",
+     "refs": [
+      [
+       "webster-stratton-incredible-years",
+       "ch19"
+      ],
+      [
+       "greene-explosive-child",
+       "ch10"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "roles",
+   "title": "أدوار الأكبر",
+   "steps": [
+    {
+     "t": "لا تسلموا الأكبر دور الوالد.",
+     "why": "يثقل عليه ويزيد الصراع.",
+     "level": "dont",
+     "refs": [
+      [
+       "barkley-your-defiant-teen",
+       "ch6"
+      ],
+      [
+       "boss-loss-trauma-resilience",
+       "ch6"
+      ]
+     ]
+    },
+    {
+     "t": "إن ساعد، اشكروه وحددوا المهمة ووقتها.",
+     "why": "مساعدة لا مسؤولية مفتوحة. استنتاج.",
+     "level": "caution",
+     "refs": [
+      [
+       "boss-loss-trauma-resilience",
+       "ch6"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "redFlags": [
+  "أذى جسدي متكرر أو إصابة.",
+  "طفل يخاف من أخيه أو لا يريد البقاء معه وحده.",
+  "لمس أو سر أو تهديد بين الإخوة: حماية ومختص حالًا."
+ ],
+ "redFlagsNote": "هنا لا يصلح «اتركوهم يحلون».",
+ "choose": [
+  "من منهم يأخذ أقل من انتباهكم هذه الأيام؟",
+  "هل هذا شجار أم أذى؟",
+  "ما الوقت الذي يكثر فيه الشجار؟"
+ ],
+ "gaps": [
+  "لا برنامج للإخوة قرأناه مجرّب على ADHD.",
+  "أبحاث الأخ الآخر ارتباطية.",
+  "لم نقرأ دراسة عربية."
+ ],
+ "tools": [
+  [
+   "greene-explosive-child",
+   13
+  ]
+ ],
+ "passing": [
+  "boss-ambiguous-loss",
+  "bryson-way-of-play",
+  "burdick-adhd-non-medication-treatments",
+  "guare-guare-dawson-smart-but-scattered-stalled",
+  "hanson-mother-nurture",
+  "hendriksen-how-to-be-enough",
+  "holderness-adhd-is-awesome",
+  "johnson-hold-me-tight",
+  "mate-scattered-minds",
+  "natterson-decoding-boys",
+  "neufeld-mate-hold-on-to-your-kids",
+  "pollak-self-compassion-for-parents",
+  "rathvon-unmotivated-child",
+  "siegel-yes-brain-workbook",
+  "siegel-yes-brain",
+  "ulwan-tarbiyat-al-awlad",
+  "webster-stratton-herbert-troubled-families",
+  "faber-mazlish-how-to-talk-so-kids-will-listen",
+  "guare-dawson-smart-but-scattered-teens",
+  "greene-lost-at-school"
+ ],
+ "passingNote": "ذكر للإخوة ضمن موضوع آخر، دون توصية مستقلة.",
+ "related": [
+  "rewards",
+  "burnout",
+  "united-front"
+ ],
+ "evidence": [
+  {
+   "id": "orm-2021",
+   "use": "حال إخوة أطفال ADHD."
+  },
+  {
+   "id": "buist-2013",
+   "use": "أثر علاقة الإخوة."
+  },
+  {
+   "id": "eradus-2024",
+   "use": "المعاملة المختلفة."
+  },
+  {
+   "id": "leijten-2021",
+   "use": "برامج الوالدين."
+  },
+  {
+   "id": "siddiqui-ross-2004",
+   "use": "الوساطة."
+  }
+ ],
+ "otherSense": [
+  "faraone-wfadhd-consensus-2021",
+  "barkley-12-principles"
+ ],
+ "otherSenseNote": "مقارنة الإخوة أداة بحثية للوراثة والعوامل المشتركة، لا حديث عن علاقتهم."
+}
