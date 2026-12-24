@@ -623,5 +623,10 @@
  "otherSense": [
   "othman-mumtali-bil-faragh"
  ],
- "otherSenseNote": "المقصود إصلاح علاقة الإنسان بنفسه في سياق الإدمان."
+ "otherSenseNote": "المقصود إصلاح علاقة الإنسان بنفسه في سياق الإدمان.",
+ "familyGuide": {
+  "title": "دليل مبسّط للأم: حين يعاند أو ينفجر",
+  "desc": "قبل الانفجار وأثناءه وبعده، وحوار من ثلاث خطوات.",
+  "url": "guides/outbursts.html"
+ }
 }

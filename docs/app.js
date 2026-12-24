@@ -83,7 +83,7 @@
         <a class="door" href="#/toolkit"><b>${nt}</b><span>الأدوات</span><small>خطوات وقوائم تحقق تجرّبها وتضع عليها علامة.</small></a>
         <a class="door" href="#/concepts"><b>${D.concepts.length}</b><span>المفاهيم</span><small>مصطلح بمصطلح، وأين يظهر في الكتب.</small></a>
         <a class="door" href="#/concepts?study=1"><b>${D.concepts.filter(c => c.notes).length}</b><span>دراسات المفاهيم</span><small>ملفات تقارن الكتب في مفهوم واحد: الشاشات، والعند، والعزل، والمكافآت.</small></a>
-        <a class="door" href="#/guides"><b>${D.guides.length + 1}</b><span>الأدلة</span><small>أدلة مبسطة للأم، ودليل كامل ${GUIDE.pages} صفحة.</small></a>
+        <a class="door" href="#/guides"><b>${D.guides.length + 1}</b><span>الأدلة</span><small>أدلة مبسطة للأم والطفل، وأوراق للثلاجة، ودليل كامل ${GUIDE.pages} صفحة.</small></a>
         <a class="door" href="#/audience"><b>${D.audiences.length}</b><span>حسب من تكون؟</span><small>بالغ مصاب، أب أو أم، معلم، أو تحدٍّ خاص.</small></a>
       </section>
       ${newsBox()}
@@ -454,7 +454,7 @@
         <p class="muted small">مبنية على ${nBooks} كتابًا لها موقف في المفهوم. آخر مراجعة: ${esc(n.reviewed)}.</p></section>
       ${(n.howto || []).length ? `<p><button class="btn ghost" type="button" data-jump="howto-h">اقفز إلى «ماذا تفعل؟»</button></p>` : ''}
       ${trustBlock(n)}
-      ${n.familyGuide ? `<section class="card"><h2>${esc(n.familyGuide.title)}</h2><p>${esc(n.familyGuide.desc)}</p><p><a class="btn" href="${esc(n.familyGuide.url)}">افتحي الدليل المبسّط</a></p></section>` : ''}
+      ${n.familyGuide ? `<section class="card"><h2>${esc(n.familyGuide.title)}</h2><p>${esc(n.familyGuide.desc)}</p><p><a class="btn" href="${esc(n.familyGuide.url)}">افتح الدليل المبسّط</a></p></section>` : ''}
       ${claimsBlock(n)}
       ${HOWTO_PAGE}
       ${n.pending.length ? `<p class="pending" role="status"><strong>كتب جديدة لم تُدمج بعد:</strong> ${names(n.pending)}. الخلاصة أعلاه لا تشملها حتى تُراجَع.</p>` : ''}
@@ -569,8 +569,8 @@
   function guidesList() {
     return `<h1>الأدلة</h1>
       <p class="lead">${D.guides.length + 1} أدلة عملية بلغة بسيطة. ابدأ بالأقرب لما يشغلك.</p>
-      ${D.guides.map(g => `<section class="card"><h2>${esc(g.title)}</h2><p>${esc(g.desc)}</p><p><a class="btn" href="${esc(g.url)}">افتح الدليل</a></p></section>`).join('')}
-      <section class="card"><h2>الدليل الكامل: النسخة العامة</h2><p>${GUIDE.pages} صفحة (PDF) لأسرة طفل بين 6 و12 سنة.</p><p><a class="btn" href="#/guide">افتح الدليل</a></p></section>`;
+      ${D.guides.map(g => `<section class="card"><h2>${esc(g.title)}</h2><p class="muted small">${esc(g.for)}</p><p>${esc(g.desc)}</p><p class="guide-row"><a class="btn" href="${esc(g.url)}">افتح الدليل</a> <a class="btn ghost" href="${esc(g.fridge)}" target="_blank" rel="noopener">ورقة الثلاجة</a> <a class="btn ghost" href="${esc(g.pdf)}" target="_blank" rel="noopener">نسخة للطباعة</a></p></section>`).join('')}
+      <section class="card"><h2>الدليل الكامل: النسخة العامة</h2><p>${GUIDE.pages} صفحة (PDF) لأسرة طفل بين 6 و12 سنة.</p><p class="guide-row"><a class="btn" href="#/guide">افتح الدليل</a></p></section>`;
   }
 
   function guide() {

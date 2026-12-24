@@ -1,5 +1,56 @@
 [
- {"id":"emotional-illiteracy","title":"حين لا يجد طفلي كلمات","desc":"مساعدة الطفل على معرفة مشاعره وتسميتها.","url":"guides/emotional-illiteracy.html"},
- {"id":"school-partnership","title":"المدرسة شريك لا خصم","desc":"لقاء هادئ مع المدرسة، وخطة صغيرة يمكن تنفيذها.","url":"guides/school-partnership.html"},
- {"id":"home-learning","title":"الواجب والمذاكرة بلا معركة","desc":"الذاكرة العاملة، والواجب، والمذاكرة في البيت.","url":"guides/home-learning.html"}
+ {
+  "id": "outbursts",
+  "title": "حين يعاند أو ينفجر",
+  "desc": "قبل الانفجار وأثناءه وبعده، وحوار من ثلاث خطوات.",
+  "for": "للأم",
+  "url": "guides/outbursts.html",
+  "pdf": "guides/pdf/outbursts.pdf",
+  "fridge": "guides/pdf/outbursts-fridge.pdf"
+ },
+ {
+  "id": "mother-burnout",
+  "title": "لا تنطفئي",
+  "desc": "تخفيف الحمل فعلًا، وطلب عون واضح، وما يحمله الوالد من بعيد.",
+  "for": "للأم",
+  "url": "guides/mother-burnout.html",
+  "pdf": "guides/pdf/mother-burnout.pdf",
+  "fridge": "guides/pdf/mother-burnout-fridge.pdf"
+ },
+ {
+  "id": "kid-tools",
+  "title": "أدواتي أنا",
+  "desc": "أداتان فقط بلغة الطفل: إشارة المرور، وطلب الاستراحة.",
+  "for": "للطفل من 9 إلى 12",
+  "url": "guides/kid-tools.html",
+  "pdf": "guides/pdf/kid-tools.pdf",
+  "fridge": "guides/pdf/kid-tools-fridge.pdf"
+ },
+ {
+  "id": "emotional-illiteracy",
+  "title": "حين لا يجد طفلي كلمات",
+  "desc": "مساعدة الطفل على معرفة مشاعره وتسميتها.",
+  "for": "للأم",
+  "url": "guides/emotional-illiteracy.html",
+  "pdf": "guides/pdf/emotional-illiteracy.pdf",
+  "fridge": "guides/pdf/emotional-illiteracy-fridge.pdf"
+ },
+ {
+  "id": "school-partnership",
+  "title": "المدرسة شريك لا خصم",
+  "desc": "لقاء هادئ مع المدرسة، وخطة صغيرة يمكن تنفيذها.",
+  "for": "للأم",
+  "url": "guides/school-partnership.html",
+  "pdf": "guides/pdf/school-partnership.pdf",
+  "fridge": "guides/pdf/school-partnership-fridge.pdf"
+ },
+ {
+  "id": "home-learning",
+  "title": "الواجب والمذاكرة بلا معركة",
+  "desc": "الذاكرة العاملة، والواجب، والمذاكرة في البيت.",
+  "for": "للأم",
+  "url": "guides/home-learning.html",
+  "pdf": "guides/pdf/home-learning.pdf",
+  "fridge": "guides/pdf/home-learning-fridge.pdf"
+ }
 ]

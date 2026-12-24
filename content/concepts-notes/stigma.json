@@ -527,5 +527,10 @@
   "heath-switch",
   "lembke-dopamine-nation"
  ],
- "otherSenseNote": "وصمة في سياق التغيير الاجتماعي أو نظرية الجماعات، لا ADHD ولا الأسرة."
+ "otherSenseNote": "وصمة في سياق التغيير الاجتماعي أو نظرية الجماعات، لا ADHD ولا الأسرة.",
+ "familyGuide": {
+  "title": "دليل مبسّط للطفل: أدواتي أنا",
+  "desc": "أداتان فقط بلغة الطفل: إشارة المرور، وطلب الاستراحة.",
+  "url": "guides/kid-tools.html"
+ }
 }
