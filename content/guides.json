@@ -18,6 +18,15 @@
   "fridge": "guides/pdf/mother-burnout-fridge.pdf"
  },
  {
+  "id": "far-parent",
+  "title": "أب من بعيد",
+  "desc": "مكالمة قصيرة، وإصلاح ما انقطع، ومهمة تحملها كاملة.",
+  "for": "للأب",
+  "url": "guides/far-parent.html",
+  "pdf": "guides/pdf/far-parent.pdf",
+  "fridge": "guides/pdf/far-parent-fridge.pdf"
+ },
+ {
   "id": "kid-tools",
   "title": "أدواتي أنا",
   "desc": "أداتان فقط بلغة الطفل: إشارة المرور، وطلب الاستراحة.",

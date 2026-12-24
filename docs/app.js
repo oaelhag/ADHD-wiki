@@ -454,7 +454,7 @@
         <p class="muted small">مبنية على ${nBooks} كتابًا لها موقف في المفهوم. آخر مراجعة: ${esc(n.reviewed)}.</p></section>
       ${(n.howto || []).length ? `<p><button class="btn ghost" type="button" data-jump="howto-h">اقفز إلى «ماذا تفعل؟»</button></p>` : ''}
       ${trustBlock(n)}
-      ${n.familyGuide ? `<section class="card"><h2>${esc(n.familyGuide.title)}</h2><p>${esc(n.familyGuide.desc)}</p><p><a class="btn" href="${esc(n.familyGuide.url)}">افتح الدليل المبسّط</a></p></section>` : ''}
+      ${[].concat(n.familyGuide || []).map(g => `<section class="card"><h2>${esc(g.title)}</h2><p>${esc(g.desc)}</p><p><a class="btn" href="${esc(g.url)}">افتح الدليل المبسّط</a></p></section>`).join('')}
       ${claimsBlock(n)}
       ${HOWTO_PAGE}
       ${n.pending.length ? `<p class="pending" role="status"><strong>كتب جديدة لم تُدمج بعد:</strong> ${names(n.pending)}. الخلاصة أعلاه لا تشملها حتى تُراجَع.</p>` : ''}
