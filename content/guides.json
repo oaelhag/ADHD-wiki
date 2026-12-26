@@ -45,6 +45,15 @@
   "fridge": "guides/pdf/screens-fridge.pdf"
  },
  {
+  "id": "sleep",
+  "title": "نوم أهدأ",
+  "desc": "نعرف السبب، ثم روتين ثابت، وعلامات تحتاج الطبيب.",
+  "for": "للوالدين",
+  "url": "guides/sleep.html",
+  "pdf": "guides/pdf/sleep.pdf",
+  "fridge": "guides/pdf/sleep-fridge.pdf"
+ },
+ {
   "id": "emotional-illiteracy",
   "title": "حين لا يجد طفلي كلمات",
   "desc": "مساعدة الطفل على معرفة مشاعره وتسميتها.",
