@@ -1,7 +1,7 @@
 from playwright.sync_api import sync_playwright
 import os,glob
 G='/home/claude/adhd-wiki/docs/guides/'
-ids=['far-parent','outbursts','mother-burnout','kid-tools','home-learning','school-partnership','emotional-illiteracy']
+ids=['screens','far-parent','outbursts','mother-burnout','kid-tools','home-learning','school-partnership','emotional-illiteracy']
 with sync_playwright() as p:
     b=p.chromium.launch(); pg=b.new_page(color_scheme='light')
     for i in ids:

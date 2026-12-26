@@ -36,7 +36,7 @@
   function upd() {
     var n = steps.filter(function (s) { return s.querySelector('input.try-box').checked; }).length;
     var t = document.getElementById('mtxt'), b = document.getElementById('mbar');
-    if (t) t.textContent = (document.body.getAttribute('data-g') === 'm' ? 'جرّبتَ ' : 'جرّبتِ ') + n + ' من ' + steps.length;
+    if (t) t.textContent = ({ m: 'جرّبتَ ', p: 'جرّبتم ' }[document.body.getAttribute('data-g')] || 'جرّبتِ ') + n + ' من ' + steps.length;
     if (b) b.style.width = (steps.length ? n / steps.length * 100 : 0) + '%';
     try { localStorage.setItem(KEY, JSON.stringify(steps.map(function (s) { return s.querySelector('input.try-box').checked; }))); } catch (e) { }
   }

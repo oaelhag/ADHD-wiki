@@ -36,6 +36,15 @@
   "fridge": "guides/pdf/kid-tools-fridge.pdf"
  },
  {
+  "id": "screens",
+  "title": "الشاشة بلا معركة",
+  "desc": "نفهم أولًا، ثم اتفاق مكتوب، ونهاية متوقعة.",
+  "for": "للوالدين",
+  "url": "guides/screens.html",
+  "pdf": "guides/pdf/screens.pdf",
+  "fridge": "guides/pdf/screens-fridge.pdf"
+ },
+ {
   "id": "emotional-illiteracy",
   "title": "حين لا يجد طفلي كلمات",
   "desc": "مساعدة الطفل على معرفة مشاعره وتسميتها.",
