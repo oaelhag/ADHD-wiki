@@ -773,5 +773,6 @@
     ]
   },
   {"id": "kazdin", "ar": "كازدين", "books": ["kazdin-everyday-parenting-toolkit"]},
-  {"id": "brown-roediger-mcdaniel", "ar": "براون ورودغر وماكدانييل", "books": ["brown-make-it-stick"]}
+  {"id": "brown-roediger-mcdaniel", "ar": "براون ورودغر وماكدانييل", "books": ["brown-make-it-stick"]},
+  {"id": "hashimi", "ar": "عبد الرحمن ذاكر الهاشمي", "books": ["hashimi-alif-baa-altarbiya"]}
 ]
